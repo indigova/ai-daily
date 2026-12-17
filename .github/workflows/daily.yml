@@ -1,0 +1,118 @@
+name: AI Daily Pages
+
+on:
+  schedule:
+    # 08:00 Asia/Shanghai (UTC+8). GitHub may start scheduled jobs a few minutes late.
+    - cron: "0 0 * * *"
+  workflow_dispatch:
+    inputs:
+      date:
+        description: "Report date (YYYY-MM-DD); empty means today"
+        required: false
+        type: string
+      hours:
+        description: "Look-back window in hours; empty uses config.json"
+        required: false
+        type: string
+      limit:
+        description: "Maximum number of selected items"
+        required: false
+        type: string
+      source:
+        description: "Source ids separated by commas, e.g. hn,openai"
+        required: false
+        type: string
+      no_ai:
+        description: "Skip DeepSeek analysis and only generate the report"
+        required: false
+        default: false
+        type: boolean
+
+permissions:
+  contents: write
+
+concurrency:
+  group: ai-daily-pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Restore source cache
+        uses: actions/cache@v4
+        with:
+          path: .cache
+          key: ai-daily-cache-${{ github.run_id }}
+          restore-keys: |
+            ai-daily-cache-
+
+      - name: Install project
+        run: python -m pip install -e .
+
+      - name: Generate daily report
+        env:
+          AI_DAILY_API_KEY: ${{ secrets.AI_DAILY_API_KEY }}
+          INPUT_DATE: ${{ inputs.date }}
+          INPUT_HOURS: ${{ inputs.hours }}
+          INPUT_LIMIT: ${{ inputs.limit }}
+          INPUT_SOURCE: ${{ inputs.source }}
+          INPUT_NO_AI: ${{ inputs.no_ai }}
+        run: |
+          args=()
+          if [ -n "$INPUT_DATE" ]; then args+=(--date "$INPUT_DATE"); fi
+          if [ -n "$INPUT_HOURS" ]; then args+=(--hours "$INPUT_HOURS"); fi
+          if [ -n "$INPUT_LIMIT" ]; then args+=(--limit "$INPUT_LIMIT"); fi
+          if [ -n "$INPUT_SOURCE" ]; then
+            IFS=',' read -ra sources <<< "$INPUT_SOURCE"
+            for src in "${sources[@]}"; do
+              src="${src//[[:space:]]/}"
+              if [ -n "$src" ]; then args+=(--source "$src"); fi
+            done
+          fi
+          if [ "$INPUT_NO_AI" = "true" ]; then args+=(--no-ai); fi
+          echo "Running: python -m ai_daily ${args[*]}"
+          python -m ai_daily "${args[@]}"
+
+      - name: Persist reports in repository
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add reports
+          if git diff --cached --quiet; then
+            echo "No report changes to commit."
+          else
+            git commit -m "chore: update AI daily report ($(date -u +%F))"
+            git push
+          fi
+
+      - name: Configure Pages
+        uses: actions/configure-pages@v5
+
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: reports
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    permissions:
+      pages: write
+      id-token: write
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

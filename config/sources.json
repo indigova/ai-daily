@@ -1,0 +1,132 @@
+{
+  "sources": [
+    {
+      "id": "hn",
+      "name": "Hacker News",
+      "type": "hn",
+      "queries": [
+        "AI",
+        "LLM",
+        "OpenAI",
+        "Anthropic",
+        "Gemini"
+      ],
+      "min_points": 30,
+      "hits_per_page": 40,
+      "category": "community",
+      "weight": 1.1
+    },
+    {
+      "id": "openai",
+      "name": "OpenAI",
+      "type": "rss",
+      "url": "https://openai.com/news/rss.xml",
+      "category": "news",
+      "weight": 1.5
+    },
+    {
+      "id": "deepmind",
+      "name": "Google DeepMind",
+      "type": "rss",
+      "url": "https://deepmind.google/blog/rss.xml",
+      "category": "news",
+      "weight": 1.5
+    },
+    {
+      "id": "hf-blog",
+      "name": "Hugging Face",
+      "type": "rss",
+      "url": "https://huggingface.co/blog/feed.xml",
+      "category": "opensource",
+      "weight": 1.25
+    },
+    {
+      "id": "the-decoder",
+      "name": "The Decoder",
+      "type": "rss",
+      "url": "https://the-decoder.com/feed/",
+      "category": "news",
+      "weight": 1.3
+    },
+    {
+      "id": "techcrunch-ai",
+      "name": "TechCrunch AI",
+      "type": "rss",
+      "url": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "category": "business",
+      "weight": 1.2
+    },
+    {
+      "id": "verge-ai",
+      "name": "The Verge AI",
+      "type": "rss",
+      "url": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
+      "category": "news",
+      "weight": 1.15
+    },
+    {
+      "id": "mittr-ai",
+      "name": "MIT Tech Review",
+      "type": "rss",
+      "url": "https://www.technologyreview.com/topic/artificial-intelligence/feed",
+      "category": "news",
+      "weight": 1.15
+    },
+    {
+      "id": "wired-ai",
+      "name": "WIRED AI",
+      "type": "rss",
+      "url": "https://www.wired.com/feed/tag/ai/latest/rss",
+      "category": "news",
+      "weight": 1.05
+    },
+    {
+      "id": "simonw",
+      "name": "Simon Willison",
+      "type": "rss",
+      "url": "https://simonwillison.net/atom/everything/",
+      "category": "news",
+      "weight": 1.0
+    },
+    {
+      "id": "marktechpost",
+      "name": "MarkTechPost",
+      "type": "rss",
+      "url": "https://www.marktechpost.com/feed/",
+      "category": "news",
+      "weight": 0.9
+    },
+    {
+      "id": "nvidia",
+      "name": "NVIDIA Blog",
+      "type": "rss",
+      "url": "https://blogs.nvidia.com/feed/",
+      "category": "news",
+      "weight": 0.9
+    },
+    {
+      "id": "arxiv-ai",
+      "name": "arXiv cs.AI",
+      "type": "arxiv",
+      "url": "https://export.arxiv.org/rss/cs.AI",
+      "category": "research",
+      "weight": 0.55
+    },
+    {
+      "id": "arxiv-lg",
+      "name": "arXiv cs.LG",
+      "type": "arxiv",
+      "url": "https://export.arxiv.org/rss/cs.LG",
+      "category": "research",
+      "weight": 0.55
+    },
+    {
+      "id": "arxiv-cl",
+      "name": "arXiv cs.CL",
+      "type": "arxiv",
+      "url": "https://export.arxiv.org/rss/cs.CL",
+      "category": "research",
+      "weight": 0.5
+    }
+  ]
+}

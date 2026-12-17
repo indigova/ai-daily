@@ -1,0 +1,66 @@
+{
+ "model": "deepseek-chat",
+ "generated_at": "2026-12-14T13:00:12",
+ "items": {
+  "a20ed21549c1": {
+   "importance": 2,
+   "outlook": "neutral",
+   "note": "个人职业选择，反映开源人才向非洲等新兴市场流动，但单点事件对行业格局影响有限。"
+  },
+  "b07c7ee310fb": {
+   "importance": 3,
+   "outlook": "mixed",
+   "note": "年轻受众对AI生成内容疲劳，意味着纯AI量产内容变现承压，但倒逼平台转向人机协作与真实性标识。"
+  },
+  "7606d6c7b39c": {
+   "importance": 4,
+   "outlook": "negative",
+   "note": "针对AI Agent的活跃恶意活动扩散，暴露Agent权限与工具调用链的安全缺口，企业部署需先补隔离与审计。"
+  },
+  "034ab329744c": {
+   "importance": 3,
+   "outlook": "mixed",
+   "note": "合成数据体量已超公开互联网，训练数据生态转向自产，但模型同质化与数据污染风险同步上升。"
+  },
+  "bcd1080d3c3d": {
+   "importance": 3,
+   "outlook": "negative",
+   "note": "护士因AI罢工，说明医疗等高风险场景的AI落地正遭遇劳工端阻力，部署节奏与沟通成本将上升。"
+  },
+  "cb13b93786b9": {
+   "importance": 4,
+   "outlook": "mixed",
+   "note": "近半受访者主动提及AI依赖，认知卸载成为真实用户痛点，产品需在能力与用户自主性间重新平衡。"
+  },
+  "45a6f646dfca": {
+   "importance": 4,
+   "outlook": "positive",
+   "note": "近50万用户把安全列为第一诉求，说明安全已从合规成本变为用户留存要素，利好头部厂商信任壁垒。"
+  },
+  "bc7d80aee855": {
+   "importance": 4,
+   "outlook": "positive",
+   "note": "20分钟学会操作专业设备且单卷成本仅50美分，Agent开始承接实体工作流，数字化档案等长尾场景被打开。"
+  },
+  "d24c37f20f88": {
+   "importance": 2,
+   "outlook": "neutral",
+   "note": "苹果20周年产品线传闻，智能眼镜若落地将扩大端侧AI入口，但时间点远且细节未定，短期影响有限。"
+  },
+  "dca6d16baae3": {
+   "importance": 4,
+   "outlook": "mixed",
+   "note": "AI产出形式化但人类难读的数学证明，凸显可验证性与可理解性缺口，评审与同行评议机制面临改造压力。"
+  },
+  "a3d360c68976": {
+   "importance": 3,
+   "outlook": "positive",
+   "note": "11.9B MoE仅0.65B激活、单卡可跑且Apache 2.0开源，欧洲主权模型走小而精路线，降低本地部署门槛。"
+  },
+  "0fd54edbc391": {
+   "importance": 4,
+   "outlook": "positive",
+   "note": "1.5亿级激酶磷酸化预测开放入库，把AlphaFold从结构推向功能与通路，加速靶点发现和药物研发。"
+  }
+ }
+}

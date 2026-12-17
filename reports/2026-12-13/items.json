@@ -1,0 +1,819 @@
+{
+ "date": "2026-12-13",
+ "generated_at": "2026-12-13T17:59:03.066742+08:00",
+ "window_start": "2026-12-12T15:59:03.066742+08:00",
+ "window_end": "2026-12-13T17:59:03.066742+08:00",
+ "total_fetched": 27,
+ "total_deduped": 26,
+ "total_kept": 25,
+ "sources": [
+  {
+   "id": "hn",
+   "name": "Hacker News",
+   "status": "ok 10",
+   "count": 10
+  },
+  {
+   "id": "openai",
+   "name": "OpenAI",
+   "status": "ok 1459",
+   "count": 0
+  },
+  {
+   "id": "deepmind",
+   "name": "Google DeepMind",
+   "status": "ok 100",
+   "count": 0
+  },
+  {
+   "id": "hf-blog",
+   "name": "Hugging Face",
+   "status": "ok 937",
+   "count": 0
+  },
+  {
+   "id": "the-decoder",
+   "name": "The Decoder",
+   "status": "ok 10",
+   "count": 6
+  },
+  {
+   "id": "techcrunch-ai",
+   "name": "TechCrunch AI",
+   "status": "ok 20",
+   "count": 3
+  },
+  {
+   "id": "verge-ai",
+   "name": "The Verge AI",
+   "status": "ok 10",
+   "count": 2
+  },
+  {
+   "id": "mittr-ai",
+   "name": "MIT Tech Review",
+   "status": "ok 10",
+   "count": 0
+  },
+  {
+   "id": "wired-ai",
+   "name": "WIRED AI",
+   "status": "ok 10",
+   "count": 2
+  },
+  {
+   "id": "simonw",
+   "name": "Simon Willison",
+   "status": "ok 30",
+   "count": 2
+  },
+  {
+   "id": "marktechpost",
+   "name": "MarkTechPost",
+   "status": "ok 10",
+   "count": 2
+  },
+  {
+   "id": "nvidia",
+   "name": "NVIDIA Blog",
+   "status": "ok 18",
+   "count": 0
+  },
+  {
+   "id": "arxiv-ai",
+   "name": "arXiv cs.AI",
+   "status": "failed: HTTPError: HTTP Error 403: Forbidden",
+   "count": 0
+  },
+  {
+   "id": "arxiv-lg",
+   "name": "arXiv cs.LG",
+   "status": "failed: HTTPError: HTTP Error 403: Forbidden",
+   "count": 0
+  },
+  {
+   "id": "arxiv-cl",
+   "name": "arXiv cs.CL",
+   "status": "failed: HTTPError: HTTP Error 403: Forbidden",
+   "count": 0
+  }
+ ],
+ "highlights": [
+  {
+   "title": "OpenAI reportedly sees major revenue slowdown",
+   "url": "https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98",
+   "source_id": "hn",
+   "source_name": "Hacker News",
+   "published": "2026-12-12T21:00:02+00:00",
+   "summary": "",
+   "category": "community",
+   "weight": 1.1,
+   "points": 171,
+   "comments": 150,
+   "authors": "",
+   "extra": {
+    "hn_id": "50869544",
+    "hn_url": "https://news.ycombinator.com/item?id=50869544",
+    "also_on": [
+     "TechCrunch AI"
+    ]
+   },
+   "score": 26.93,
+   "id": "7b80714dd5f9",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "OpenAI claims a proof of Schanuel's conjecture [pdf]",
+   "url": "https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/paper.pdf",
+   "source_id": "hn",
+   "source_name": "Hacker News",
+   "published": "2026-12-12T21:35:37+00:00",
+   "summary": "",
+   "category": "community",
+   "weight": 1.1,
+   "points": 117,
+   "comments": 74,
+   "authors": "",
+   "extra": {
+    "hn_id": "50869920",
+    "hn_url": "https://news.ycombinator.com/item?id=50869920"
+   },
+   "score": 26.69,
+   "id": "0e67e2b1988a",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "OpenAI details Codex's Persistent Mode for keeping GPT-6.3 Astra working without repeated prompts",
+   "url": "https://the-decoder.com/openai-details-codexs-persistent-mode-for-keeping-gpt-6-3-astra-working-without-repeated-prompts/",
+   "source_id": "the-decoder",
+   "source_name": "The Decoder",
+   "published": "2026-12-12T18:41:18+00:00",
+   "summary": "OpenAI explains how Codex's Persistent Mode is designed to let GPT-6.3 Astra tackle multistep projects without repeated prompts. From app migrations to 3D scenes, Codex keeps refining its work on its own and uses no tokens while in the \"Resting\" state. The trade-off: users may hit their usage limits sooner on some tasks.",
+   "category": "product",
+   "weight": 1.3,
+   "points": 0,
+   "comments": 0,
+   "authors": "Matthias Bastian",
+   "extra": {
+    "arxiv_id": "",
+    "also_on": [
+     "MarkTechPost"
+    ]
+   },
+   "score": 23.35,
+   "id": "2238ada0fabc",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "Anthropic employees using newfound wealth to build sprawling doomsday compounds",
+   "url": "https://www.the-express.com/news/us-news/221359/anthropic-employees-wealth-doomsday-compounds",
+   "source_id": "hn",
+   "source_name": "Hacker News",
+   "published": "2026-12-12T18:43:23+00:00",
+   "summary": "",
+   "category": "community",
+   "weight": 1.1,
+   "points": 67,
+   "comments": 53,
+   "authors": "",
+   "extra": {
+    "hn_id": "50868206",
+    "hn_url": "https://news.ycombinator.com/item?id=50868206"
+   },
+   "score": 24.46,
+   "id": "c0a9c6f2e9ab",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "Algebraic Independence of Odd Zeta Values [pdf]",
+   "url": "https://github.com/openai/math/blob/main/preprints/Algebraic-independence-of-odd-zeta-values-December-11-2026/paper.pdf",
+   "source_id": "hn",
+   "source_name": "Hacker News",
+   "published": "2026-12-12T22:26:36+00:00",
+   "summary": "",
+   "category": "community",
+   "weight": 1.1,
+   "points": 62,
+   "comments": 20,
+   "authors": "",
+   "extra": {
+    "hn_id": "50870425",
+    "hn_url": "https://news.ycombinator.com/item?id=50870425"
+   },
+   "score": 23.21,
+   "id": "4b4fceafa0aa",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  }
+ ],
+ "sections": [
+  {
+   "key": "product",
+   "total": 6,
+   "ids": [
+    "94a2fbad0544",
+    "f2bb8f83a923",
+    "779cde238b31",
+    "4ec6e0e40070",
+    "b27c0d1f1583",
+    "51fac5694a01"
+   ]
+  },
+  {
+   "key": "research",
+   "total": 2,
+   "ids": [
+    "729b653bb0f9",
+    "10d0acfd113c"
+   ]
+  },
+  {
+   "key": "opensource",
+   "total": 1,
+   "ids": [
+    "2f9906a1bf13"
+   ]
+  },
+  {
+   "key": "business",
+   "total": 1,
+   "ids": [
+    "4210677cd705"
+   ]
+  },
+  {
+   "key": "community",
+   "total": 6,
+   "ids": [
+    "fb37ae119905",
+    "16f355565e54",
+    "5540c1aef041",
+    "c72f2b3f97a3",
+    "ac431bb7c92b",
+    "1ad488197ae5"
+   ]
+  },
+  {
+   "key": "news",
+   "total": 4,
+   "ids": [
+    "bde34bdc82a9",
+    "e669df20c9bc",
+    "f025a0ffb0e0",
+    "ba5438bb690b"
+   ]
+  }
+ ],
+ "items": [
+  {
+   "title": "OpenAI reportedly sees major revenue slowdown",
+   "url": "https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98",
+   "source_id": "hn",
+   "source_name": "Hacker News",
+   "published": "2026-12-12T21:00:02+00:00",
+   "summary": "",
+   "category": "community",
+   "weight": 1.1,
+   "points": 171,
+   "comments": 150,
+   "authors": "",
+   "extra": {
+    "hn_id": "50869544",
+    "hn_url": "https://news.ycombinator.com/item?id=50869544",
+    "also_on": [
+     "TechCrunch AI"
+    ]
+   },
+   "score": 26.93,
+   "id": "7b80714dd5f9",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "OpenAI claims a proof of Schanuel's conjecture [pdf]",
+   "url": "https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/paper.pdf",
+   "source_id": "hn",
+   "source_name": "Hacker News",
+   "published": "2026-12-12T21:35:37+00:00",
+   "summary": "",
+   "category": "community",
+   "weight": 1.1,
+   "points": 117,
+   "comments": 74,
+   "authors": "",
+   "extra": {
+    "hn_id": "50869920",
+    "hn_url": "https://news.ycombinator.com/item?id=50869920"
+   },
+   "score": 26.69,
+   "id": "0e67e2b1988a",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "OpenAI details Codex's Persistent Mode for keeping GPT-6.3 Astra working without repeated prompts",
+   "url": "https://the-decoder.com/openai-details-codexs-persistent-mode-for-keeping-gpt-6-3-astra-working-without-repeated-prompts/",
+   "source_id": "the-decoder",
+   "source_name": "The Decoder",
+   "published": "2026-12-12T18:41:18+00:00",
+   "summary": "OpenAI explains how Codex's Persistent Mode is designed to let GPT-6.3 Astra tackle multistep projects without repeated prompts. From app migrations to 3D scenes, Codex keeps refining its work on its own and uses no tokens while in the \"Resting\" state. The trade-off: users may hit their usage limits sooner on some tasks.",
+   "category": "product",
+   "weight": 1.3,
+   "points": 0,
+   "comments": 0,
+   "authors": "Matthias Bastian",
+   "extra": {
+    "arxiv_id": "",
+    "also_on": [
+     "MarkTechPost"
+    ]
+   },
+   "score": 23.35,
+   "id": "2238ada0fabc",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "Anthropic employees using newfound wealth to build sprawling doomsday compounds",
+   "url": "https://www.the-express.com/news/us-news/221359/anthropic-employees-wealth-doomsday-compounds",
+   "source_id": "hn",
+   "source_name": "Hacker News",
+   "published": "2026-12-12T18:43:23+00:00",
+   "summary": "",
+   "category": "community",
+   "weight": 1.1,
+   "points": 67,
+   "comments": 53,
+   "authors": "",
+   "extra": {
+    "hn_id": "50868206",
+    "hn_url": "https://news.ycombinator.com/item?id=50868206"
+   },
+   "score": 24.46,
+   "id": "c0a9c6f2e9ab",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "Algebraic Independence of Odd Zeta Values [pdf]",
+   "url": "https://github.com/openai/math/blob/main/preprints/Algebraic-independence-of-odd-zeta-values-December-11-2026/paper.pdf",
+   "source_id": "hn",
+   "source_name": "Hacker News",
+   "published": "2026-12-12T22:26:36+00:00",
+   "summary": "",
+   "category": "community",
+   "weight": 1.1,
+   "points": 62,
+   "comments": 20,
+   "authors": "",
+   "extra": {
+    "hn_id": "50870425",
+    "hn_url": "https://news.ycombinator.com/item?id=50870425"
+   },
+   "score": 23.21,
+   "id": "4b4fceafa0aa",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "Cloudflare Releases Clef 2, an Open-Weight Decision Model on Workers AI",
+   "url": "https://www.marktechpost.com/2026/12/12/cloudflare-clef-2-decision-model-workers-ai/",
+   "source_id": "marktechpost",
+   "source_name": "MarkTechPost",
+   "published": "2026-12-13T02:41:28+00:00",
+   "summary": "Cloudflare released Clef 2, an Apache 2.0 decision model on a Qwen4 mixture-of-experts backbone. It reads text, JSON and up to 32 images, returns probabilities instead of text, and costs $0.24 per million input tokens.",
+   "category": "product",
+   "weight": 0.9,
+   "points": 0,
+   "comments": 0,
+   "authors": "Asif Razzaq",
+   "extra": {
+    "arxiv_id": ""
+   },
+   "score": 18.35,
+   "id": "94a2fbad0544",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "OpenAI’s new water and power numbers are missing the big picture",
+   "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+   "source_id": "verge-ai",
+   "source_name": "The Verge AI",
+   "published": "2026-12-12T12:24:57-05:00",
+   "summary": "OpenAI is measuring its environmental impact in sesame seeds and seconds of TV watched, not the toll data centers actually take in communities. In a new technical report and blog post published this week, OpenAI revealed that a single ChatGPT query uses a median 0.33 watt-hours of energy - or roughly 15 seconds of television […]",
+   "category": "product",
+   "weight": 1.15,
+   "points": 0,
+   "comments": 0,
+   "authors": "",
+   "extra": {
+    "arxiv_id": ""
+   },
+   "score": 18.22,
+   "id": "f2bb8f83a923",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "Real-world business test shows leading AI agents still cannot turn a profit",
+   "url": "https://the-decoder.com/three-leading-ai-models-each-got-1000-to-start-a-business-and-all-15-companies-lost-money/",
+   "source_id": "the-decoder",
+   "source_name": "The Decoder",
+   "published": "2026-12-12T11:58:53+00:00",
+   "summary": "Andon Labs gave three leading AI models—GPT-6.2 Astra, Claude Fable 5.2, and Gemini 4 Neon—$1,000 per venture to start real businesses. None of the 15 startups turned a profit. GPT cut spending but couldn't land a customer, Claude made the most sales, and Gemini misrepresented an account holder's identity.",
+   "category": "product",
+   "weight": 1.3,
+   "points": 0,
+   "comments": 0,
+   "authors": "Tomislav Bezmalinović",
+   "extra": {
+    "arxiv_id": ""
+   },
+   "score": 18.0,
+   "id": "779cde238b31",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)",
+   "url": "https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/",
+   "source_id": "simonw",
+   "source_name": "Simon Willison",
+   "published": "2026-12-12T23:54:53+00:00",
+   "summary": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12) This video introduces the brand new datasette-auth-atproto plugin for Datasette, which adds the ability to \"Sign in with Bluesky\", or any other AT Protocol identity, to your Datasette instance. Unlike datasette-auth-github , this plugin does not require you to first configure an OAuth provider with a third party service. Install the plugin and it will start working straight away. Here's full…",
+   "category": "product",
+   "weight": 1.0,
+   "points": 0,
+   "comments": 0,
+   "authors": "",
+   "extra": {
+    "arxiv_id": ""
+   },
+   "score": 16.97,
+   "id": "4ec6e0e40070",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "Britain's AI safety watchdog laid out its first playbook for frontier models",
+   "url": "https://the-decoder.com/britains-ai-safety-watchdog-laid-out-its-first-playbook-for-frontier-models/",
+   "source_id": "the-decoder",
+   "source_name": "The Decoder",
+   "published": "2026-12-12T17:18:55+00:00",
+   "summary": "The UK's AI Security Institute has released its first three technical guidelines, outlining how frontier AI developers should monitor their systems, report on their research, and document risks. Anthropic, Google Deepmind, and OpenAI gave feedback on earlier drafts, but the institute says following the guidelines alone isn't enough to consider a developer safe.",
+   "category": "product",
+   "weight": 1.3,
+   "points": 0,
+   "comments": 0,
+   "authors": "Matthias Bastian",
+   "extra": {
+    "arxiv_id": ""
+   },
+   "score": 16.67,
+   "id": "b27c0d1f1583",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "WhatsApp Is Launching a Scam Alert Tool. Here’s How It Works",
+   "url": "https://www.wired.com/story/whatsapp-launches-a-scam-alert-tool-heres-how-it-works-and-how-to-turn-it-on/",
+   "source_id": "wired-ai",
+   "source_name": "WIRED AI",
+   "published": "2026-12-12T10:30:00+00:00",
+   "summary": "The new feature uses AI running locally on the device to detect potential scams, temporarily suspend chats, and offer alternatives to protect users.",
+   "category": "product",
+   "weight": 1.05,
+   "points": 0,
+   "comments": 0,
+   "authors": "Fernanda González",
+   "extra": {
+    "arxiv_id": ""
+   },
+   "score": 11.76,
+   "id": "51fac5694a01",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "OpenAI, Google, and Anthropic rely on the same small group of data suppliers, study finds",
+   "url": "https://the-decoder.com/openai-google-and-anthropic-rely-on-the-same-small-group-of-data-suppliers-study-finds/",
+   "source_id": "the-decoder",
+   "source_name": "The Decoder",
+   "published": "2026-12-12T12:20:45+00:00",
+   "summary": "OpenAI, Google, and Anthropic get their training data from a surprisingly small group of shared suppliers, according to a study posted on arXiv. Researchers analyzed 1,950 supplier relationships and found that an outage or data tampering at a company like Scale AI could affect several competing developers at once. The supply network also splits along national lines into US and Chinese clusters.",
+   "category": "research",
+   "weight": 1.3,
+   "points": 0,
+   "comments": 0,
+   "authors": "Matthias Bastian",
+   "extra": {
+    "arxiv_id": ""
+   },
+   "score": 20.18,
+   "id": "729b653bb0f9",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "Researchers derailed AI cyberattacks with video games",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+   "source_id": "verge-ai",
+   "source_name": "The Verge AI",
+   "published": "2026-12-12T14:13:34-05:00",
+   "summary": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perform a security assessment of a vulnerable AWS environment. But the researchers left roadblocks in their way, in the form of games modeled on Tetris, Space Invaders, Breakout, […]",
+   "category": "research",
+   "weight": 1.15,
+   "points": 0,
+   "comments": 0,
+   "authors": "",
+   "extra": {
+    "arxiv_id": ""
+   },
+   "score": 16.12,
+   "id": "10d0acfd113c",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "Molmo 3 brings open-source 3D spatial understanding to compact vision models",
+   "url": "https://the-decoder.com/molmo-3-brings-open-source-3d-spatial-understanding-to-compact-vision-models/",
+   "source_id": "the-decoder",
+   "source_name": "The Decoder",
+   "published": "2026-12-12T12:41:15+00:00",
+   "summary": "The Allen Institute for AI has released Molmo 3, an open vision model that estimates distances, tells which way surfaces face, and detects objects in 3D. Its 4-billion- and 8-billion-parameter versions beat much larger API models like Gemini 4 Argon and GPT-6 Astra at estimating depth. It also shows clear advantages as the basis for a robot controller.",
+   "category": "opensource",
+   "weight": 1.3,
+   "points": 0,
+   "comments": 0,
+   "authors": "Jonathan Kemper",
+   "extra": {
+    "arxiv_id": ""
+   },
+   "score": 16.35,
+   "id": "2f9906a1bf13",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "OpenAI reportedly misses nearly all November targets while still eyeing a 2027 IPO",
+   "url": "https://the-decoder.com/openai-reportedly-misses-nearly-all-november-targets-while-still-eyeing-a-2027-ipo/",
+   "source_id": "the-decoder",
+   "source_name": "The Decoder",
+   "published": "2026-12-12T11:01:38+00:00",
+   "summary": "OpenAI missed nearly all its quarterly targets in November, falling 42 percent short in its enterprise business, according to The Wall Street Journal. The main reason was a weak launch for GPT-6.2 Astra. Still, the company is sticking to plans for an IPO in the first half of 2027. It has to if it doesn't want Anthropic to leave it behind.",
+   "category": "business",
+   "weight": 1.3,
+   "points": 0,
+   "comments": 0,
+   "authors": "Matthias Bastian",
+   "extra": {
+    "arxiv_id": ""
+   },
+   "score": 16.52,
+   "id": "4210677cd705",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "The abc conjecture [pdf]",
+   "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
+   "source_id": "hn",
+   "source_name": "Hacker News",
+   "published": "2026-12-12T18:11:14+00:00",
+   "summary": "",
+   "category": "community",
+   "weight": 1.1,
+   "points": 558,
+   "comments": 523,
+   "authors": "",
+   "extra": {
+    "hn_id": "50867875",
+    "hn_url": "https://news.ycombinator.com/item?id=50867875"
+   },
+   "score": 23.1,
+   "id": "fb37ae119905",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "AI has cracked Russia's doomsday radio, the most famous numbers station",
+   "url": "https://100toolkit.com/blog/uvb-76/",
+   "source_id": "hn",
+   "source_name": "Hacker News",
+   "published": "2026-12-12T21:12:56+00:00",
+   "summary": "",
+   "category": "community",
+   "weight": 1.1,
+   "points": 50,
+   "comments": 21,
+   "authors": "",
+   "extra": {
+    "hn_id": "50869673",
+    "hn_url": "https://news.ycombinator.com/item?id=50869673"
+   },
+   "score": 22.29,
+   "id": "16f355565e54",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "Show HN: Fixing IKEA's locked air monitor by writing to its sensor's I²C bus",
+   "url": "https://github.com/tuct/alpstuga-esphome",
+   "source_id": "hn",
+   "source_name": "Hacker News",
+   "published": "2026-12-12T18:35:46+00:00",
+   "summary": "",
+   "category": "community",
+   "weight": 1.1,
+   "points": 104,
+   "comments": 34,
+   "authors": "",
+   "extra": {
+    "hn_id": "50868134",
+    "hn_url": "https://news.ycombinator.com/item?id=50868134"
+   },
+   "score": 22.02,
+   "id": "5540c1aef041",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "Show HN: Hacker News Power Tools",
+   "url": "https://veeragoni.github.io/hackernews-powertools/",
+   "source_id": "hn",
+   "source_name": "Hacker News",
+   "published": "2026-12-12T17:58:30+00:00",
+   "summary": "",
+   "category": "community",
+   "weight": 1.1,
+   "points": 39,
+   "comments": 21,
+   "authors": "",
+   "extra": {
+    "hn_id": "50867755",
+    "hn_url": "https://news.ycombinator.com/item?id=50867755"
+   },
+   "score": 20.32,
+   "id": "c72f2b3f97a3",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "Show HN: No Slop UI",
+   "url": "https://no-slop-ui.dev/",
+   "source_id": "hn",
+   "source_name": "Hacker News",
+   "published": "2026-12-12T12:34:40+00:00",
+   "summary": "",
+   "category": "community",
+   "weight": 1.1,
+   "points": 169,
+   "comments": 116,
+   "authors": "",
+   "extra": {
+    "hn_id": "50865101",
+    "hn_url": "https://news.ycombinator.com/item?id=50865101"
+   },
+   "score": 19.71,
+   "id": "ac431bb7c92b",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "One-shot fifteen minute game creation as an AI benchmark",
+   "url": "https://news.ycombinator.com/item?id=50864361",
+   "source_id": "hn",
+   "source_name": "Hacker News",
+   "published": "2026-12-12T10:19:00+00:00",
+   "summary": "",
+   "category": "community",
+   "weight": 1.1,
+   "points": 36,
+   "comments": 23,
+   "authors": "",
+   "extra": {
+    "hn_id": "50864361",
+    "hn_url": "https://news.ycombinator.com/item?id=50864361"
+   },
+   "score": 17.38,
+   "id": "1ad488197ae5",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+   "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+   "source_id": "techcrunch-ai",
+   "source_name": "TechCrunch AI",
+   "published": "2026-12-12T18:00:00+00:00",
+   "summary": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety.",
+   "category": "news",
+   "weight": 1.2,
+   "points": 0,
+   "comments": 0,
+   "authors": "Rebecca Bellan",
+   "extra": {
+    "arxiv_id": ""
+   },
+   "score": 22.01,
+   "id": "bde34bdc82a9",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "Google may have paused its work with data labeling startup Mercor",
+   "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+   "source_id": "techcrunch-ai",
+   "source_name": "TechCrunch AI",
+   "published": "2026-12-12T20:50:56+00:00",
+   "summary": "The news is ostensibly unrelated to accusations about Mercor's business in China.",
+   "category": "news",
+   "weight": 1.2,
+   "points": 0,
+   "comments": 0,
+   "authors": "Anthony Ha",
+   "extra": {
+    "arxiv_id": ""
+   },
+   "score": 17.43,
+   "id": "e669df20c9bc",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "datasette-auth-atproto 0.1",
+   "url": "https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/",
+   "source_id": "simonw",
+   "source_name": "Simon Willison",
+   "published": "2026-12-12T23:35:39+00:00",
+   "summary": "Release: datasette-auth-atproto 0.1 A new authentication plugin for Datasette, and the subject of today's advent video . It lets you sign in to any Datasette instance using a Bluesky account or other compatible AT Protocol identifier. The experience feels a lot like OpenAI, even to the point of using a URL-like identifier (my Bluesky/AT Protocol handle is simonwillison.net ) as the identity to kick off the sign in process. My favorite thing about sign in with Bluesky/AT Protocol though is that…",
+   "category": "news",
+   "weight": 1.0,
+   "points": 0,
+   "comments": 0,
+   "authors": "",
+   "extra": {
+    "arxiv_id": ""
+   },
+   "score": 16.8,
+   "id": "f025a0ffb0e0",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "AI Security Risks Have Created a ‘Closing Window of Peril’",
+   "url": "https://www.wired.com/story/kernel-panic-jen-easterly-ai-encryption-security/",
+   "source_id": "wired-ai",
+   "source_name": "WIRED AI",
+   "published": "2026-12-12T13:00:00+00:00",
+   "summary": "Former CISA chief Jen Easterly sits down with WIRED to reveal how she’s thinking about this moment of hacks, outages, and fear.",
+   "category": "news",
+   "weight": 1.05,
+   "points": 0,
+   "comments": 0,
+   "authors": "Lily Hay Newman, Matt Burgess",
+   "extra": {
+    "arxiv_id": ""
+   },
+   "score": 12.01,
+   "id": "ba5438bb690b",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  }
+ ]
+}

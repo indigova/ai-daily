@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI 日报 · 2026-12-15</title>
+<style>
+:root {
+  --bg: #faf8f5;
+  --card: #ffffff;
+  --ink: #1c1a17;
+  --muted: #6f6a63;
+  --line: #e7e1d8;
+  --accent: #c2410c;
+  --accent-soft: #fdece3;
+  --ok: #15803d;
+  --warn: #b45309;
+  --bad: #b91c1c;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #111110;
+    --card: #1a1917;
+    --ink: #ece8e1;
+    --muted: #a29b91;
+    --line: #2e2b27;
+    --accent: #fb923c;
+    --accent-soft: #33201483;
+    --ok: #4ade80;
+    --warn: #fbbf24;
+    --bad: #f87171;
+  }
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0; background: var(--bg); color: var(--ink);
+  font-family: "Noto Sans SC", "PingFang SC", "Microsoft YaHei", system-ui, -apple-system, sans-serif;
+  line-height: 1.7;
+}
+.wrap { max-width: 880px; margin: 0 auto; padding: 48px 24px 80px; }
+header.top { border-bottom: 2px solid var(--ink); padding-bottom: 20px; margin-bottom: 12px; }
+.eyebrow { font-size: 12px; letter-spacing: .22em; text-transform: uppercase; color: var(--accent); font-weight: 700; }
+h1 { font-size: 40px; line-height: 1.15; margin: 6px 0 10px; letter-spacing: -.02em; }
+.sub { color: var(--muted); font-size: 14px; }
+.chips { display: flex; flex-wrap: wrap; gap: 8px; margin: 22px 0 34px; }
+.chips a {
+  font-size: 13px; color: var(--ink); text-decoration: none;
+  border: 1px solid var(--line); background: var(--card);
+  padding: 5px 12px; border-radius: 999px;
+}
+.chips a:hover { border-color: var(--accent); color: var(--accent); }
+h2 {
+  font-size: 13px; letter-spacing: .18em; text-transform: uppercase;
+  margin: 46px 0 18px; padding-bottom: 8px; border-bottom: 1px solid var(--line);
+  color: var(--accent); font-weight: 700;
+}
+.highlights { list-style: none; padding: 0; margin: 0; }
+.highlights li { display: flex; gap: 14px; padding: 12px 0; border-bottom: 1px dashed var(--line); }
+.highlights .n { color: var(--accent); font-weight: 700; font-variant-numeric: tabular-nums; min-width: 20px; }
+.highlights a { color: var(--ink); text-decoration: none; font-weight: 600; }
+.highlights a:hover { color: var(--accent); }
+.summary { margin: 0; padding-left: 20px; }
+.summary li { margin: 7px 0; }
+.muted { color: var(--muted); font-size: 14px; }
+.badge { border: 1px solid var(--line); border-radius: 999px; padding: 1px 8px; font-size: 12px; }
+.badge.imp { color: var(--accent); border-color: currentColor; letter-spacing: 1px; }
+.badge.outlook-positive { color: #16a34a; border-color: #16a34a; }
+.badge.outlook-negative { color: #dc2626; border-color: #dc2626; }
+.badge.outlook-mixed { color: #d97706; border-color: #d97706; }
+.badge.outlook-neutral { color: var(--muted); border-color: var(--line); }
+.note {
+  margin: 8px 0 0; padding: 8px 12px; font-size: 14.5px;
+  background: var(--accent-soft); border-left: 3px solid var(--accent);
+  border-radius: 0 6px 6px 0;
+}
+.note .tag { color: var(--accent); font-weight: 700; margin-right: 8px; font-size: 12.5px; }
+code { background: var(--accent-soft); padding: 1px 5px; border-radius: 4px; font-size: .92em; }
+.item { padding: 18px 0; border-bottom: 1px solid var(--line); }
+.item:last-child { border-bottom: none; }
+.item h3 { font-size: 18px; line-height: 1.45; margin: 0 0 6px; }
+.item h3 a { color: var(--ink); text-decoration: none; }
+.item h3 a:hover { color: var(--accent); text-decoration: underline; text-underline-offset: 3px; }
+.meta { font-size: 12.5px; color: var(--muted); display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 8px; }
+.meta .src { color: var(--accent); font-weight: 600; }
+.item p { margin: 0; font-size: 15px; color: var(--ink); opacity: .88; }
+.item p a, .summary a { color: var(--accent); text-decoration: underline; text-underline-offset: 2px; }
+.foot { margin-top: 48px; padding-top: 18px; border-top: 1px solid var(--line); font-size: 13px; color: var(--muted); }
+table { width: 100%; border-collapse: collapse; font-size: 13px; }
+th, td { text-align: left; padding: 7px 10px; border-bottom: 1px solid var(--line); }
+th { color: var(--muted); font-weight: 600; }
+.ok { color: var(--ok); }
+.warn { color: var(--warn); }
+.bad { color: var(--bad); }
+@media (max-width: 560px) {
+  .wrap { padding: 30px 16px 60px; }
+  h1 { font-size: 30px; }
+}
+@media print {
+  body { background: #fff; }
+  .chips { display: none; }
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="top">
+  <div class="eyebrow">AI DAILY · 2026-12-15</div>
+  <h1>AI 日报 · 2026年12月15日</h1>
+</header>
+<div class="sub">周二 ｜ 统计窗口 12-14 16:45 → 12-15 18:45 ｜ 来源 12/15 ｜ 抓取 63 · 去重 61 · 精选 36 条</div>
+<nav class="chips"><a href="#summary">今日速览</a><a href="#product">模型与产品</a><a href="#business">行业与商业</a><a href="#community">社区热议</a><a href="#news">其他动态</a></nav>
+<h2 id="summary">今日速览</h2>
+<p>今天的主线是智能体从演示走向产品化：OpenAI 把 Work 模式并入常规对话，DeepSeek 用并行工具调用提速，Google 推出 Gemini Agent，Nubank 则把 MCP 服务器开放给 AI 代理，说明“代理可用性”正成为竞争焦点。商业层面，Perplexity 以 350 亿美元估值融资、Oracle 宣称 AI 基建资金充足，算力叙事仍在延续；同时监管与安全议题开始抬头，涉及政府主导的免费 AI 服务和密码学研究限制。</p>
+<ul class="summary"><li><strong>代理产品化</strong>：OpenAI 取消独立的 Work 模式，把复杂任务自动切换到更高推理档位，并与 Codex 共享 token 额度，代理能力被收进日常对话。https://www.the-decoder.com/openai-is-folding-chatgpts-work-agent-mode-into-regular-chat/</li><li><strong>工具调用提速</strong>：DeepSeek 的 V4.1-Flash-1214 更新加入并行工具调用和扩展的电脑控制，重点在降低代理执行延迟。https://www.the-decoder.com/deepseek-v4-1-flash-1214-update/</li><li><strong>金融场景接入</strong>：巴西 Nubank 将为 AI 代理提供 MCP 服务器，银行系统开始以标准协议向外部代理开放能力。https://news.ycombinator.com/item?id=0721c70eb7f0</li><li><strong>估值与算力</strong>：Perplexity 以 350 亿美元估值完成融资，Nvidia 参与；Oracle 则称其 AI 基建到 2030 年“资金充足”，回应看空声音。https://www.the-decoder.com/perplexity-raises-at-35b-valuation/</li><li><strong>安全与监管</strong>：有专家指出，阻止 AI 参与密码学研究可能反噬网络安全；韩国则推出政府支持的免费 AI 服务，与 ChatGPT 竞争。https://www.the-decoder.com/blocking-ai-from-cryptography-research-could-backfire/</li><li><strong>研究争议</strong>：Anthropic 发布被有意混淆的 Lean 证明来支撑其声称的结论，可验证性因此打折扣。https://news.ycombinator.com/item?id=815cb263084e</li></ul>
+<h2 id="product">模型与产品</h2>
+<article class="item"><h3><a href="https://the-decoder.com/googles-new-gemini-agent-and-gemini-4-live-turn-ai-into-an-autonomous-assistant/">Google&#x27;s new Gemini agent and Gemini 4 Live turn AI into an autonomous assistant</a></h3><div class="meta"><span class="src">The Decoder</span><span>02:52</span><span>Matthias Bastian</span><span class="badge imp">重要性 ★★★★★</span><span class="badge outlook-positive">前景 看好</span></div><p class="note"><span class="tag">点评</span>Gemini代理整合问答、计划与后台任务并主动晨间汇报，标志Google把助手推向自主执行，四国首发显示谨慎但方向明确。</p><p>Google is turning Gemini into an everyday assistant that can act on its own. The new Gemini agent brings questions, plans, and background tasks into one ongoing conversation, connects to Google apps, and checks in each morning without being asked. The agent is launching in four countries first, while Gemini 4 Live is rolling out worldwide in more than 70 languages.</p></article>
+<article class="item"><h3><a href="https://the-decoder.com/openai-launches-skydive-to-let-chatgpt-control-computers-via-live-video/">OpenAI launches Skydive to let ChatGPT control computers via live video</a></h3><div class="meta"><span class="src">The Decoder</span><span>04:08</span><span>Matthias Bastian</span><span class="badge imp">重要性 ★★★★☆</span><span class="badge outlook-positive">前景 看好</span></div><p class="note"><span class="tag">点评</span>从逐帧截图改为实时视频流，显著提升电脑操作代理的响应速度，是桌面代理从演示走向可用的关键工程改进。</p><p>OpenAI&#x27;s new &quot;Skydive&quot; adds much faster computer use to the ChatGPT app for macOS. Instead of analyzing one screenshot at a time, the AI watches a live feed of the screen.</p></article>
+<article class="item"><h3><a href="https://the-decoder.com/deepseeks-v4-1-flash-1214-update-speeds-up-agents-with-parallel-tool-calls-and-expanded-computer-control/">DeepSeek&#x27;s V4.1-Flash-1214 update speeds up agents with parallel tool calls and expanded computer control</a></h3><div class="meta"><span class="src">The Decoder</span><span>00:07</span><span>Matthias Bastian</span><span class="badge imp">重要性 ★★★★☆</span><span class="badge outlook-mixed">前景 分化</span></div><p class="note"><span class="tag">点评</span>并行工具调用提升代理效率，但基准仍落后闭源且差距或扩大，DeepSeek靠价格维持竞争力，开源阵营分化加剧。</p><p>Deepseek is updating V4.1-Flash with parallel tool calls that it says should help agents complete tasks much faster. Despite a big jump in benchmark scores, the model still trails the leading proprietary models by a substantial margin, and the gap may even be widening a little. But Deepseek&#x27;s prices remain well below those of its Western competitors in some cases.</p></article>
+<article class="item"><h3><a href="https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use">OpenAI claims ChatGPT will use your computer faster than you can with Skydive</a></h3><div class="meta"><span class="src">The Verge AI</span><span>03:34</span><span class="badge imp">重要性 ★★★★☆</span><span class="badge outlook-positive">前景 看好</span></div><p class="note"><span class="tag">点评</span>Skydive依托GPT-6.1 Terra实现高速电脑控制，若速度优势成立，将把桌面代理竞争从能力比拼推向效率比拼。</p><p>OpenAI is rolling out a big upgrade to ChatGPT&#x27;s macOS desktop app, saying it can now control your computer to get things done &quot;in a fraction of the time it would take a human.&quot; It&#x27;s calling the speedier interface Skydive, and it operates using OpenAI&#x27;s new GPT-6.1 Terra model, allowing it to click through apps, […]</p></article>
+<article class="item"><h3><a href="https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/">Google’s new Gemini agent takes on Muse and Instinct</a></h3><div class="meta"><span class="src">TechCrunch AI</span><span>01:00</span><span>Ivan Mehta</span><span class="badge imp">重要性 ★★★★☆</span><span class="badge outlook-positive">前景 看好</span></div><p class="note"><span class="tag">点评</span>Gemini代理在四国上线，直接对标Meta的Muse与Instinct，代理赛道进入头部正面竞争，用户迁移成本成为关键变量。</p><p>Google is making the new Gemini agent available to users in the U.S., Canada, Australia, and South Korea.</p></article>
+<article class="item"><h3><a href="https://www.wired.com/story/google-takes-on-metas-muse-with-gemini-agent/">Google Takes on Meta’s Muse With Gemini Agent</a></h3><div class="meta"><span class="src">WIRED AI</span><span>01:01</span><span>Reece Rogers</span><span class="badge imp">重要性 ★★★★☆</span><span class="badge outlook-positive">前景 看好</span></div><p class="note"><span class="tag">点评</span>谷歌把助手从问答框推向常驻线程的主动代理，免费策略直接对标Meta Muse，聊天机器人形态的竞争窗口正在关闭。</p><p>Gemini Agent is free, lives in a continuous thread, and taps you on the shoulder before you ask—marking the end of the traditional chatbot era.</p></article>
+<article class="item"><h3><a href="https://www.theverge.com/tech/1055733/google-gemini-ai-agent">Gemini AI is getting a Muse-like agentic makeover</a></h3><div class="meta"><span class="src">The Verge AI</span><span>00:49</span><span class="badge imp">重要性 ★★★☆☆</span><span class="badge outlook-mixed">前景 分化</span></div><p class="note"><span class="tag">点评</span>Gemini改版向Muse式代理靠拢，说明Google在代理形态上处于追赶位置，早期Spark的先发优势未能转化为产品领先。</p><p>Google is giving Gemini a big revamp that makes it look and work more similarly to buzzy AI agents like Meta&#x27;s Muse. Google is playing a little catch-up here. While Google arguably beat Meta to AI agents with the impressive Gemini Spark earlier this year, that was initially gated behind Google&#x27;s AI Ultra plan, and […]</p></article>
+<article class="item"><h3><a href="https://www.marktechpost.com/2026/12/14/best-inference-platforms-kimi-k3-1-pro-deepseek-v4-1-flash/">Best Inference Platforms for Kimi K3.1 Pro and DeepSeek V4.1 Flash (December 2026)</a></h3><div class="meta"><span class="src">MarkTechPost</span><span>08:10</span><span>Asif Razzaq</span><span class="badge imp">重要性 ★★★☆☆</span><span class="badge outlook-positive">前景 看好</span></div><p class="note"><span class="tag">点评</span>Kimi与DeepSeek模型已覆盖30多家推理平台，多供应商格局降低单一依赖，价格与延迟成为选型核心，利好开源生态。</p><p>Kimi K3.1 Pro and DeepSeek V4.1 Flash now run on 30+ inference hosts. We compare price, throughput, latency and agent-task error rates, plus hardware needs and licenses, to find the best provider for each workload.</p></article>
+<article class="item"><h3><a href="https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/">Apple says Siri Recap and Live Rewind won’t ship with its latest software update</a></h3><div class="meta"><span class="src">TechCrunch AI</span><span>03:32</span><span>Sarah Perez</span><span class="badge imp">重要性 ★★★☆☆</span><span class="badge outlook-mixed">前景 分化</span></div><p class="note"><span class="tag">点评</span>Siri音频智能功能再度延期，说明苹果在端侧AI落地节奏上仍落后，但分批推送可降低翻车风险，短期口碑承压。</p><p>Apple says it’s continuing to refine its Audio Intelligence features while rolling out new Siri AI tools across its apps and devices.</p></article>
+<article class="item"><h3><a href="https://simonwillison.net/2026/Dec/14/refactoring-tables/">Refactoring tables in Datasette with &quot;extract columns&quot; (Datasette Advent Day 14)</a></h3><div class="meta"><span class="src">Simon Willison</span><span>07:52</span><span class="badge imp">重要性 ★☆☆☆☆</span><span class="badge outlook-neutral">前景 中性</span></div><p class="note"><span class="tag">点评</span>Datasette新增列拆分重构界面，属开发者工具的小幅迭代，对行业格局无实质影响，仅对数据整理用户有实用价值。</p><p>Refactoring tables in Datasette with &quot;extract columns&quot; (Datasette Advent Day 14) Today&#x27;s demo is a feature that I just landed but have not yet released in an alpha - &quot;extract columns&quot; ( PR here ), which adds a UI to Datasette for refactoring a denormalized table by extracting one or several columns into a separate foreign key relationship table. I&#x27;m evolving Datasette to add more features for cleaning data. This one is a UI over the sqlite-utils extract mechanism, which is becoming a bit of a…</p></article>
+<h2 id="business">行业与商业</h2>
+<article class="item"><h3><a href="https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/">Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build-out</a></h3><div class="meta"><span class="src">TechCrunch AI</span><span>08:46</span><span>Julie Bort</span><span class="badge imp">重要性 ★★★★☆</span><span class="badge outlook-mixed">前景 分化</span></div><p class="note"><span class="tag">点评</span>甲骨文宣称2030年前资金充足，但剩余履约义务与资本开支的缺口暴露AI基建回报周期长，市场对债务扩张的疑虑未消。</p><p>Still, Oracle&#x27;s remaining performance obligations illustrate the gap between capital expenditures and revenue.</p></article>
+<article class="item"><h3><a href="https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/">Perplexity raises at $35B valuation with participation from Nvidia</a></h3><div class="meta"><span class="src">TechCrunch AI</span><span>04:41</span><span>Russell Brandom</span><span class="badge imp">重要性 ★★★★☆</span><span class="badge outlook-positive">前景 看好</span></div><p class="note"><span class="tag">点评</span>350亿美元估值加英伟达入股，验证Perplexity转向企业AI的路径成立，搜索型AI正从消费流量故事切换为B端收入故事。</p><p>Perplexity&#x27;s pivot to enterprise AI is working.</p></article>
+<article class="item"><h3><a href="https://the-decoder.com/blocking-ai-from-cryptography-research-could-backfire-on-cybersecurity-expert-argues/">Blocking AI from cryptography research could backfire on cybersecurity, expert argues</a></h3><div class="meta"><span class="src">The Decoder</span><span>23:19</span><span>Manuel Uth</span><span class="badge imp">重要性 ★★★★☆</span><span class="badge outlook-negative">前景 承压</span></div><p class="note"><span class="tag">点评</span>NSA施压下模型屏蔽密码学能力，安全研究被误伤，等于把攻防知识集中到少数机构手中，长期削弱公共网络安全研究生态。</p><p>After AI-powered attacks on widely used encryption came to light, OpenAI and Anthropic are blocking cryptography-related features in their models under pressure from the NSA. Cryptographer Paul Grubbs warns that the filters also affect legitimate research and give government agencies a dangerous knowledge advantage. For him, this marks the start of a new &quot;crypto war.&quot;</p></article>
+<article class="item"><h3><a href="https://www.theverge.com/tech/1055677/meta-project-vellum-book-scanning">Publishers say Meta planned book-scanning operation to train AI on millions of titles</a></h3><div class="meta"><span class="src">The Verge AI</span><span>23:40</span><span class="badge imp">重要性 ★★★★☆</span><span class="badge outlook-negative">前景 承压</span></div><p class="note"><span class="tag">点评</span>Meta买书扫描再销毁的做法把版权风险从下载转为实体处置，诉讼中曝光的内部文件将加重其侵权举证压力，也抬高行业数据合规成本。</p><p>Meta aimed to avoid book piracy concerns when training its AI models by purchasing millions of physical copies and running them through industrial scanners - potentially destroying them in the process, according to a report from Politico. Internal documents revealed as part of copyright lawsuits against Meta lay out &quot;Project Vellum,&quot; an operation that at […]</p></article>
+<article class="item"><h3><a href="https://the-decoder.com/south-korea-launches-free-government-backed-ai-service-to-rival-chatgpt/">South Korea launches free, government-backed AI service to rival ChatGPT</a></h3><div class="meta"><span class="src">The Decoder</span><span>22:31</span><span>Maximilian Schreiner</span><span class="badge imp">重要性 ★★★☆☆</span><span class="badge outlook-positive">前景 看好</span></div><p class="note"><span class="tag">点评</span>韩国政府自建免费AI服务，意味着主权AI从口号进入采购落地，本土模型厂商将获得稳定订单，但需面对ChatGPT的体验差距。</p><p>South Korea is launching a free, government-backed AI service as an alternative to foreign offerings like ChatGPT.</p></article>
+<article class="item"><h3><a href="https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/">Kara raises $8.2M to cool AI chips with lab-grown diamonds</a></h3><div class="meta"><span class="src">TechCrunch AI</span><span>01:00</span><span>Aditya Mehta</span><span class="badge imp">重要性 ★★☆☆☆</span><span class="badge outlook-neutral">前景 中性</span></div><p class="note"><span class="tag">点评</span>用实验室培育钻石给AI芯片散热，820万美元融资规模偏小，属早期技术验证，能否规模化降本仍待观察。</p><p>Cooling AI chips has become one of the industry’s most stubborn and expensive bottlenecks.</p></article>
+<article class="item"><h3><a href="https://blogs.nvidia.com/blog/investing-when-models-keep-getting-better/">What Should Companies Invest in When AI Models Keep Getting Better?</a></h3><div class="meta"><span class="src">NVIDIA Blog</span><span>01:00</span><span>Joey Conway</span><span class="badge imp">重要性 ★★☆☆☆</span><span class="badge outlook-neutral">前景 中性</span></div><p class="note"><span class="tag">点评</span>英伟达借Nemotron系列输出“模型持续变强时该投什么”的方法论，本质是引导企业绑定其开放栈，属生态营销而非新信息。</p><p>Editor’s note: This post is part of the Nemotron Labs blog series, which explores how the latest open models, datasets and training techniques help businesses build specialized AI systems and applications on NVIDIA platforms. Each post highlights practical ways to use an open stack to deliver real value in production — from transparent research copilots […]</p></article>
+<h2 id="community">社区热议</h2>
+<article class="item"><h3><a href="https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214">DeepSeek v4.1 Flash 1214 after an hour of use</a></h3><div class="meta"><span class="src">Hacker News</span><span>21:59</span><span>HN 176 分</span><span class="badge imp">重要性 ★★★★☆</span><span class="badge outlook-positive">前景 看好</span><span><a href="https://news.ycombinator.com/item?id=50890044">HN 讨论</a></span></div><p class="note"><span class="tag">点评</span>DeepSeek 新版本在 HN 引发实测讨论，说明其迭代节奏已能持续吸引海外开发者关注，性价比路线仍是其核心竞争点。</p></article>
+<article class="item"><h3><a href="https://www.bbc.com/news/articles/cr0qjxl5dkwdo">Anthropic boss says &#x27;we don&#x27;t know how&#x27; AI models work</a></h3><div class="meta"><span class="src">Hacker News</span><span>23:29</span><span>HN 32 分</span><span class="badge imp">重要性 ★★★★☆</span><span class="badge outlook-mixed">前景 分化</span><span><a href="https://news.ycombinator.com/item?id=50891403">HN 讨论</a></span></div><p class="note"><span class="tag">点评</span>头部实验室公开承认可解释性不足，会强化监管对前沿模型透明度的要求，也凸显安全评估与部署之间的张力。</p></article>
+<article class="item"><h3><a href="https://www.recall.ai/blog/ax-app-access">macOS 27.3&#x27;s New Accessibility Permission Will Break Many Desktop Apps</a></h3><div class="meta"><span class="src">Hacker News</span><span>08:00</span><span>HN 37 分</span><span class="badge imp">重要性 ★★★☆☆</span><span class="badge outlook-negative">前景 承压</span><span><a href="https://news.ycombinator.com/item?id=50899045">HN 讨论</a></span></div><p class="note"><span class="tag">点评</span>macOS 收紧无障碍权限会抬高桌面 AI 代理与自动化工具的接入成本，依赖系统级控制的第三方应用面临适配与合规压力。</p></article>
+<article class="item"><h3><a href="https://news.ycombinator.com/item?id=50891739">Launch HN: AgentJam (YC W25) – Allow your agent to speak to any agent on the web</a></h3><div class="meta"><span class="src">Hacker News</span><span>23:50</span><span>HN 71 分</span><span class="badge imp">重要性 ★★★☆☆</span><span class="badge outlook-positive">前景 看好</span></div><p class="note"><span class="tag">点评</span>Agent 间通信协议层创业开始出现，若形成事实标准，可降低多代理协作门槛，但互操作与安全治理仍是落地瓶颈。</p></article>
+<article class="item"><h3><a href="https://ainowinstitute.org/publications/research/same-gig-different-pay">Algorithmic wage experiments destabilize nursing</a></h3><div class="meta"><span class="src">Hacker News</span><span>23:22</span><span>HN 205 分</span><span class="badge imp">重要性 ★★★☆☆</span><span class="badge outlook-negative">前景 承压</span><span><a href="https://news.ycombinator.com/item?id=50891230">HN 讨论</a></span></div><p class="note"><span class="tag">点评</span>算法排班与薪酬实验正在削弱护理岗位稳定性，若缺乏监管，AI 调度可能把效率收益转嫁为一线人员的不确定风险。</p></article>
+<article class="item"><h3><a href="https://github.com/gradiated/grad">Show HN: Grad – open-source post-training stack for developers</a></h3><div class="meta"><span class="src">Hacker News</span><span>01:25</span><span>HN 196 分</span><span class="badge imp">重要性 ★★☆☆☆</span><span class="badge outlook-positive">前景 看好</span><span><a href="https://news.ycombinator.com/item?id=50893397">HN 讨论</a></span></div><p class="note"><span class="tag">点评</span>开源后训练栈降低微调门槛，让中小团队不必从零搭建RLHF流程，但同质化工具增多，差异化将转向数据与评测。</p></article>
+<article class="item"><h3><a href="https://twitter.com/paulg/status/2132515722815316160">Wait till AI turns its attention to papers in the humanities and social sciences</a></h3><div class="meta"><span class="src">Hacker News</span><span>02:25</span><span>HN 199 分</span><span class="badge imp">重要性 ★★☆☆☆</span><span class="badge outlook-neutral">前景 中性</span><span><a href="https://news.ycombinator.com/item?id=50894420">HN 讨论</a></span></div><p class="note"><span class="tag">点评</span>AI 进入人文社科研究将冲击同行评审与学术生产流程，短期更多是工具渗透，长期会重塑论文评价体系。</p></article>
+<article class="item"><h3><a href="https://openai.com/index/meet-skydive/">Skydive</a></h3><div class="meta"><span class="src">Hacker News</span><span>03:02</span><span>HN 1438 分</span><span class="badge imp">重要性 ★☆☆☆☆</span><span class="badge outlook-neutral">前景 中性</span><span>另见 OpenAI</span><span><a href="https://news.ycombinator.com/item?id=50895017">HN 讨论</a></span></div><p class="note"><span class="tag">点评</span>Hacker News上的跳伞项目展示，与AI行业无直接关联，仅反映社区技术趣味内容的日常流动。</p></article>
+<h2 id="news">其他动态</h2>
+<article class="item"><h3><a href="https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/">AI taught robots to think. Now they need to learn to move.</a></h3><div class="meta"><span class="src">MIT Tech Review</span><span>16:24</span><span>Pulkit Agrawal</span><span class="badge imp">重要性 ★★★★☆</span><span class="badge outlook-neutral">前景 中性</span></div><p class="note"><span class="tag">点评</span>具身智能瓶颈正从规划转向本体执行，数据与视频无法替代真机练习，机器人公司需重投运动控制与实机训练。</p><p>Today’s robots are great at planning, but they fail to execute these plans reliably or fast enough. No amount of semantic understanding, internet data, or videos of people doing tasks will solve that, and neither will watching a person. Each job has to be practiced on the robot’s own body. To understand why, look at…</p></article>
+<article class="item"><h3><a href="https://www.wired.com/story/google-nano-banana-3-ai-model-let-me-strip-my-selfie-and-yank-the-briefs-down/">Google’s Latest AI Model Let Me Strip My Selfie—and Yank the Briefs Down</a></h3><div class="meta"><span class="src">WIRED AI</span><span>18:00</span><span>Reece Rogers</span><span class="badge imp">重要性 ★★★★☆</span><span class="badge outlook-negative">前景 承压</span></div><p class="note"><span class="tag">点评</span>图像模型可无提示词完成敏感编辑，说明内容安全护栏仍可被绕过，平台将面临更严的滥用追责与合规审查。</p><p>With Google’s Nano Banana 3, I easily removed my pants in a photo, sliding down the briefs to expose part of my pubic area—all while never typing a single prompt.</p></article>
+<article class="item"><h3><a href="https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/">OpenAI’s Skydive offers high-speed voice-controlled computer use</a></h3><div class="meta"><span class="src">TechCrunch AI</span><span>03:38</span><span>Tim Fernholz</span><span class="badge imp">重要性 ★★★★☆</span><span class="badge outlook-positive">前景 看好</span></div><p class="note"><span class="tag">点评</span>语音直控电脑把代理从对话推进到操作层，若延迟与可靠性达标，将改变桌面工作流入口，也加剧与系统厂商的竞争。</p><p>Skydive allows you to control your computer by speaking to OpenAI&#x27;s models directly.</p></article>
+<article class="item"><h3><a href="https://openai.com/index/is-insurance-the-answer">Is insurance the answer?</a></h3><div class="meta"><span class="src">OpenAI</span><span>02:00</span><span class="badge imp">重要性 ★★★☆☆</span><span class="badge outlook-neutral">前景 中性</span></div><p class="note"><span class="tag">点评</span>用保险与独立评估为前沿代理失控风险定价，是治理思路从禁令转向市场机制的尝试，但承保能力仍取决于评估标准。</p><p>Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.</p></article>
+<article class="item"><h3><a href="https://the-decoder.com/bytedances-seed3d-3-0-generates-3d-objects-with-4k-geometry-and-8k-textures/">ByteDance&#x27;s Seed3D 3.0 generates 3D objects with 4K geometry and 8K textures</a></h3><div class="meta"><span class="src">The Decoder</span><span>02:11</span><span>Matthias Bastian</span><span class="badge imp">重要性 ★★★☆☆</span><span class="badge outlook-positive">前景 看好</span></div><p class="note"><span class="tag">点评</span>字节 3D 生成在精度与可编辑部件上继续推进，面向 3D 打印与机器人仿真，显示其正把生成模型延伸到具身数据管线。</p><p>ByteDance&#x27;s Seed3D 3.0 generates 3D objects with 4K geometry and 8K textures. Users can choose from five levels of precision for tasks ranging from design sketches to 3D printing. The system also breaks complex objects into individually editable parts and produces simulation models for robot testing.</p></article>
+<article class="item"><h3><a href="https://openai.com/index/norad-tracks-santa-2026">OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”</a></h3><div class="meta"><span class="src">OpenAI</span><span>04:00</span><span class="badge imp">重要性 ★☆☆☆☆</span><span class="badge outlook-neutral">前景 中性</span></div><p class="note"><span class="tag">点评</span>节日营销活动，主要作用是品牌曝光与消费级产品拉新，对行业格局和模型能力判断没有实质信息量。</p><p>Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.</p></article>
+<h2>来源状态</h2><table><thead><tr><th>来源</th><th>状态</th><th>条数</th></tr></thead><tbody><tr><td>Hacker News</td><td class="ok">ok 20</td><td>20</td></tr><tr><td>OpenAI</td><td class="ok">ok 1466</td><td>4</td></tr><tr><td>Google DeepMind</td><td class="ok">ok 100</td><td>0</td></tr><tr><td>Hugging Face</td><td class="bad">failed: URLError: &lt;urlopen error [WinError 10060] A connection attempt failed because the connected party di</td><td>0</td></tr><tr><td>The Decoder</td><td class="ok">ok 10</td><td>10</td></tr><tr><td>TechCrunch AI</td><td class="ok">ok 20</td><td>6</td></tr><tr><td>The Verge AI</td><td class="ok">ok 10</td><td>9</td></tr><tr><td>MIT Tech Review</td><td class="ok">ok 10</td><td>3</td></tr><tr><td>WIRED AI</td><td class="ok">ok 10</td><td>5</td></tr><tr><td>Simon Willison</td><td class="ok">ok 30</td><td>3</td></tr><tr><td>MarkTechPost</td><td class="ok">ok 10</td><td>2</td></tr><tr><td>NVIDIA Blog</td><td class="ok">ok 18</td><td>1</td></tr><tr><td>arXiv cs.AI</td><td class="bad">failed: HTTPError: HTTP Error 403: Forbidden</td><td>0</td></tr><tr><td>arXiv cs.LG</td><td class="bad">failed: HTTPError: HTTP Error 403: Forbidden</td><td>0</td></tr><tr><td>arXiv cs.CL</td><td class="ok">ok 0</td><td>0</td></tr></tbody></table>
+<div class="foot">自动生成于 2026-12-15 18:45 ｜ 共抓取 63 条原始条目 ｜ 去重 61 条 ｜ 精选 36 条 ｜ 36 条附 agent 点评</div>
+</div>
+</body>
+</html>

@@ -1,0 +1,19 @@
+{
+  "timezone": "Asia/Shanghai",
+  "window_hours": 26,
+  "llm": {
+    "base_url": "https://api.deepseek.com/v1",
+    "model": "deepseek-chat",
+    "batch_size": 12,
+    "timeout": 120
+  },
+  "limits": {
+    "highlights": 5,
+    "product": 10,
+    "research": 12,
+    "opensource": 8,
+    "business": 8,
+    "community": 8,
+    "news": 6
+  }
+}

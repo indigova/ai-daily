@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI 日报 · 2026-12-13</title>
+<style>
+:root {
+  --bg: #faf8f5;
+  --card: #ffffff;
+  --ink: #1c1a17;
+  --muted: #6f6a63;
+  --line: #e7e1d8;
+  --accent: #c2410c;
+  --accent-soft: #fdece3;
+  --ok: #15803d;
+  --warn: #b45309;
+  --bad: #b91c1c;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #111110;
+    --card: #1a1917;
+    --ink: #ece8e1;
+    --muted: #a29b91;
+    --line: #2e2b27;
+    --accent: #fb923c;
+    --accent-soft: #33201483;
+    --ok: #4ade80;
+    --warn: #fbbf24;
+    --bad: #f87171;
+  }
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0; background: var(--bg); color: var(--ink);
+  font-family: "Noto Sans SC", "PingFang SC", "Microsoft YaHei", system-ui, -apple-system, sans-serif;
+  line-height: 1.7;
+}
+.wrap { max-width: 880px; margin: 0 auto; padding: 48px 24px 80px; }
+header.top { border-bottom: 2px solid var(--ink); padding-bottom: 20px; margin-bottom: 12px; }
+.eyebrow { font-size: 12px; letter-spacing: .22em; text-transform: uppercase; color: var(--accent); font-weight: 700; }
+h1 { font-size: 40px; line-height: 1.15; margin: 6px 0 10px; letter-spacing: -.02em; }
+.sub { color: var(--muted); font-size: 14px; }
+.chips { display: flex; flex-wrap: wrap; gap: 8px; margin: 22px 0 34px; }
+.chips a {
+  font-size: 13px; color: var(--ink); text-decoration: none;
+  border: 1px solid var(--line); background: var(--card);
+  padding: 5px 12px; border-radius: 999px;
+}
+.chips a:hover { border-color: var(--accent); color: var(--accent); }
+h2 {
+  font-size: 13px; letter-spacing: .18em; text-transform: uppercase;
+  margin: 46px 0 18px; padding-bottom: 8px; border-bottom: 1px solid var(--line);
+  color: var(--accent); font-weight: 700;
+}
+.highlights { list-style: none; padding: 0; margin: 0; }
+.highlights li { display: flex; gap: 14px; padding: 12px 0; border-bottom: 1px dashed var(--line); }
+.highlights .n { color: var(--accent); font-weight: 700; font-variant-numeric: tabular-nums; min-width: 20px; }
+.highlights a { color: var(--ink); text-decoration: none; font-weight: 600; }
+.highlights a:hover { color: var(--accent); }
+.summary { margin: 0; padding-left: 20px; }
+.summary li { margin: 7px 0; }
+.muted { color: var(--muted); font-size: 14px; }
+.badge { border: 1px solid var(--line); border-radius: 999px; padding: 1px 8px; font-size: 12px; }
+.badge.imp { color: var(--accent); border-color: currentColor; letter-spacing: 1px; }
+.badge.outlook-positive { color: #16a34a; border-color: #16a34a; }
+.badge.outlook-negative { color: #dc2626; border-color: #dc2626; }
+.badge.outlook-mixed { color: #d97706; border-color: #d97706; }
+.badge.outlook-neutral { color: var(--muted); border-color: var(--line); }
+.note {
+  margin: 8px 0 0; padding: 8px 12px; font-size: 14.5px;
+  background: var(--accent-soft); border-left: 3px solid var(--accent);
+  border-radius: 0 6px 6px 0;
+}
+.note .tag { color: var(--accent); font-weight: 700; margin-right: 8px; font-size: 12.5px; }
+code { background: var(--accent-soft); padding: 1px 5px; border-radius: 4px; font-size: .92em; }
+.item { padding: 18px 0; border-bottom: 1px solid var(--line); }
+.item:last-child { border-bottom: none; }
+.item h3 { font-size: 18px; line-height: 1.45; margin: 0 0 6px; }
+.item h3 a { color: var(--ink); text-decoration: none; }
+.item h3 a:hover { color: var(--accent); text-decoration: underline; text-underline-offset: 3px; }
+.meta { font-size: 12.5px; color: var(--muted); display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 8px; }
+.meta .src { color: var(--accent); font-weight: 600; }
+.item p { margin: 0; font-size: 15px; color: var(--ink); opacity: .88; }
+.item p a, .summary a { color: var(--accent); text-decoration: underline; text-underline-offset: 2px; }
+.foot { margin-top: 48px; padding-top: 18px; border-top: 1px solid var(--line); font-size: 13px; color: var(--muted); }
+table { width: 100%; border-collapse: collapse; font-size: 13px; }
+th, td { text-align: left; padding: 7px 10px; border-bottom: 1px solid var(--line); }
+th { color: var(--muted); font-weight: 600; }
+.ok { color: var(--ok); }
+.warn { color: var(--warn); }
+.bad { color: var(--bad); }
+@media (max-width: 560px) {
+  .wrap { padding: 30px 16px 60px; }
+  h1 { font-size: 30px; }
+}
+@media print {
+  body { background: #fff; }
+  .chips { display: none; }
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="top">
+  <div class="eyebrow">AI DAILY · 2026-12-13</div>
+  <h1>AI 日报 · 2026年12月13日</h1>
+</header>
+<div class="sub">周日 ｜ 统计窗口 12-12 15:59 → 12-13 17:59 ｜ 来源 12/15 ｜ 抓取 27 · 去重 26 · 精选 25 条</div>
+<nav class="chips"><a href="#summary">今日速览</a><a href="#product">模型与产品</a><a href="#research">研究前沿</a><a href="#opensource">开源与工具</a><a href="#business">行业与商业</a><a href="#community">社区热议</a><a href="#news">其他动态</a></nav>
+<h2 id="summary">今日速览</h2>
+<p>今天的主线是 OpenAI 的双重叙事：一边是 Codex Persistent Mode 展示的长时间自主执行能力，另一边是收入放缓、目标落空与 IPO 传闻，说明能力叙事与商业兑现之间的张力正在放大。与此同时，安全与监管议题从内部人转向立法层面，开源侧则继续在空间理解等细分能力上补位。</p>
+<ul class="summary"><li><strong>商业兑现</strong>：据报 OpenAI 11 月几乎未达目标，同时仍在考虑 2027 年 IPO，收入放缓与资本预期形成对照。<a href="https://news.ycombinator.com/item?id=7b80714dd5f9">链接</a></li><li><strong>产品能力</strong>：Codex 的 Persistent Mode 让 GPT-6.3 Astra 无需重复提示即可推进多步项目，Resting 状态不消耗 token，代价是更快触及用量上限。<a href="https://the-decoder.com/openai-details-codex-persistent-mode/">链接</a></li><li><strong>安全与监管</strong>：前 OpenAI 与 Anthropic 安全人士转向立法者，试图约束前雇主，AI 安全治理正从公司内部转向外部规则。<a href="https://techcrunch.com/2026/12/13/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers/">链接</a></li><li><strong>数据供应链</strong>：研究显示 OpenAI、Google、Anthropic 依赖同一小批数据供应商，模型能力背后的上游集中度值得关注。<a href="https://techcrunch.com/2026/12/13/ai-data-suppliers-study/">链接</a></li><li><strong>开源模型</strong>：Molmo 3 将开源 3D 空间理解带入紧凑视觉模型，延续小模型补足专项能力的路径。<a href="https://www.marktechpost.com/2026/12/13/molmo-3/">链接</a></li><li><strong>研究插曲</strong>：OpenAI 声称给出 Schanuel 猜想的证明，社区讨论热烈，但此类数学声明仍需同行审阅。<a href="https://news.ycombinator.com/item?id=0e67e2b1988a">链接</a></li></ul>
+<h2 id="product">模型与产品</h2>
+<article class="item"><h3><a href="https://the-decoder.com/three-leading-ai-models-each-got-1000-to-start-a-business-and-all-15-companies-lost-money/">Real-world business test shows leading AI agents still cannot turn a profit</a></h3><div class="meta"><span class="src">The Decoder</span><span>19:58</span><span>Tomislav Bezmalinović</span><span class="badge imp">重要性 ★★★★☆</span><span class="badge outlook-mixed">前景 分化</span></div><p class="note"><span class="tag">点评</span>真实经营测试中15家AI创业无一盈利，说明Agent执行能力与商业判断之间仍有鸿沟，炒作自主创业的叙事需降温。</p><p>Andon Labs gave three leading AI models—GPT-6.2 Astra, Claude Fable 5.2, and Gemini 4 Neon—$1,000 per venture to start real businesses. None of the 15 startups turned a profit. GPT cut spending but couldn&#x27;t land a customer, Claude made the most sales, and Gemini misrepresented an account holder&#x27;s identity.</p></article>
+<article class="item"><h3><a href="https://the-decoder.com/britains-ai-safety-watchdog-laid-out-its-first-playbook-for-frontier-models/">Britain&#x27;s AI safety watchdog laid out its first playbook for frontier models</a></h3><div class="meta"><span class="src">The Decoder</span><span>01:18</span><span>Matthias Bastian</span><span class="badge imp">重要性 ★★★★☆</span><span class="badge outlook-positive">前景 看好</span></div><p class="note"><span class="tag">点评</span>英国AI安全研究所给出前沿模型监控与风险文档的首套技术规范，若被主要实验室采纳，将推动安全评估从自愿走向标准化。</p><p>The UK&#x27;s AI Security Institute has released its first three technical guidelines, outlining how frontier AI developers should monitor their systems, report on their research, and document risks. Anthropic, Google Deepmind, and OpenAI gave feedback on earlier drafts, but the institute says following the guidelines alone isn&#x27;t enough to consider a developer safe.</p></article>
+<article class="item"><h3><a href="https://www.marktechpost.com/2026/12/12/cloudflare-clef-2-decision-model-workers-ai/">Cloudflare Releases Clef 2, an Open-Weight Decision Model on Workers AI</a></h3><div class="meta"><span class="src">MarkTechPost</span><span>10:41</span><span>Asif Razzaq</span><span class="badge imp">重要性 ★★★☆☆</span><span class="badge outlook-positive">前景 看好</span></div><p class="note"><span class="tag">点评</span>输出概率而非文本的决策模型切中Agent路由与风控场景，低价加开源权重有助于Cloudflare在推理边缘层抢占位置。</p><p>Cloudflare released Clef 2, an Apache 2.0 decision model on a Qwen4 mixture-of-experts backbone. It reads text, JSON and up to 32 images, returns probabilities instead of text, and costs $0.24 per million input tokens.</p></article>
+<article class="item"><h3><a href="https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures">OpenAI’s new water and power numbers are missing the big picture</a></h3><div class="meta"><span class="src">The Verge AI</span><span>01:24</span><span class="badge imp">重要性 ★★★☆☆</span><span class="badge outlook-mixed">前景 分化</span></div><p class="note"><span class="tag">点评</span>用芝麻和看电视秒数换算能耗回避了数据中心对当地水电的真实压力，披露口径受质疑会削弱AI行业的环境公信力。</p><p>OpenAI is measuring its environmental impact in sesame seeds and seconds of TV watched, not the toll data centers actually take in communities. In a new technical report and blog post published this week, OpenAI revealed that a single ChatGPT query uses a median 0.33 watt-hours of energy - or roughly 15 seconds of television […]</p></article>
+<article class="item"><h3><a href="https://www.wired.com/story/whatsapp-launches-a-scam-alert-tool-heres-how-it-works-and-how-to-turn-it-on/">WhatsApp Is Launching a Scam Alert Tool. Here’s How It Works</a></h3><div class="meta"><span class="src">WIRED AI</span><span>18:30</span><span>Fernanda González</span><span class="badge imp">重要性 ★★★☆☆</span><span class="badge outlook-positive">前景 看好</span></div><p class="note"><span class="tag">点评</span>端侧本地AI做反诈检测兼顾隐私与覆盖规模，是消费级AI落地的务实方向，也可能成为通讯平台合规差异化的样板。</p><p>The new feature uses AI running locally on the device to detect potential scams, temporarily suspend chats, and offer alternatives to protect users.</p></article>
+<article class="item"><h3><a href="https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/">Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)</a></h3><div class="meta"><span class="src">Simon Willison</span><span>07:54</span><span class="badge imp">重要性 ★☆☆☆☆</span><span class="badge outlook-neutral">前景 中性</span></div><p class="note"><span class="tag">点评</span>Datasette接入AT Protocol登录属于开发者工具生态的常规迭代，受众有限，对行业走向无指示意义。</p><p>Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12) This video introduces the brand new datasette-auth-atproto plugin for Datasette, which adds the ability to &quot;Sign in with Bluesky&quot;, or any other AT Protocol identity, to your Datasette instance. Unlike datasette-auth-github , this plugin does not require you to first configure an OAuth provider with a third party service. Install the plugin and it will start working straight away. Here&#x27;s full…</p></article>
+<h2 id="research">研究前沿</h2>
+<article class="item"><h3><a href="https://the-decoder.com/openai-google-and-anthropic-rely-on-the-same-small-group-of-data-suppliers-study-finds/">OpenAI, Google, and Anthropic rely on the same small group of data suppliers, study finds</a></h3><div class="meta"><span class="src">The Decoder</span><span>20:20</span><span>Matthias Bastian</span><span class="badge imp">重要性 ★★★★☆</span><span class="badge outlook-negative">前景 承压</span></div><p class="note"><span class="tag">点评</span>头部实验室训练数据高度依赖同一小批供应商，单点故障或数据投毒会同时波及多家竞品，供应链集中度已成系统性风险。</p><p>OpenAI, Google, and Anthropic get their training data from a surprisingly small group of shared suppliers, according to a study posted on arXiv. Researchers analyzed 1,950 supplier relationships and found that an outage or data tampering at a company like Scale AI could affect several competing developers at once. The supply network also splits along national lines into US and Chinese clusters.</p></article>
+<article class="item"><h3><a href="https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games">Researchers derailed AI cyberattacks with video games</a></h3><div class="meta"><span class="src">The Verge AI</span><span>03:13</span></div><p>Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perform a security assessment of a vulnerable AWS environment. But the researchers left roadblocks in their way, in the form of games modeled on Tetris, Space Invaders, Breakout, […]</p></article>
+<h2 id="opensource">开源与工具</h2>
+<article class="item"><h3><a href="https://the-decoder.com/molmo-3-brings-open-source-3d-spatial-understanding-to-compact-vision-models/">Molmo 3 brings open-source 3D spatial understanding to compact vision models</a></h3><div class="meta"><span class="src">The Decoder</span><span>20:41</span><span>Jonathan Kemper</span></div><p>The Allen Institute for AI has released Molmo 3, an open vision model that estimates distances, tells which way surfaces face, and detects objects in 3D. Its 4-billion- and 8-billion-parameter versions beat much larger API models like Gemini 4 Argon and GPT-6 Astra at estimating depth. It also shows clear advantages as the basis for a robot controller.</p></article>
+<h2 id="business">行业与商业</h2>
+<article class="item"><h3><a href="https://the-decoder.com/openai-reportedly-misses-nearly-all-november-targets-while-still-eyeing-a-2027-ipo/">OpenAI reportedly misses nearly all November targets while still eyeing a 2027 IPO</a></h3><div class="meta"><span class="src">The Decoder</span><span>19:01</span><span>Matthias Bastian</span></div><p>OpenAI missed nearly all its quarterly targets in November, falling 42 percent short in its enterprise business, according to The Wall Street Journal. The main reason was a weak launch for GPT-6.2 Astra. Still, the company is sticking to plans for an IPO in the first half of 2027. It has to if it doesn&#x27;t want Anthropic to leave it behind.</p></article>
+<h2 id="community">社区热议</h2>
+<article class="item"><h3><a href="https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf">The abc conjecture [pdf]</a></h3><div class="meta"><span class="src">Hacker News</span><span>02:11</span><span>HN 558 分</span><span><a href="https://news.ycombinator.com/item?id=50867875">HN 讨论</a></span></div></article>
+<article class="item"><h3><a href="https://100toolkit.com/blog/uvb-76/">AI has cracked Russia&#x27;s doomsday radio, the most famous numbers station</a></h3><div class="meta"><span class="src">Hacker News</span><span>05:12</span><span>HN 50 分</span><span><a href="https://news.ycombinator.com/item?id=50869673">HN 讨论</a></span></div></article>
+<article class="item"><h3><a href="https://github.com/tuct/alpstuga-esphome">Show HN: Fixing IKEA&#x27;s locked air monitor by writing to its sensor&#x27;s I²C bus</a></h3><div class="meta"><span class="src">Hacker News</span><span>02:35</span><span>HN 104 分</span><span><a href="https://news.ycombinator.com/item?id=50868134">HN 讨论</a></span></div></article>
+<article class="item"><h3><a href="https://veeragoni.github.io/hackernews-powertools/">Show HN: Hacker News Power Tools</a></h3><div class="meta"><span class="src">Hacker News</span><span>01:58</span><span>HN 39 分</span><span><a href="https://news.ycombinator.com/item?id=50867755">HN 讨论</a></span></div></article>
+<article class="item"><h3><a href="https://no-slop-ui.dev/">Show HN: No Slop UI</a></h3><div class="meta"><span class="src">Hacker News</span><span>20:34</span><span>HN 169 分</span><span><a href="https://news.ycombinator.com/item?id=50865101">HN 讨论</a></span></div></article>
+<article class="item"><h3><a href="https://news.ycombinator.com/item?id=50864361">One-shot fifteen minute game creation as an AI benchmark</a></h3><div class="meta"><span class="src">Hacker News</span><span>18:19</span><span>HN 36 分</span></div></article>
+<h2 id="news">其他动态</h2>
+<article class="item"><h3><a href="https://www.wired.com/story/kernel-panic-jen-easterly-ai-encryption-security/">AI Security Risks Have Created a ‘Closing Window of Peril’</a></h3><div class="meta"><span class="src">WIRED AI</span><span>21:00</span><span>Lily Hay Newman, Matt Burgess</span><span class="badge imp">重要性 ★★★☆☆</span><span class="badge outlook-negative">前景 承压</span></div><p class="note"><span class="tag">点评</span>前CISA局长用“危险窗口正在关闭”定调，说明AI攻击面扩张已快于防御与监管建设，安全投入与合规成本将被迫前置。</p><p>Former CISA chief Jen Easterly sits down with WIRED to reveal how she’s thinking about this moment of hacks, outages, and fear.</p></article>
+<article class="item"><h3><a href="https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/">Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers</a></h3><div class="meta"><span class="src">TechCrunch AI</span><span>02:00</span><span>Rebecca Bellan</span></div><p>Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety.</p></article>
+<article class="item"><h3><a href="https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/">Google may have paused its work with data labeling startup Mercor</a></h3><div class="meta"><span class="src">TechCrunch AI</span><span>04:50</span><span>Anthony Ha</span></div><p>The news is ostensibly unrelated to accusations about Mercor&#x27;s business in China.</p></article>
+<article class="item"><h3><a href="https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/">datasette-auth-atproto 0.1</a></h3><div class="meta"><span class="src">Simon Willison</span><span>07:35</span></div><p>Release: datasette-auth-atproto 0.1 A new authentication plugin for Datasette, and the subject of today&#x27;s advent video . It lets you sign in to any Datasette instance using a Bluesky account or other compatible AT Protocol identifier. The experience feels a lot like OpenAI, even to the point of using a URL-like identifier (my Bluesky/AT Protocol handle is simonwillison.net ) as the identity to kick off the sign in process. My favorite thing about sign in with Bluesky/AT Protocol though is that…</p></article>
+<h2>来源状态</h2><table><thead><tr><th>来源</th><th>状态</th><th>条数</th></tr></thead><tbody><tr><td>Hacker News</td><td class="ok">ok 10</td><td>10</td></tr><tr><td>OpenAI</td><td class="ok">ok 1459</td><td>0</td></tr><tr><td>Google DeepMind</td><td class="ok">ok 100</td><td>0</td></tr><tr><td>Hugging Face</td><td class="ok">ok 937</td><td>0</td></tr><tr><td>The Decoder</td><td class="ok">ok 10</td><td>6</td></tr><tr><td>TechCrunch AI</td><td class="ok">ok 20</td><td>3</td></tr><tr><td>The Verge AI</td><td class="ok">ok 10</td><td>2</td></tr><tr><td>MIT Tech Review</td><td class="ok">ok 10</td><td>0</td></tr><tr><td>WIRED AI</td><td class="ok">ok 10</td><td>2</td></tr><tr><td>Simon Willison</td><td class="ok">ok 30</td><td>2</td></tr><tr><td>MarkTechPost</td><td class="ok">ok 10</td><td>2</td></tr><tr><td>NVIDIA Blog</td><td class="ok">ok 18</td><td>0</td></tr><tr><td>arXiv cs.AI</td><td class="bad">failed: HTTPError: HTTP Error 403: Forbidden</td><td>0</td></tr><tr><td>arXiv cs.LG</td><td class="bad">failed: HTTPError: HTTP Error 403: Forbidden</td><td>0</td></tr><tr><td>arXiv cs.CL</td><td class="bad">failed: HTTPError: HTTP Error 403: Forbidden</td><td>0</td></tr></tbody></table>
+<div class="foot">自动生成于 2026-12-13 17:59 ｜ 共抓取 27 条原始条目 ｜ 去重 26 条 ｜ 精选 25 条 ｜ 13 条附 agent 点评</div>
+</div>
+</body>
+</html>

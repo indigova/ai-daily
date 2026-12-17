@@ -194,13 +194,25 @@ ai-daily --no-ai                # 跳过 AI 调用
 
 ## 每天自动运行
 
-### 方式一：DSH 定时任务（本机已配置）
+### 方式一：GitHub Actions + GitHub Pages（云端，已配置）
+
+仓库内置 `.github/workflows/daily.yml`，每天 **08:00（Asia/Shanghai）** 在
+GitHub 云端自动运行，并把 `reports/` 发布到 GitHub Pages。**不需要自己的电脑开机。**
+
+- 在线阅读：<https://indigova.github.io/ai-daily/>
+- 手动补生成：在仓库 **Actions → AI Daily Pages → Run workflow**，可选填
+  `date`、`hours`、`limit`、`source`、`no_ai`，不需要在本地运行。
+- DeepSeek Key 保存在仓库 Actions Secret `AI_DAILY_API_KEY` 中，不会进入代码或网页。
+- 每次运行会把新报告提交回 `main`，因此历史归档和跨天去重可以持续累积。
+- 来源抓取缓存通过 GitHub Actions Cache 在多次运行间保留。
+
+### 方式二：DSH 定时任务（本机）
 
 每天 **08:00（Asia/Shanghai）** 自动执行并汇报。Key 配置好后无需人工介入；
 非交互环境下不会弹输入框，缺 Key 时自动跳过 AI 部分，由 agent 按
 [`docs/AGENT_PROMPT.md`](docs/AGENT_PROMPT.md) 兜底。
 
-### 方式二：Windows 任务计划程序
+### 方式三：Windows 任务计划程序
 
 1. 打开「任务计划程序」→ 创建基本任务 → 每天 08:00。
 2. 操作选「启动程序」：

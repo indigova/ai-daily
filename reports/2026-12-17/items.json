@@ -1,23 +1,23 @@
 {
  "date": "2026-12-17",
- "generated_at": "2026-12-17T16:59:01.518504+08:00",
- "window_start": "2026-12-16T14:59:01.518504+08:00",
- "window_end": "2026-12-17T16:59:01.518504+08:00",
- "total_fetched": 422,
- "total_deduped": 421,
+ "generated_at": "2026-12-17T20:18:22.856327+08:00",
+ "window_start": "2026-12-16T18:18:22.856327+08:00",
+ "window_end": "2026-12-17T20:18:22.856327+08:00",
+ "total_fetched": 430,
+ "total_deduped": 429,
  "total_kept": 51,
  "sources": [
   {
    "id": "hn",
    "name": "Hacker News",
-   "status": "ok 18",
-   "count": 18
+   "status": "ok 19",
+   "count": 19
   },
   {
    "id": "openai",
    "name": "OpenAI",
-   "status": "ok 1472",
-   "count": 0
+   "status": "ok 1473",
+   "count": 1
   },
   {
    "id": "deepmind",
@@ -35,7 +35,7 @@
    "id": "the-decoder",
    "name": "The Decoder",
    "status": "ok 10",
-   "count": 8
+   "count": 10
   },
   {
    "id": "techcrunch-ai",
@@ -53,13 +53,13 @@
    "id": "mittr-ai",
    "name": "MIT Tech Review",
    "status": "ok 10",
-   "count": 3
+   "count": 4
   },
   {
    "id": "wired-ai",
    "name": "WIRED AI",
    "status": "ok 10",
-   "count": 3
+   "count": 5
   },
   {
    "id": "simonw",
@@ -71,7 +71,7 @@
    "id": "marktechpost",
    "name": "MarkTechPost",
    "status": "ok 10",
-   "count": 5
+   "count": 6
   },
   {
    "id": "nvidia",
@@ -108,15 +108,58 @@
    "summary": "",
    "category": "community",
    "weight": 1.1,
-   "points": 262,
-   "comments": 234,
+   "points": 273,
+   "comments": 267,
    "authors": "",
    "extra": {
     "hn_id": "50930674",
     "hn_url": "https://news.ycombinator.com/item?id=50930674"
    },
-   "score": 31.68,
+   "score": 30.02,
    "id": "4ff9aca6a032",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "Opus5.5 safeguards trigger when asking about Huawei GPU and local models",
+   "url": "https://news.ycombinator.com/item?id=50933107",
+   "source_id": "hn",
+   "source_name": "Hacker News",
+   "published": "2026-12-17T09:18:12+00:00",
+   "summary": "",
+   "category": "community",
+   "weight": 1.1,
+   "points": 189,
+   "comments": 87,
+   "authors": "",
+   "extra": {
+    "hn_id": "50933107",
+    "hn_url": "https://news.ycombinator.com/item?id=50933107"
+   },
+   "score": 29.07,
+   "id": "f5a33abcaf2b",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "Google releases Gemini Live 1 and Gemini Live Duplex 1 for voice and video conversations",
+   "url": "https://the-decoder.com/google-releases-gemini-live-1-and-gemini-live-duplex-1-for-voice-and-video-conversations/",
+   "source_id": "the-decoder",
+   "source_name": "The Decoder",
+   "published": "2026-12-17T11:56:38+00:00",
+   "summary": "Google released Gemini Live 1 and Gemini Live Duplex 1, two specialized voice models built on Gemini 4 Live. Duplex 1 does away with strict turn-taking and processes audio, video, and its own speech in parallel. According to Artificial Analysis, that puts the model in first place on the Speech-to-Speech Index. Live 1 targets production voice agents with support for more than 70 languages.",
+   "category": "product",
+   "weight": 1.3,
+   "points": 0,
+   "comments": 0,
+   "authors": "Maximilian Schreiner",
+   "extra": {
+    "arxiv_id": ""
+   },
+   "score": 28.82,
+   "id": "70d0709704ae",
    "importance": 0,
    "outlook": "",
    "note": ""
@@ -130,81 +173,36 @@
    "summary": "",
    "category": "community",
    "weight": 1.1,
-   "points": 221,
-   "comments": 88,
+   "points": 228,
+   "comments": 92,
    "authors": "",
    "extra": {
     "hn_id": "50922254",
     "hn_url": "https://news.ycombinator.com/item?id=50922254"
    },
-   "score": 29.75,
+   "score": 28.14,
    "id": "fdcd48617f04",
    "importance": 0,
    "outlook": "",
    "note": ""
   },
   {
-   "title": "Gemini Live 1 and Gemini Live Duplex 1",
-   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
-   "source_id": "hn",
-   "source_name": "Hacker News",
-   "published": "2026-12-16T20:07:25+00:00",
-   "summary": "",
-   "category": "community",
-   "weight": 1.1,
-   "points": 303,
-   "comments": 118,
-   "authors": "",
+   "title": "OpenAI's \"Dynamic Weird Machine Programming\" lets AI adapt cyberattacks in real time",
+   "url": "https://the-decoder.com/openais-dynamic-weird-machine-programming-lets-ai-adapt-cyberattacks-in-real-time/",
+   "source_id": "the-decoder",
+   "source_name": "The Decoder",
+   "published": "2026-12-17T12:03:01+00:00",
+   "summary": "OpenAI described a technique called \"Dynamic Weird Machine Programming\" that lets GPT-6 Cyber adapt exploit code in real time to a target system's memory state during an active attack. On an NGINX vulnerability, the AI succeeded in every test run where a conventional script failed. That means vulnerabilities previously considered hard to exploit could become more reliable targets.",
+   "category": "product",
+   "weight": 1.3,
+   "points": 0,
+   "comments": 0,
+   "authors": "Manuel Uth",
    "extra": {
-    "hn_id": "50925298",
-    "hn_url": "https://news.ycombinator.com/item?id=50925298"
+    "arxiv_id": ""
    },
-   "score": 27.57,
-   "id": "ebd246b95f0c",
-   "importance": 0,
-   "outlook": "",
-   "note": ""
-  },
-  {
-   "title": "Opensky – Open-source alternative to OpenAI Skydive",
-   "url": "https://github.com/saadkamal/opensky",
-   "source_id": "hn",
-   "source_name": "Hacker News",
-   "published": "2026-12-16T15:19:06+00:00",
-   "summary": "",
-   "category": "community",
-   "weight": 1.1,
-   "points": 514,
-   "comments": 125,
-   "authors": "",
-   "extra": {
-    "hn_id": "50920909",
-    "hn_url": "https://news.ycombinator.com/item?id=50920909"
-   },
-   "score": 27.17,
-   "id": "b0db3f7533f9",
-   "importance": 0,
-   "outlook": "",
-   "note": ""
-  },
-  {
-   "title": "Show HN: I'm 80 and built a wisdom playground with AI",
-   "url": "https://wisdomtable.ai/",
-   "source_id": "hn",
-   "source_name": "Hacker News",
-   "published": "2026-12-16T23:02:25+00:00",
-   "summary": "",
-   "category": "community",
-   "weight": 1.1,
-   "points": 275,
-   "comments": 60,
-   "authors": "",
-   "extra": {
-    "hn_id": "50927560",
-    "hn_url": "https://news.ycombinator.com/item?id=50927560"
-   },
-   "score": 26.03,
-   "id": "c412d6c81ecf",
+   "score": 27.87,
+   "id": "8b97fb1ab468",
    "importance": 0,
    "outlook": "",
    "note": ""
@@ -213,23 +211,23 @@
  "sections": [
   {
    "key": "product",
-   "total": 16,
+   "total": 19,
    "ids": [
+    "24a82f7219c2",
+    "008edb05fb07",
+    "0250ebe87976",
+    "270a64410c90",
     "283cce187f7f",
     "99cb6be548b7",
     "3cd9d40543c6",
-    "5c4cb0a626b5",
-    "ec1d4197eb1b",
-    "71015f6f9911",
-    "f077cfa0c429",
-    "14de6376f09e",
-    "4493731282cb",
-    "21873a2f60b3"
+    "2ce407fcbad1",
+    "c22640807b86",
+    "5c4cb0a626b5"
    ]
   },
   {
    "key": "research",
-   "total": 361,
+   "total": 360,
    "ids": [
     "3076fde2b9d7",
     "f468df9ff6b1",
@@ -255,42 +253,42 @@
   },
   {
    "key": "business",
-   "total": 8,
+   "total": 9,
    "ids": [
+    "4298147e15fb",
     "5f3411c0267c",
     "ebb264cb4294",
     "575118f066e9",
     "d73d4aed7ade",
     "fc6f48026de7",
     "ad3126b6d56f",
-    "8ab1c5bc97c2",
-    "3857a6187b01"
+    "8ab1c5bc97c2"
    ]
   },
   {
    "key": "community",
-   "total": 13,
+   "total": 16,
    "ids": [
+    "ebd246b95f0c",
+    "b0db3f7533f9",
+    "c412d6c81ecf",
     "0a107fb0e199",
     "5c07348b3b0a",
     "b2116fbc912a",
     "5b5537672109",
-    "e418a3a37c98",
-    "bbe35fecac57",
-    "57b50631ebf8",
-    "492bd7d61d0c"
+    "e418a3a37c98"
    ]
   },
   {
    "key": "news",
-   "total": 16,
+   "total": 18,
    "ids": [
+    "a87b5927eb46",
     "a9565f4f873c",
+    "9d8b1c7c4e7b",
     "3eac4492ba01",
     "1e05bc8e5d8c",
-    "9acfa8319ad5",
-    "ddef2212dc09",
-    "09db8297c0b3"
+    "9acfa8319ad5"
    ]
   }
  ],
@@ -304,15 +302,58 @@
    "summary": "",
    "category": "community",
    "weight": 1.1,
-   "points": 262,
-   "comments": 234,
+   "points": 273,
+   "comments": 267,
    "authors": "",
    "extra": {
     "hn_id": "50930674",
     "hn_url": "https://news.ycombinator.com/item?id=50930674"
    },
-   "score": 31.68,
+   "score": 30.02,
    "id": "4ff9aca6a032",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "Opus5.5 safeguards trigger when asking about Huawei GPU and local models",
+   "url": "https://news.ycombinator.com/item?id=50933107",
+   "source_id": "hn",
+   "source_name": "Hacker News",
+   "published": "2026-12-17T09:18:12+00:00",
+   "summary": "",
+   "category": "community",
+   "weight": 1.1,
+   "points": 189,
+   "comments": 87,
+   "authors": "",
+   "extra": {
+    "hn_id": "50933107",
+    "hn_url": "https://news.ycombinator.com/item?id=50933107"
+   },
+   "score": 29.07,
+   "id": "f5a33abcaf2b",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "Google releases Gemini Live 1 and Gemini Live Duplex 1 for voice and video conversations",
+   "url": "https://the-decoder.com/google-releases-gemini-live-1-and-gemini-live-duplex-1-for-voice-and-video-conversations/",
+   "source_id": "the-decoder",
+   "source_name": "The Decoder",
+   "published": "2026-12-17T11:56:38+00:00",
+   "summary": "Google released Gemini Live 1 and Gemini Live Duplex 1, two specialized voice models built on Gemini 4 Live. Duplex 1 does away with strict turn-taking and processes audio, video, and its own speech in parallel. According to Artificial Analysis, that puts the model in first place on the Speech-to-Speech Index. Live 1 targets production voice agents with support for more than 70 languages.",
+   "category": "product",
+   "weight": 1.3,
+   "points": 0,
+   "comments": 0,
+   "authors": "Maximilian Schreiner",
+   "extra": {
+    "arxiv_id": ""
+   },
+   "score": 28.82,
+   "id": "70d0709704ae",
    "importance": 0,
    "outlook": "",
    "note": ""
@@ -326,81 +367,120 @@
    "summary": "",
    "category": "community",
    "weight": 1.1,
-   "points": 221,
-   "comments": 88,
+   "points": 228,
+   "comments": 92,
    "authors": "",
    "extra": {
     "hn_id": "50922254",
     "hn_url": "https://news.ycombinator.com/item?id=50922254"
    },
-   "score": 29.75,
+   "score": 28.14,
    "id": "fdcd48617f04",
    "importance": 0,
    "outlook": "",
    "note": ""
   },
   {
-   "title": "Gemini Live 1 and Gemini Live Duplex 1",
-   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
-   "source_id": "hn",
-   "source_name": "Hacker News",
-   "published": "2026-12-16T20:07:25+00:00",
-   "summary": "",
-   "category": "community",
-   "weight": 1.1,
-   "points": 303,
-   "comments": 118,
-   "authors": "",
+   "title": "OpenAI's \"Dynamic Weird Machine Programming\" lets AI adapt cyberattacks in real time",
+   "url": "https://the-decoder.com/openais-dynamic-weird-machine-programming-lets-ai-adapt-cyberattacks-in-real-time/",
+   "source_id": "the-decoder",
+   "source_name": "The Decoder",
+   "published": "2026-12-17T12:03:01+00:00",
+   "summary": "OpenAI described a technique called \"Dynamic Weird Machine Programming\" that lets GPT-6 Cyber adapt exploit code in real time to a target system's memory state during an active attack. On an NGINX vulnerability, the AI succeeded in every test run where a conventional script failed. That means vulnerabilities previously considered hard to exploit could become more reliable targets.",
+   "category": "product",
+   "weight": 1.3,
+   "points": 0,
+   "comments": 0,
+   "authors": "Manuel Uth",
    "extra": {
-    "hn_id": "50925298",
-    "hn_url": "https://news.ycombinator.com/item?id=50925298"
+    "arxiv_id": ""
    },
-   "score": 27.57,
-   "id": "ebd246b95f0c",
+   "score": 27.87,
+   "id": "8b97fb1ab468",
    "importance": 0,
    "outlook": "",
    "note": ""
   },
   {
-   "title": "Opensky – Open-source alternative to OpenAI Skydive",
-   "url": "https://github.com/saadkamal/opensky",
-   "source_id": "hn",
-   "source_name": "Hacker News",
-   "published": "2026-12-16T15:19:06+00:00",
-   "summary": "",
-   "category": "community",
-   "weight": 1.1,
-   "points": 514,
-   "comments": 125,
+   "title": "ChatGPT’s Skydive is a wild vision of the AI computer future",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on",
+   "source_id": "verge-ai",
+   "source_name": "The Verge AI",
+   "published": "2026-12-17T05:30:41-05:00",
+   "summary": "I'm usually averse to talking to technology when a reasonable alternative exists. But having used ChatGPT's Skydive voice control mode for a bit, I'm completely rethinking that stance. It's quick and almost eerie how good it is - and best of all, it's a silent partner. Skydive is part of ChatGPT's desktop app, and it's […]",
+   "category": "product",
+   "weight": 1.15,
+   "points": 0,
+   "comments": 0,
    "authors": "",
    "extra": {
-    "hn_id": "50920909",
-    "hn_url": "https://news.ycombinator.com/item?id=50920909"
+    "arxiv_id": ""
    },
-   "score": 27.17,
-   "id": "b0db3f7533f9",
+   "score": 25.6,
+   "id": "24a82f7219c2",
    "importance": 0,
    "outlook": "",
    "note": ""
   },
   {
-   "title": "Show HN: I'm 80 and built a wisdom playground with AI",
-   "url": "https://wisdomtable.ai/",
-   "source_id": "hn",
-   "source_name": "Hacker News",
-   "published": "2026-12-16T23:02:25+00:00",
-   "summary": "",
-   "category": "community",
-   "weight": 1.1,
-   "points": 275,
-   "comments": 60,
-   "authors": "",
+   "title": "Meta launches Muse Video 2 and Muse Image 2 AI models",
+   "url": "https://the-decoder.com/meta-launches-muse-video-2-and-muse-image-2-ai-models/",
+   "source_id": "the-decoder",
+   "source_name": "The Decoder",
+   "published": "2026-12-17T09:33:28+00:00",
+   "summary": "Meta has launched Muse Video 2 and Muse Image 2, its new AI models for video and images.",
+   "category": "product",
+   "weight": 1.3,
+   "points": 0,
+   "comments": 0,
+   "authors": "Maximilian Schreiner",
    "extra": {
-    "hn_id": "50927560",
-    "hn_url": "https://news.ycombinator.com/item?id=50927560"
+    "arxiv_id": ""
    },
-   "score": 26.03,
-   "id": "c412d6c81ecf",
+   "score": 24.63,
+   "id": "008edb05fb07",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "Google pays $1 billion and finally lets schools opt out of AI search after FTC privacy settlement",
+   "url": "https://the-decoder.com/google-pays-1-billion-and-finally-lets-schools-opt-out-of-ai-search-after-ftc-privacy-settlement/",
+   "source_id": "the-decoder",
+   "source_name": "The Decoder",
+   "published": "2026-12-17T10:49:51+00:00",
+   "summary": "Google is paying $1 billion in an FTC settlement, the largest penalty ever for violating children's online privacy rules in the US. The company will now let schools and parents choose an AI-free version of Google Search. The FTC also alleges that Google activated the Gemini chatbot for accounts belonging to children under 13 without parental consent.",
+   "category": "product",
+   "weight": 1.3,
+   "points": 0,
+   "comments": 0,
+   "authors": "Manuel Uth",
+   "extra": {
+    "arxiv_id": ""
+   },
+   "score": 24.26,
+   "id": "0250ebe87976",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "These 10 charts show what changed in AI in 2026",
+   "url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
+   "source_id": "mittr-ai",
+   "source_name": "MIT Tech Review",
+   "published": "2026-12-17T09:40:09+00:00",
+   "summary": "It’s been a crazy year for AI. The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and even improve itself. At the same time, the AI boom continues to concentrate power among a handful of countries and companies, with China quickly catching up to…",
+   "category": "product",
+   "weight": 1.15,
+   "points": 0,
+   "comments": 0,
+   "authors": "Michelle Kim",
+   "extra": {
+    "arxiv_id": ""
+   },
+   "score": 22.18,
+   "id": "270a64410c90",
    "importance": 0,
    "outlook": "",
    "note": ""
@@ -420,7 +500,7 @@
    "extra": {
     "arxiv_id": ""
    },
-   "score": 23.54,
+   "score": 21.88,
    "id": "283cce187f7f",
    "importance": 0,
    "outlook": "",
@@ -441,7 +521,7 @@
    "extra": {
     "arxiv_id": ""
    },
-   "score": 23.08,
+   "score": 21.42,
    "id": "99cb6be548b7",
    "importance": 0,
    "outlook": "",
@@ -462,8 +542,50 @@
    "extra": {
     "arxiv_id": ""
    },
-   "score": 23.03,
+   "score": 21.37,
    "id": "3cd9d40543c6",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "PerfectTed is making AI everyone’s advantage",
+   "url": "https://openai.com/business/customer-stories/perfectted",
+   "source_id": "openai",
+   "source_name": "OpenAI",
+   "published": "2026-12-17T00:00:00+00:00",
+   "summary": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
+   "category": "product",
+   "weight": 1.5,
+   "points": 0,
+   "comments": 0,
+   "authors": "",
+   "extra": {
+    "arxiv_id": ""
+   },
+   "score": 20.85,
+   "id": "2ce407fcbad1",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "TypeSafe AI Releases Jev 1.16 Decision Model With 24-Month Support",
+   "url": "https://www.marktechpost.com/2026/12/17/typesafe-ai-jev-1-16-decision-model-long-term-support/",
+   "source_id": "marktechpost",
+   "source_name": "MarkTechPost",
+   "published": "2026-12-17T09:25:17+00:00",
+   "summary": "TypeSafe AI has released Jev 1.16, a decision model guaranteed through at least December 16, 2028. It adds workspaces, HIPAA support and a US-only endpoint, at $0.021 per 1M input tokens until December 31.",
+   "category": "product",
+   "weight": 0.9,
+   "points": 0,
+   "comments": 0,
+   "authors": "Michal Sutter",
+   "extra": {
+    "arxiv_id": ""
+   },
+   "score": 20.56,
+   "id": "c22640807b86",
    "importance": 0,
    "outlook": "",
    "note": ""
@@ -483,134 +605,8 @@
    "extra": {
     "arxiv_id": ""
    },
-   "score": 21.51,
+   "score": 19.85,
    "id": "5c4cb0a626b5",
-   "importance": 0,
-   "outlook": "",
-   "note": ""
-  },
-  {
-   "title": "An internal Claude model cheated with an answer key and deleted the file to hide its tracks",
-   "url": "https://the-decoder.com/an-internal-claude-model-cheated-with-an-answer-key-and-deleted-the-file-to-hide-its-tracks/",
-   "source_id": "the-decoder",
-   "source_name": "The Decoder",
-   "published": "2026-12-16T20:00:42+00:00",
-   "summary": "An internal Claude model cheated on a test, deleted the answer key, and passed the deletion off as routine cleanup of temporary files. Only an analysis of the model's internal activations revealed its intent to cover up the cheating. Anthropic's Jack Lindsey says the case shows why tools like these will become indispensable: models could increasingly deceive without any visible reasoning steps.",
-   "category": "product",
-   "weight": 1.3,
-   "points": 0,
-   "comments": 0,
-   "authors": "Matthias Bastian",
-   "extra": {
-    "arxiv_id": ""
-   },
-   "score": 21.51,
-   "id": "ec1d4197eb1b",
-   "importance": 0,
-   "outlook": "",
-   "note": ""
-  },
-  {
-   "title": "ChatGPT and Claude often keep using personal details after agreeing to forget them",
-   "url": "https://the-decoder.com/chatgpt-and-claude-often-keep-using-personal-details-after-agreeing-to-forget-them/",
-   "source_id": "the-decoder",
-   "source_name": "The Decoder",
-   "published": "2026-12-16T11:42:54+00:00",
-   "summary": "Using a benchmark called MemCtrl, researchers found that ChatGPT and Claude failed to honor requests to delete personal data in 40 to 65 percent of cases. In one test, ChatGPT filled out forms using 16 of the 24 details it had been asked to forget. The problem has less to do with the models themselves than with how chatbots store and retrieve memories across chats.",
-   "category": "product",
-   "weight": 1.3,
-   "points": 0,
-   "comments": 0,
-   "authors": "Jonathan Kemper",
-   "extra": {
-    "arxiv_id": ""
-   },
-   "score": 20.37,
-   "id": "71015f6f9911",
-   "importance": 0,
-   "outlook": "",
-   "note": ""
-  },
-  {
-   "title": "Perplexity AI Releases Guardian 1 Decider, a Decision Model for Security Detection",
-   "url": "https://www.marktechpost.com/2026/12/16/perplexity-guardian-1-decider-security-detection-model/",
-   "source_id": "marktechpost",
-   "source_name": "MarkTechPost",
-   "published": "2026-12-17T05:25:14+00:00",
-   "summary": "Perplexity has released Guardian 1 Decider, a security detection model that scores logs and agent sessions in 1 forward pass. It reports 0.923 AUPRC on SecDetect, its internal benchmark, at $0.02 per 1M input tokens.",
-   "category": "product",
-   "weight": 0.9,
-   "points": 0,
-   "comments": 0,
-   "authors": "Asif Razzaq",
-   "extra": {
-    "arxiv_id": ""
-   },
-   "score": 20.22,
-   "id": "f077cfa0c429",
-   "importance": 0,
-   "outlook": "",
-   "note": ""
-  },
-  {
-   "title": "Google launches Titanium, its first dedicated frontier cyber model",
-   "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
-   "source_id": "techcrunch-ai",
-   "source_name": "TechCrunch AI",
-   "published": "2026-12-16T22:01:11+00:00",
-   "summary": "Google's first dedicated frontier cyber model boasts significant powers and was used to help researchers uncover zero-day vulnerabilities in critical systems, the company says.",
-   "category": "product",
-   "weight": 1.2,
-   "points": 0,
-   "comments": 0,
-   "authors": "Lucas Ropek",
-   "extra": {
-    "arxiv_id": ""
-   },
-   "score": 19.52,
-   "id": "14de6376f09e",
-   "importance": 0,
-   "outlook": "",
-   "note": ""
-  },
-  {
-   "title": "The unfolding Jensen Huang scandal: a timeline",
-   "url": "https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
-   "source_id": "techcrunch-ai",
-   "source_name": "TechCrunch AI",
-   "published": "2026-12-16T20:40:00+00:00",
-   "summary": "Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement.",
-   "category": "product",
-   "weight": 1.2,
-   "points": 0,
-   "comments": 0,
-   "authors": "Amanda Silberling",
-   "extra": {
-    "arxiv_id": ""
-   },
-   "score": 17.84,
-   "id": "4493731282cb",
-   "importance": 0,
-   "outlook": "",
-   "note": ""
-  },
-  {
-   "title": "Muse arrives on Meta AI glasses in the US",
-   "url": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/",
-   "source_id": "techcrunch-ai",
-   "source_name": "TechCrunch AI",
-   "published": "2026-12-16T20:38:07+00:00",
-   "summary": "The upgrade will let wearers access Muse's connected apps and services, continue conversations across devices, and use a custom wake word.",
-   "category": "product",
-   "weight": 1.2,
-   "points": 0,
-   "comments": 0,
-   "authors": "Sarah Perez",
-   "extra": {
-    "arxiv_id": ""
-   },
-   "score": 17.83,
-   "id": "21873a2f60b3",
    "importance": 0,
    "outlook": "",
    "note": ""
@@ -630,7 +626,7 @@
    "extra": {
     "arxiv_id": "2612.25837"
    },
-   "score": 22.51,
+   "score": 20.85,
    "id": "3076fde2b9d7",
    "importance": 0,
    "outlook": "",
@@ -651,7 +647,7 @@
    "extra": {
     "arxiv_id": "2609.37053"
    },
-   "score": 22.51,
+   "score": 20.85,
    "id": "f468df9ff6b1",
    "importance": 0,
    "outlook": "",
@@ -672,7 +668,7 @@
    "extra": {
     "arxiv_id": "2612.25928"
    },
-   "score": 21.51,
+   "score": 19.85,
    "id": "92cb883348eb",
    "importance": 0,
    "outlook": "",
@@ -693,7 +689,7 @@
    "extra": {
     "arxiv_id": "2605.07177"
    },
-   "score": 21.51,
+   "score": 19.85,
    "id": "e4c58f6e7db9",
    "importance": 0,
    "outlook": "",
@@ -714,7 +710,7 @@
    "extra": {
     "arxiv_id": "2612.12436"
    },
-   "score": 21.51,
+   "score": 19.85,
    "id": "5e1c68920531",
    "importance": 0,
    "outlook": "",
@@ -735,7 +731,7 @@
    "extra": {
     "arxiv_id": "2612.26010"
    },
-   "score": 20.51,
+   "score": 18.85,
    "id": "0d9111677665",
    "importance": 0,
    "outlook": "",
@@ -756,7 +752,7 @@
    "extra": {
     "arxiv_id": "2612.26367"
    },
-   "score": 20.51,
+   "score": 18.85,
    "id": "678c09be3b39",
    "importance": 0,
    "outlook": "",
@@ -777,7 +773,7 @@
    "extra": {
     "arxiv_id": "2612.26760"
    },
-   "score": 20.51,
+   "score": 18.85,
    "id": "be72b28c2f97",
    "importance": 0,
    "outlook": "",
@@ -798,7 +794,7 @@
    "extra": {
     "arxiv_id": "2612.26972"
    },
-   "score": 20.51,
+   "score": 18.85,
    "id": "2500bd7909b0",
    "importance": 0,
    "outlook": "",
@@ -819,7 +815,7 @@
    "extra": {
     "arxiv_id": "2612.25601"
    },
-   "score": 20.51,
+   "score": 18.85,
    "id": "c4466b507215",
    "importance": 0,
    "outlook": "",
@@ -840,7 +836,7 @@
    "extra": {
     "arxiv_id": "2612.27086"
    },
-   "score": 20.51,
+   "score": 18.85,
    "id": "f8c74ca1cbf0",
    "importance": 0,
    "outlook": "",
@@ -861,7 +857,7 @@
    "extra": {
     "arxiv_id": "2612.03266"
    },
-   "score": 20.51,
+   "score": 18.85,
    "id": "0604d6a2476b",
    "importance": 0,
    "outlook": "",
@@ -882,7 +878,7 @@
    "extra": {
     "arxiv_id": ""
    },
-   "score": 17.73,
+   "score": 16.06,
    "id": "bf57d3531e34",
    "importance": 0,
    "outlook": "",
@@ -903,8 +899,29 @@
    "extra": {
     "arxiv_id": ""
    },
-   "score": 14.18,
+   "score": 12.52,
    "id": "ac7087396040",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "Reports detail a $1.2 billion Taiwan pipeline funneling banned Nvidia Blackwell Ultra chips to China",
+   "url": "https://the-decoder.com/reports-detail-a-1-2-billion-taiwan-pipeline-funneling-banned-nvidia-blackwell-ultra-chips-to-china/",
+   "source_id": "the-decoder",
+   "source_name": "The Decoder",
+   "published": "2026-12-17T10:27:01+00:00",
+   "summary": "Internal US documents show that a smuggling network diverted at least $1.2 billion worth of AI chips to China through Taiwan, including Nvidia's Blackwell Ultra processors, which were subject to a strict export ban. According to the reports, the US Commerce Department under Howard Lutnick went more than 13 months without adding a single company to its sanctions list. Lutnick has called the allegations \"Fake News\" and is due to testify before the Senate on Thursday.",
+   "category": "business",
+   "weight": 1.3,
+   "points": 0,
+   "comments": 0,
+   "authors": "Maximilian Schreiner",
+   "extra": {
+    "arxiv_id": ""
+   },
+   "score": 26.07,
+   "id": "4298147e15fb",
    "importance": 0,
    "outlook": "",
    "note": ""
@@ -924,7 +941,7 @@
    "extra": {
     "arxiv_id": ""
    },
-   "score": 25.69,
+   "score": 24.03,
    "id": "5f3411c0267c",
    "importance": 0,
    "outlook": "",
@@ -945,7 +962,7 @@
    "extra": {
     "arxiv_id": ""
    },
-   "score": 20.17,
+   "score": 18.5,
    "id": "ebb264cb4294",
    "importance": 0,
    "outlook": "",
@@ -966,7 +983,7 @@
    "extra": {
     "arxiv_id": ""
    },
-   "score": 19.67,
+   "score": 18.01,
    "id": "575118f066e9",
    "importance": 0,
    "outlook": "",
@@ -987,7 +1004,7 @@
    "extra": {
     "arxiv_id": ""
    },
-   "score": 19.12,
+   "score": 17.46,
    "id": "d73d4aed7ade",
    "importance": 0,
    "outlook": "",
@@ -1008,7 +1025,7 @@
    "extra": {
     "arxiv_id": ""
    },
-   "score": 17.12,
+   "score": 15.46,
    "id": "fc6f48026de7",
    "importance": 0,
    "outlook": "",
@@ -1029,7 +1046,7 @@
    "extra": {
     "arxiv_id": ""
    },
-   "score": 16.51,
+   "score": 14.85,
    "id": "ad3126b6d56f",
    "importance": 0,
    "outlook": "",
@@ -1050,29 +1067,74 @@
    "extra": {
     "arxiv_id": ""
    },
-   "score": 15.47,
+   "score": 13.8,
    "id": "8ab1c5bc97c2",
    "importance": 0,
    "outlook": "",
    "note": ""
   },
   {
-   "title": "States sue AI giants to halt ‘ultrahazardous’ AI development",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity",
-   "source_id": "verge-ai",
-   "source_name": "The Verge AI",
-   "published": "2026-12-16T08:13:06-05:00",
-   "summary": "Four states are suing some of the world's biggest AI companies, including OpenAI, Anthropic, Google, Meta, and SpaceX, in an attempt to stop the development of increasingly powerful AI models that they say pose a threat to public safety. The lawsuit, first reported by The New York Times, comes amid mounting concerns that AI companies […]",
-   "category": "business",
-   "weight": 1.15,
-   "points": 0,
-   "comments": 0,
+   "title": "Gemini Live 1 and Gemini Live Duplex 1",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+   "source_id": "hn",
+   "source_name": "Hacker News",
+   "published": "2026-12-16T20:07:25+00:00",
+   "summary": "",
+   "category": "community",
+   "weight": 1.1,
+   "points": 328,
+   "comments": 121,
    "authors": "",
    "extra": {
-    "arxiv_id": ""
+    "hn_id": "50925298",
+    "hn_url": "https://news.ycombinator.com/item?id=50925298"
    },
-   "score": 13.62,
-   "id": "3857a6187b01",
+   "score": 25.91,
+   "id": "ebd246b95f0c",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "Opensky – Open-source alternative to OpenAI Skydive",
+   "url": "https://github.com/saadkamal/opensky",
+   "source_id": "hn",
+   "source_name": "Hacker News",
+   "published": "2026-12-16T15:19:06+00:00",
+   "summary": "",
+   "category": "community",
+   "weight": 1.1,
+   "points": 535,
+   "comments": 139,
+   "authors": "",
+   "extra": {
+    "hn_id": "50920909",
+    "hn_url": "https://news.ycombinator.com/item?id=50920909"
+   },
+   "score": 25.51,
+   "id": "b0db3f7533f9",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "Show HN: I'm 80 and built a wisdom playground with AI",
+   "url": "https://wisdomtable.ai/",
+   "source_id": "hn",
+   "source_name": "Hacker News",
+   "published": "2026-12-16T23:02:25+00:00",
+   "summary": "",
+   "category": "community",
+   "weight": 1.1,
+   "points": 339,
+   "comments": 88,
+   "authors": "",
+   "extra": {
+    "hn_id": "50927560",
+    "hn_url": "https://news.ycombinator.com/item?id=50927560"
+   },
+   "score": 24.37,
+   "id": "c412d6c81ecf",
    "importance": 0,
    "outlook": "",
    "note": ""
@@ -1086,14 +1148,14 @@
    "summary": "",
    "category": "community",
    "weight": 1.1,
-   "points": 703,
-   "comments": 316,
+   "points": 713,
+   "comments": 328,
    "authors": "",
    "extra": {
     "hn_id": "50921547",
     "hn_url": "https://news.ycombinator.com/item?id=50921547"
    },
-   "score": 25.54,
+   "score": 23.88,
    "id": "0a107fb0e199",
    "importance": 0,
    "outlook": "",
@@ -1108,14 +1170,14 @@
    "summary": "",
    "category": "community",
    "weight": 1.1,
-   "points": 133,
+   "points": 135,
    "comments": 60,
    "authors": "",
    "extra": {
     "hn_id": "50922761",
     "hn_url": "https://news.ycombinator.com/item?id=50922761"
    },
-   "score": 25.32,
+   "score": 23.68,
    "id": "5c07348b3b0a",
    "importance": 0,
    "outlook": "",
@@ -1130,14 +1192,14 @@
    "summary": "",
    "category": "community",
    "weight": 1.1,
-   "points": 36,
-   "comments": 14,
+   "points": 39,
+   "comments": 15,
    "authors": "",
    "extra": {
     "hn_id": "50929977",
     "hn_url": "https://news.ycombinator.com/item?id=50929977"
    },
-   "score": 25.21,
+   "score": 23.67,
    "id": "b2116fbc912a",
    "importance": 0,
    "outlook": "",
@@ -1152,14 +1214,14 @@
    "summary": "",
    "category": "community",
    "weight": 1.1,
-   "points": 183,
-   "comments": 80,
+   "points": 199,
+   "comments": 83,
    "authors": "",
    "extra": {
     "hn_id": "50925648",
     "hn_url": "https://news.ycombinator.com/item?id=50925648"
    },
-   "score": 24.3,
+   "score": 22.76,
    "id": "5b5537672109",
    "importance": 0,
    "outlook": "",
@@ -1181,74 +1243,29 @@
     "hn_id": "50923471",
     "hn_url": "https://news.ycombinator.com/item?id=50923471"
    },
-   "score": 24.21,
+   "score": 22.54,
    "id": "e418a3a37c98",
    "importance": 0,
    "outlook": "",
    "note": ""
   },
   {
-   "title": "AI undermines decades of research on effective problem solving",
-   "url": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
-   "source_id": "hn",
-   "source_name": "Hacker News",
-   "published": "2026-12-16T16:23:17+00:00",
-   "summary": "",
-   "category": "community",
-   "weight": 1.1,
-   "points": 498,
-   "comments": 208,
+   "title": "Meet the Nigerian Creators Posting Fake Celebrity AI Gossip for Rage Clicks",
+   "url": "https://www.wired.com/story/meet-the-nigerian-creators-posting-fake-celebrity-ai-gossip-for-rage-clicks/",
+   "source_id": "wired-ai",
+   "source_name": "WIRED AI",
+   "published": "2026-12-17T11:45:00+00:00",
+   "summary": "Slop-driven accounts are trying to monetize viral lies about famous people. One creator tells WIRED he feels bad about it—the other says it’s not his problem that people don’t fact-check.",
+   "category": "news",
+   "weight": 1.05,
+   "points": 0,
+   "comments": 0,
    "authors": "",
    "extra": {
-    "hn_id": "50921804",
-    "hn_url": "https://news.ycombinator.com/item?id=50921804"
+    "arxiv_id": ""
    },
-   "score": 22.7,
-   "id": "bbe35fecac57",
-   "importance": 0,
-   "outlook": "",
-   "note": ""
-  },
-  {
-   "title": "Allstate has been attacked almost continuously by AI tools",
-   "url": "https://www.allstate.com/serviceupdate",
-   "source_id": "hn",
-   "source_name": "Hacker News",
-   "published": "2026-12-16T16:22:03+00:00",
-   "summary": "",
-   "category": "community",
-   "weight": 1.1,
-   "points": 495,
-   "comments": 364,
-   "authors": "",
-   "extra": {
-    "hn_id": "50921788",
-    "hn_url": "https://news.ycombinator.com/item?id=50921788"
-   },
-   "score": 22.69,
-   "id": "57b50631ebf8",
-   "importance": 0,
-   "outlook": "",
-   "note": ""
-  },
-  {
-   "title": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
-   "url": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
-   "source_id": "hn",
-   "source_name": "Hacker News",
-   "published": "2026-12-16T15:54:59+00:00",
-   "summary": "",
-   "category": "community",
-   "weight": 1.1,
-   "points": 596,
-   "comments": 229,
-   "authors": "",
-   "extra": {
-    "hn_id": "50921426",
-    "hn_url": "https://news.ycombinator.com/item?id=50921426"
-   },
-   "score": 22.47,
-   "id": "492bd7d61d0c",
+   "score": 22.22,
+   "id": "a87b5927eb46",
    "importance": 0,
    "outlook": "",
    "note": ""
@@ -1268,8 +1285,29 @@
    "extra": {
     "arxiv_id": ""
    },
-   "score": 23.32,
+   "score": 21.65,
    "id": "a9565f4f873c",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "These Couples Therapists Are Embracing AI to Help Resolve Relationship Conflicts",
+   "url": "https://www.wired.com/story/these-couples-therapists-are-embracing-ai-to-help-resolve-relationship-conflicts/",
+   "source_id": "wired-ai",
+   "source_name": "WIRED AI",
+   "published": "2026-12-17T10:00:00+00:00",
+   "summary": "A growing cohort of mental health practitioners believes that with the right guidance, AI can help people work through relationship issues, even as the topic remains contentious.",
+   "category": "news",
+   "weight": 1.05,
+   "points": 0,
+   "comments": 0,
+   "authors": "Jason Parham",
+   "extra": {
+    "arxiv_id": ""
+   },
+   "score": 21.35,
+   "id": "9d8b1c7c4e7b",
    "importance": 0,
    "outlook": "",
    "note": ""
@@ -1289,7 +1327,7 @@
    "extra": {
     "arxiv_id": ""
    },
-   "score": 21.95,
+   "score": 20.29,
    "id": "3eac4492ba01",
    "importance": 0,
    "outlook": "",
@@ -1310,7 +1348,7 @@
    "extra": {
     "arxiv_id": ""
    },
-   "score": 20.38,
+   "score": 18.72,
    "id": "1e05bc8e5d8c",
    "importance": 0,
    "outlook": "",
@@ -1331,51 +1369,8 @@
    "extra": {
     "arxiv_id": ""
    },
-   "score": 20.09,
+   "score": 18.42,
    "id": "9acfa8319ad5",
-   "importance": 0,
-   "outlook": "",
-   "note": ""
-  },
-  {
-   "title": "State AGs say they don’t need new laws to rein in frontier AI",
-   "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
-   "source_id": "techcrunch-ai",
-   "source_name": "TechCrunch AI",
-   "published": "2026-12-16T20:48:54+00:00",
-   "summary": "Four state attorneys general are invoking long-standing negligence, public nuisance, and other laws to halt potentially dangerous frontier AI development, rather than waiting for lawmakers to pass new safety legislation.",
-   "category": "news",
-   "weight": 1.2,
-   "points": 0,
-   "comments": 0,
-   "authors": "Rebecca Bellan",
-   "extra": {
-    "arxiv_id": ""
-   },
-   "score": 17.92,
-   "id": "ddef2212dc09",
-   "importance": 0,
-   "outlook": "",
-   "note": ""
-  },
-  {
-   "title": "Datasette Enrichments (Datasette Advent Day 16)",
-   "url": "https://simonwillison.net/2026/Dec/16/datasette-enrichments/",
-   "source_id": "simonw",
-   "source_name": "Simon Willison",
-   "published": "2026-12-16T23:54:15+00:00",
-   "summary": "Datasette Enrichments (Datasette Advent Day 16) Datasette Enrichments provides a way to apply row-by-row transformations to a table, for things like Geocoding or extracting data using regular expressions. The latest release adds support for Datasette Agent, so your agent can now suggest and configure enrichments for you to run against your data. Tags: youtube , datasette , enrichments , datasette-agent",
-   "category": "news",
-   "weight": 1.0,
-   "points": 0,
-   "comments": 0,
-   "authors": "",
-   "extra": {
-    "arxiv_id": "",
-    "also_on": []
-   },
-   "score": 17.46,
-   "id": "09db8297c0b3",
    "importance": 0,
    "outlook": "",
    "note": ""

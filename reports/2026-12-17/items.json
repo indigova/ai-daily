@@ -1,8 +1,8 @@
 {
  "date": "2026-12-17",
- "generated_at": "2026-12-17T20:18:22.856327+08:00",
- "window_start": "2026-12-16T18:18:22.856327+08:00",
- "window_end": "2026-12-17T20:18:22.856327+08:00",
+ "generated_at": "2026-12-17T20:20:33.700017+08:00",
+ "window_start": "2026-12-16T18:20:33.700017+08:00",
+ "window_end": "2026-12-17T20:20:33.700017+08:00",
  "total_fetched": 430,
  "total_deduped": 429,
  "total_kept": 51,
@@ -115,7 +115,7 @@
     "hn_id": "50930674",
     "hn_url": "https://news.ycombinator.com/item?id=50930674"
    },
-   "score": 30.02,
+   "score": 30.0,
    "id": "4ff9aca6a032",
    "importance": 0,
    "outlook": "",
@@ -130,14 +130,14 @@
    "summary": "",
    "category": "community",
    "weight": 1.1,
-   "points": 189,
-   "comments": 87,
+   "points": 193,
+   "comments": 88,
    "authors": "",
    "extra": {
     "hn_id": "50933107",
     "hn_url": "https://news.ycombinator.com/item?id=50933107"
    },
-   "score": 29.07,
+   "score": 29.08,
    "id": "f5a33abcaf2b",
    "importance": 0,
    "outlook": "",
@@ -158,7 +158,7 @@
    "extra": {
     "arxiv_id": ""
    },
-   "score": 28.82,
+   "score": 28.8,
    "id": "70d0709704ae",
    "importance": 0,
    "outlook": "",
@@ -180,7 +180,7 @@
     "hn_id": "50922254",
     "hn_url": "https://news.ycombinator.com/item?id=50922254"
    },
-   "score": 28.14,
+   "score": 28.12,
    "id": "fdcd48617f04",
    "importance": 0,
    "outlook": "",
@@ -201,7 +201,7 @@
    "extra": {
     "arxiv_id": ""
    },
-   "score": 27.87,
+   "score": 27.85,
    "id": "8b97fb1ab468",
    "importance": 0,
    "outlook": "",
@@ -309,7 +309,7 @@
     "hn_id": "50930674",
     "hn_url": "https://news.ycombinator.com/item?id=50930674"
    },
-   "score": 30.02,
+   "score": 30.0,
    "id": "4ff9aca6a032",
    "importance": 0,
    "outlook": "",
@@ -324,14 +324,14 @@
    "summary": "",
    "category": "community",
    "weight": 1.1,
-   "points": 189,
-   "comments": 87,
+   "points": 193,
+   "comments": 88,
    "authors": "",
    "extra": {
     "hn_id": "50933107",
     "hn_url": "https://news.ycombinator.com/item?id=50933107"
    },
-   "score": 29.07,
+   "score": 29.08,
    "id": "f5a33abcaf2b",
    "importance": 0,
    "outlook": "",
@@ -352,7 +352,7 @@
    "extra": {
     "arxiv_id": ""
    },
-   "score": 28.82,
+   "score": 28.8,
    "id": "70d0709704ae",
    "importance": 0,
    "outlook": "",
@@ -374,7 +374,7 @@
     "hn_id": "50922254",
     "hn_url": "https://news.ycombinator.com/item?id=50922254"
    },
-   "score": 28.14,
+   "score": 28.12,
    "id": "fdcd48617f04",
    "importance": 0,
    "outlook": "",
@@ -395,7 +395,7 @@
    "extra": {
     "arxiv_id": ""
    },
-   "score": 27.87,
+   "score": 27.85,
    "id": "8b97fb1ab468",
    "importance": 0,
    "outlook": "",
@@ -416,7 +416,7 @@
    "extra": {
     "arxiv_id": ""
    },
-   "score": 25.6,
+   "score": 25.58,
    "id": "24a82f7219c2",
    "importance": 0,
    "outlook": "",
@@ -437,7 +437,7 @@
    "extra": {
     "arxiv_id": ""
    },
-   "score": 24.63,
+   "score": 24.61,
    "id": "008edb05fb07",
    "importance": 0,
    "outlook": "",
@@ -458,7 +458,7 @@
    "extra": {
     "arxiv_id": ""
    },
-   "score": 24.26,
+   "score": 24.24,
    "id": "0250ebe87976",
    "importance": 0,
    "outlook": "",
@@ -479,7 +479,7 @@
    "extra": {
     "arxiv_id": ""
    },
-   "score": 22.18,
+   "score": 22.16,
    "id": "270a64410c90",
    "importance": 0,
    "outlook": "",
@@ -500,7 +500,7 @@
    "extra": {
     "arxiv_id": ""
    },
-   "score": 21.88,
+   "score": 21.86,
    "id": "283cce187f7f",
    "importance": 0,
    "outlook": "",
@@ -521,7 +521,7 @@
    "extra": {
     "arxiv_id": ""
    },
-   "score": 21.42,
+   "score": 21.4,
    "id": "99cb6be548b7",
    "importance": 0,
    "outlook": "",
@@ -542,7 +542,7 @@
    "extra": {
     "arxiv_id": ""
    },
-   "score": 21.37,
+   "score": 21.35,
    "id": "3cd9d40543c6",
    "importance": 0,
    "outlook": "",
@@ -563,7 +563,7 @@
    "extra": {
     "arxiv_id": ""
    },
-   "score": 20.85,
+   "score": 20.83,
    "id": "2ce407fcbad1",
    "importance": 0,
    "outlook": "",
@@ -584,7 +584,7 @@
    "extra": {
     "arxiv_id": ""
    },
-   "score": 20.56,
+   "score": 20.54,
    "id": "c22640807b86",
    "importance": 0,
    "outlook": "",
@@ -605,7 +605,7 @@
    "extra": {
     "arxiv_id": ""
    },
-   "score": 19.85,
+   "score": 19.83,
    "id": "5c4cb0a626b5",
    "importance": 0,
    "outlook": "",
@@ -626,7 +626,7 @@
    "extra": {
     "arxiv_id": "2612.25837"
    },
-   "score": 20.85,
+   "score": 20.83,
    "id": "3076fde2b9d7",
    "importance": 0,
    "outlook": "",
@@ -647,7 +647,7 @@
    "extra": {
     "arxiv_id": "2609.37053"
    },
-   "score": 20.85,
+   "score": 20.83,
    "id": "f468df9ff6b1",
    "importance": 0,
    "outlook": "",
@@ -668,7 +668,7 @@
    "extra": {
     "arxiv_id": "2612.25928"
    },
-   "score": 19.85,
+   "score": 19.83,
    "id": "92cb883348eb",
    "importance": 0,
    "outlook": "",
@@ -689,7 +689,7 @@
    "extra": {
     "arxiv_id": "2605.07177"
    },
-   "score": 19.85,
+   "score": 19.83,
    "id": "e4c58f6e7db9",
    "importance": 0,
    "outlook": "",
@@ -710,7 +710,7 @@
    "extra": {
     "arxiv_id": "2612.12436"
    },
-   "score": 19.85,
+   "score": 19.83,
    "id": "5e1c68920531",
    "importance": 0,
    "outlook": "",
@@ -731,7 +731,7 @@
    "extra": {
     "arxiv_id": "2612.26010"
    },
-   "score": 18.85,
+   "score": 18.83,
    "id": "0d9111677665",
    "importance": 0,
    "outlook": "",
@@ -752,7 +752,7 @@
    "extra": {
     "arxiv_id": "2612.26367"
    },
-   "score": 18.85,
+   "score": 18.83,
    "id": "678c09be3b39",
    "importance": 0,
    "outlook": "",
@@ -773,7 +773,7 @@
    "extra": {
     "arxiv_id": "2612.26760"
    },
-   "score": 18.85,
+   "score": 18.83,
    "id": "be72b28c2f97",
    "importance": 0,
    "outlook": "",
@@ -794,7 +794,7 @@
    "extra": {
     "arxiv_id": "2612.26972"
    },
-   "score": 18.85,
+   "score": 18.83,
    "id": "2500bd7909b0",
    "importance": 0,
    "outlook": "",
@@ -815,7 +815,7 @@
    "extra": {
     "arxiv_id": "2612.25601"
    },
-   "score": 18.85,
+   "score": 18.83,
    "id": "c4466b507215",
    "importance": 0,
    "outlook": "",
@@ -836,7 +836,7 @@
    "extra": {
     "arxiv_id": "2612.27086"
    },
-   "score": 18.85,
+   "score": 18.83,
    "id": "f8c74ca1cbf0",
    "importance": 0,
    "outlook": "",
@@ -857,7 +857,7 @@
    "extra": {
     "arxiv_id": "2612.03266"
    },
-   "score": 18.85,
+   "score": 18.83,
    "id": "0604d6a2476b",
    "importance": 0,
    "outlook": "",
@@ -878,7 +878,7 @@
    "extra": {
     "arxiv_id": ""
    },
-   "score": 16.06,
+   "score": 16.05,
    "id": "bf57d3531e34",
    "importance": 0,
    "outlook": "",
@@ -899,7 +899,7 @@
    "extra": {
     "arxiv_id": ""
    },
-   "score": 12.52,
+   "score": 12.5,
    "id": "ac7087396040",
    "importance": 0,
    "outlook": "",
@@ -920,7 +920,7 @@
    "extra": {
     "arxiv_id": ""
    },
-   "score": 26.07,
+   "score": 26.05,
    "id": "4298147e15fb",
    "importance": 0,
    "outlook": "",
@@ -941,7 +941,7 @@
    "extra": {
     "arxiv_id": ""
    },
-   "score": 24.03,
+   "score": 24.01,
    "id": "5f3411c0267c",
    "importance": 0,
    "outlook": "",
@@ -962,7 +962,7 @@
    "extra": {
     "arxiv_id": ""
    },
-   "score": 18.5,
+   "score": 18.49,
    "id": "ebb264cb4294",
    "importance": 0,
    "outlook": "",
@@ -983,7 +983,7 @@
    "extra": {
     "arxiv_id": ""
    },
-   "score": 18.01,
+   "score": 17.99,
    "id": "575118f066e9",
    "importance": 0,
    "outlook": "",
@@ -1004,7 +1004,7 @@
    "extra": {
     "arxiv_id": ""
    },
-   "score": 17.46,
+   "score": 17.44,
    "id": "d73d4aed7ade",
    "importance": 0,
    "outlook": "",
@@ -1025,7 +1025,7 @@
    "extra": {
     "arxiv_id": ""
    },
-   "score": 15.46,
+   "score": 15.44,
    "id": "fc6f48026de7",
    "importance": 0,
    "outlook": "",
@@ -1046,7 +1046,7 @@
    "extra": {
     "arxiv_id": ""
    },
-   "score": 14.85,
+   "score": 14.83,
    "id": "ad3126b6d56f",
    "importance": 0,
    "outlook": "",
@@ -1067,7 +1067,7 @@
    "extra": {
     "arxiv_id": ""
    },
-   "score": 13.8,
+   "score": 13.79,
    "id": "8ab1c5bc97c2",
    "importance": 0,
    "outlook": "",
@@ -1089,7 +1089,7 @@
     "hn_id": "50925298",
     "hn_url": "https://news.ycombinator.com/item?id=50925298"
    },
-   "score": 25.91,
+   "score": 25.89,
    "id": "ebd246b95f0c",
    "importance": 0,
    "outlook": "",
@@ -1111,7 +1111,7 @@
     "hn_id": "50920909",
     "hn_url": "https://news.ycombinator.com/item?id=50920909"
    },
-   "score": 25.51,
+   "score": 25.49,
    "id": "b0db3f7533f9",
    "importance": 0,
    "outlook": "",
@@ -1126,14 +1126,14 @@
    "summary": "",
    "category": "community",
    "weight": 1.1,
-   "points": 339,
+   "points": 340,
    "comments": 88,
    "authors": "",
    "extra": {
     "hn_id": "50927560",
     "hn_url": "https://news.ycombinator.com/item?id=50927560"
    },
-   "score": 24.37,
+   "score": 24.35,
    "id": "c412d6c81ecf",
    "importance": 0,
    "outlook": "",
@@ -1148,14 +1148,14 @@
    "summary": "",
    "category": "community",
    "weight": 1.1,
-   "points": 713,
+   "points": 714,
    "comments": 328,
    "authors": "",
    "extra": {
     "hn_id": "50921547",
     "hn_url": "https://news.ycombinator.com/item?id=50921547"
    },
-   "score": 23.88,
+   "score": 23.86,
    "id": "0a107fb0e199",
    "importance": 0,
    "outlook": "",
@@ -1177,7 +1177,7 @@
     "hn_id": "50922761",
     "hn_url": "https://news.ycombinator.com/item?id=50922761"
    },
-   "score": 23.68,
+   "score": 23.66,
    "id": "5c07348b3b0a",
    "importance": 0,
    "outlook": "",
@@ -1199,7 +1199,7 @@
     "hn_id": "50929977",
     "hn_url": "https://news.ycombinator.com/item?id=50929977"
    },
-   "score": 23.67,
+   "score": 23.65,
    "id": "b2116fbc912a",
    "importance": 0,
    "outlook": "",
@@ -1221,7 +1221,7 @@
     "hn_id": "50925648",
     "hn_url": "https://news.ycombinator.com/item?id=50925648"
    },
-   "score": 22.76,
+   "score": 22.74,
    "id": "5b5537672109",
    "importance": 0,
    "outlook": "",
@@ -1243,7 +1243,7 @@
     "hn_id": "50923471",
     "hn_url": "https://news.ycombinator.com/item?id=50923471"
    },
-   "score": 22.54,
+   "score": 22.53,
    "id": "e418a3a37c98",
    "importance": 0,
    "outlook": "",
@@ -1264,7 +1264,7 @@
    "extra": {
     "arxiv_id": ""
    },
-   "score": 22.22,
+   "score": 22.2,
    "id": "a87b5927eb46",
    "importance": 0,
    "outlook": "",
@@ -1285,7 +1285,7 @@
    "extra": {
     "arxiv_id": ""
    },
-   "score": 21.65,
+   "score": 21.64,
    "id": "a9565f4f873c",
    "importance": 0,
    "outlook": "",
@@ -1306,7 +1306,7 @@
    "extra": {
     "arxiv_id": ""
    },
-   "score": 21.35,
+   "score": 21.33,
    "id": "9d8b1c7c4e7b",
    "importance": 0,
    "outlook": "",
@@ -1327,7 +1327,7 @@
    "extra": {
     "arxiv_id": ""
    },
-   "score": 20.29,
+   "score": 20.27,
    "id": "3eac4492ba01",
    "importance": 0,
    "outlook": "",
@@ -1348,7 +1348,7 @@
    "extra": {
     "arxiv_id": ""
    },
-   "score": 18.72,
+   "score": 18.7,
    "id": "1e05bc8e5d8c",
    "importance": 0,
    "outlook": "",
@@ -1369,7 +1369,7 @@
    "extra": {
     "arxiv_id": ""
    },
-   "score": 18.42,
+   "score": 18.41,
    "id": "9acfa8319ad5",
    "importance": 0,
    "outlook": "",

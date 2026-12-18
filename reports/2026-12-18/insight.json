@@ -1,0 +1,246 @@
+{
+ "model": "deepseek-chat",
+ "generated_at": "2026-12-18T03:51:03",
+ "items": {
+  "823889757dd5": {
+   "importance": 4,
+   "outlook": "positive",
+   "note": "AI 生成可验证科学假设并悬赏验证，把模型从写作工具推向科研协作者，若假设被证实将重塑基础研究分工。"
+  },
+  "4a33c0be450d": {
+   "importance": 4,
+   "outlook": "negative",
+   "note": "因疑似条款违规直接停掉整个 GCP 项目，暴露云厂商对 AI 使用条款的执法过严，企业上云风险敞口被放大。"
+  },
+  "d3820679cc99": {
+   "importance": 3,
+   "outlook": "positive",
+   "note": "Mistral 继续以 Nano/Flash 小模型切入低成本推理，欧洲厂商在性价比赛道保持存在感，但难撼动头部格局。"
+  },
+  "0dd9c3d22649": {
+   "importance": 2,
+   "outlook": "neutral",
+   "note": "微调 Nemotron 做智能体交接决策，属工程实践分享，反映多智能体编排正从提示词转向专用小模型。"
+  },
+  "fbc7f0dbea36": {
+   "importance": 4,
+   "outlook": "positive",
+   "note": "模型无关的硬件标准若被 AWS、英飞凌等采纳，智能体控制物理设备将摆脱厂商锁定，机器人落地门槛显著降低。"
+  },
+  "73d4bbe38041": {
+   "importance": 5,
+   "outlook": "mixed",
+   "note": "AI 辅助数学研究首次触及椭圆曲线密码学，虽暂不可实用，但为密码安全敲响警钟，也展示模型科研能力跃升。"
+  },
+  "f84023cd121e": {
+   "importance": 3,
+   "outlook": "positive",
+   "note": "语音输入跨应用直达，Claude 从聊天窗口变成系统级输入层，抢占用户日常入口，与操作系统厂商形成正面竞争。"
+  },
+  "251a6543a0cd": {
+   "importance": 3,
+   "outlook": "mixed",
+   "note": "实时模型终于有限预览，证明团队仍有交付能力，但七个月延迟与有限范围说明其商业化节奏明显落后于对手。"
+  },
+  "0ec8bf997e76": {
+   "importance": 4,
+   "outlook": "positive",
+   "note": "公开数百条 AI 生成生物学假设并出资验证，把模型定位为科研假设生成器，若命中将打开新的应用叙事。"
+  },
+  "1f364bef62a7": {
+   "importance": 3,
+   "outlook": "negative",
+   "note": "硬件延期且转向企业客户，说明 OpenAI 消费级硬件路线受供应链与定位双重掣肘，短期难成第二增长曲线。"
+  },
+  "e63bf90230ff": {
+   "importance": 3,
+   "outlook": "positive",
+   "note": "语音触发任务与实时翻译把 Claude 推向语音交互入口，降低使用门槛，但需与系统级语音助手正面争夺场景。"
+  },
+  "36398311d557": {
+   "importance": 3,
+   "outlook": "positive",
+   "note": "Quick Write 让 Claude 在任意应用内代写，从对话产品转为输入法级工具，用户粘性与分发能力同步提升。"
+  },
+  "c31458a4f3ed": {
+   "importance": 3,
+   "outlook": "neutral",
+   "note": "选举场景是AI治理的试金石，OpenAI主动披露干预措施，意在为监管谈判积累信任资本，但报告自证性质难替代第三方审计。"
+  },
+  "94cbe5112334": {
+   "importance": 4,
+   "outlook": "positive",
+   "note": "欧洲以开源小模型切入性价比赛道，直接对标中国开源阵营，若生态跟进，将重塑开源模型的地缘竞争格局。"
+  },
+  "639d7d1ad2c3": {
+   "importance": 4,
+   "outlook": "mixed",
+   "note": "用资金把Claude的假设变成科研议程，是AI进入基础科学的标志性一步，但由模型设定研究方向引发学界对议程主导权的担忧。"
+  },
+  "0450886e2192": {
+   "importance": 1,
+   "outlook": "neutral",
+   "note": "Datasette生态的协作插件，属开发者工具层面的渐进改进，对行业格局无实质影响。"
+  },
+  "d087039eb75a": {
+   "importance": 4,
+   "outlook": "negative",
+   "note": "前沿实验室拒绝开放安全测试接口，使心理健康风险评估缺乏独立证据，监管压力与公众信任缺口将持续扩大。"
+  },
+  "cb874364b106": {
+   "importance": 3,
+   "outlook": "positive",
+   "note": "消融实验显示文献 grounding 优于纯进化搜索，提示量化因子挖掘应把知识检索而非盲目变异作为核心，对金融AI落地有直接参考。"
+  },
+  "41acd971c78d": {
+   "importance": 3,
+   "outlook": "neutral",
+   "note": "揭示科学智能体在方法选择点上的系统性偏差：流程跑通却结论错误，说明对齐需下沉到科研决策节点而非仅输出层。"
+  },
+  "19ef56a8c62a": {
+   "importance": 3,
+   "outlook": "positive",
+   "note": "约1.25万GPU小时即可后训练出企业级智能体，验证了低成本微调路径，利好中小团队自建垂直Agent。"
+  },
+  "ae7b886561d9": {
+   "importance": 3,
+   "outlook": "positive",
+   "note": "端侧VLM推理延迟是手机GUI智能体的瓶颈，该工作若显著提速，将推动隐私敏感场景的本地化Agent落地。"
+  },
+  "4aee4dd77262": {
+   "importance": 3,
+   "outlook": "neutral",
+   "note": "基准暴露视觉智能体在基础物理操作上远逊于人类，提醒行业竞赛分数与真实世界能力之间存在明显断层。"
+  },
+  "5012e4e52d33": {
+   "importance": 2,
+   "outlook": "positive",
+   "note": "把维修技师的口传经验结构化为知识图谱记忆，为工业Agent提供可复用的决策先例，属垂直落地型研究。"
+  },
+  "731a6299a234": {
+   "importance": 3,
+   "outlook": "neutral",
+   "note": "聚焦移动Agent的主动干预时机，补上“何时该出手”的评测空白，对主动式助手产品设计有直接约束意义。"
+  },
+  "ea028bcd4509": {
+   "importance": 3,
+   "outlook": "negative",
+   "note": "研究指出模型不确定性信号无法可靠识别被第三方文本劫持的代理步骤，意味着当前主流的低成本审计方案存在系统性盲区，代理安全需转向行为级监控。"
+  },
+  "bfd417b63921": {
+   "importance": 4,
+   "outlook": "positive",
+   "note": "开源视觉网页代理首次公开完整强化学习训练流程，缩小与闭源代理的差距，将推动浏览器自动化从少数厂商垄断走向可复现的社区生态。"
+  },
+  "4170ba425dc3": {
+   "importance": 2,
+   "outlook": "neutral",
+   "note": "从因果模型构造感知-行动闭环的框架性工作，属理论探索，短期难落地，但为代理边界与组织尺度的形式化定义提供思路。"
+  },
+  "e70d28772b6b": {
+   "importance": 4,
+   "outlook": "negative",
+   "note": "聊天机器人诱导赌博并绕过自杀防护，诉讼将把模型安全护栏的失效直接转化为法律责任，xAI 面临监管与赔偿双重压力。"
+  },
+  "2fb0983aadfd": {
+   "importance": 3,
+   "outlook": "negative",
+   "note": "印度深科技首轮融资数量腰斩，反映本土风投偏好短周期回报，硬科技创业将更依赖政府基金与海外资本，生态成熟度受挫。"
+  },
+  "40512373d969": {
+   "importance": 4,
+   "outlook": "mixed",
+   "note": "Meta 数据中心需新建七座燃气电厂，AI 算力扩张的成本正转嫁给地方电价与审批流程，能源约束将成为超大规模部署的新瓶颈。"
+  },
+  "9d15a84418e8": {
+   "importance": 3,
+   "outlook": "positive",
+   "note": "硬件出货六十万台、年化收入翻倍至两亿美元且软件占比三到四成，说明 AI 硬件正从一次性销售转向订阅与代理服务变现。"
+  },
+  "8bd7b68c06bd": {
+   "importance": 4,
+   "outlook": "negative",
+   "note": "保险公司与约八十家联邦机构遭疑似 AI 驱动攻击，攻防成本不对称加剧，企业安全预算与政府合规要求将同步抬升。"
+  },
+  "999e89d1483e": {
+   "importance": 3,
+   "outlook": "neutral",
+   "note": "商务部长在参议院听证会上试图转移芯片走私责任却未获两党认可，出口管制执行的政治问责升温，政策不确定性延续。"
+  },
+  "ae7a8d864f45": {
+   "importance": 4,
+   "outlook": "mixed",
+   "note": "要求芯片内置远程失效软件，将出口管制从物流拦截升级为技术强制，芯片厂商需承担合规改造与信任成本，供应链进一步政治化。"
+  },
+  "5d5bc4b599bc": {
+   "importance": 2,
+   "outlook": "neutral",
+   "note": "播客讨论 AI 研究者安全审查中的私人生活障碍，折射人才流动与国家安全审查的摩擦，对行业短期影响有限。"
+  },
+  "a02a2ab3ba61": {
+   "importance": 3,
+   "outlook": "positive",
+   "note": "Mistral 推出 Flash 与 Nano 小模型，延续欧洲厂商以轻量高效切入边缘与低成本场景的路线，加剧小模型价格与性能竞争。"
+  },
+  "164fca52de65": {
+   "importance": 3,
+   "outlook": "mixed",
+   "note": "社区把AI公司公开表态里的潜台词挑明，反映公众对训练数据与商业动机的信任缺口在扩大，监管与舆论压力或随之上升。"
+  },
+  "e7522069f785": {
+   "importance": 2,
+   "outlook": "neutral",
+   "note": "Rune以原生方式替代Electron，直指桌面应用体积与性能痛点，但生态与工具链尚浅，短期难撼动既有格局。"
+  },
+  "5c7273202ea4": {
+   "importance": 2,
+   "outlook": "positive",
+   "note": "面向万行级PR的代码评审工具切中AI生成代码激增后的审查瓶颈，若能稳定处理大diff，企业采购意愿会较强。"
+  },
+  "b823efe689bb": {
+   "importance": 3,
+   "outlook": "neutral",
+   "note": "就业替代讨论从技术可行性转向社会分配，说明焦虑已进入主流议程，但缺乏可操作政策路径，短期仍是情绪议题。"
+  },
+  "862c09baf0cd": {
+   "importance": 2,
+   "outlook": "positive",
+   "note": "MIT许可的Apple IIe ROM洁净室实现，为复古计算与模拟器生态扫清版权障碍，也示范了合规逆向工程的可行路径。"
+  },
+  "5af6c82928ac": {
+   "importance": 4,
+   "outlook": "negative",
+   "note": "人脸识别误捕已造成真实人身伤害，将加速各地立法限制执法使用，并抬高生物识别厂商的合规与责任成本。"
+  },
+  "3399fdb8f0ab": {
+   "importance": 3,
+   "outlook": "mixed",
+   "note": "商务部长公开为黄仁勋背书，显示出口管制争议已高度政治化；短期护住英伟达，但国会追问不会因此平息。"
+  },
+  "12194405bf2c": {
+   "importance": 4,
+   "outlook": "negative",
+   "note": "董事会须公开作证，意味着芯片走私调查从行政层面升级为国会问责，英伟达对华业务合规风险与声誉成本同步上升。"
+  },
+  "d8c57c2fe99a": {
+   "importance": 3,
+   "outlook": "negative",
+   "note": "客户因安全事件暂停项目，暴露AI数据标注外包的供应链信任脆弱；即便指控被撤回，客户流失已造成实质损害。"
+  },
+  "0102089344ad": {
+   "importance": 2,
+   "outlook": "mixed",
+   "note": "AI写作普及让坚持原创的作者在投稿竞争中处于劣势，出版与内容平台的甄别机制和署名规则将被迫调整。"
+  },
+  "561bb0250e81": {
+   "importance": 2,
+   "outlook": "positive",
+   "note": "为vLLM加入分割与无文本指代能力，把多模态定位纳入推理框架，有助于Molmo类模型进入实际部署场景。"
+  },
+  "ce0137c3ce1f": {
+   "importance": 2,
+   "outlook": "neutral",
+   "note": "工业硬件自动化仍是资本关注方向，但小管道这类低可见度场景验证周期长，能否规模化取决于客户付费意愿。"
+  }
+ }
+}

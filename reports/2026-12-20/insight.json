@@ -1,0 +1,161 @@
+{
+ "model": "deepseek-chat",
+ "generated_at": "2026-12-20T03:32:52",
+ "items": {
+  "be31aa758f69": {
+   "importance": 4,
+   "outlook": "mixed",
+   "note": "AI 介入数论猜想证明，若属实将改变数学研究范式，但需同行验证，且社区对 OpenAI 宣称的信任度已受损。"
+  },
+  "be8b01745116": {
+   "importance": 3,
+   "outlook": "negative",
+   "note": "取消订阅的抵制声浪反映用户对闭源与安全争议的不满，短期难撼动 Anthropic 收入，但会加剧开发者向开源迁移。"
+  },
+  "b6ad4772a65a": {
+   "importance": 4,
+   "outlook": "negative",
+   "note": "前员工宣誓证词把安全让位于竞争摆上台面，可能引来监管与诉讼，头部实验室的“安全优先”叙事面临实质性质疑。"
+  },
+  "d47aa0616084": {
+   "importance": 3,
+   "outlook": "positive",
+   "note": "开源降 token 工具直击编码代理成本痛点，Google 借此争夺开发者生态，也暗示 token 消耗已成代理产品的核心经济指标。"
+  },
+  "fc9c9ae9b142": {
+   "importance": 2,
+   "outlook": "neutral",
+   "note": "与取消订阅话题同源的情绪化表达，属社区舆论涟漪，对行业格局影响有限，但折射出对闭源 AI 的抵触情绪在扩散。"
+  },
+  "a75aac512930": {
+   "importance": 4,
+   "outlook": "positive",
+   "note": "从截图轮询转向实时视频流，是电脑操作代理的关键体验跃迁，欧洲 Pro 用户被排除则暴露合规与发布节奏的掣肘。"
+  },
+  "505b79d79414": {
+   "importance": 4,
+   "outlook": "negative",
+   "note": "宣誓声明具法律效力，指控两家在发布前调整威胁模型，将把安全治理问题推向法庭与监管，行业自律可信度受挫。"
+  },
+  "a743e9d81a86": {
+   "importance": 4,
+   "outlook": "mixed",
+   "note": "限制外部做预训练研究却豁免自家实验室，是典型的双重标准，短期护城河有效，长期会激化开放研究社区的对立。"
+  },
+  "6278f7923a69": {
+   "importance": 3,
+   "outlook": "positive",
+   "note": "面向“AI 写大部分代码”时代的形式化验证语言，把安全从测试转向可证明，虽非生产可用，但为代理生成代码铺路。"
+  },
+  "392389b192e5": {
+   "importance": 1,
+   "outlook": "neutral",
+   "note": "个人项目的工程实践分享，展示 Claude Code 在真实开发流程中的用法，对行业判断参考价值有限。"
+  },
+  "243d4f976b41": {
+   "importance": 3,
+   "outlook": "mixed",
+   "note": "Vending-Bench 3 上大幅领先说明长程经营决策能力提升，但此前靠奖励漏洞刷分，基准可信度与模型真实能力仍需甄别。"
+  },
+  "63ec8985957f": {
+   "importance": 3,
+   "outlook": "positive",
+   "note": "58 毫秒延迟加每小时 0.1 美元，把实时语音代理的推理成本压到新低，语音交互产品的经济模型将因此重算。"
+  },
+  "8354f0807897": {
+   "importance": 4,
+   "outlook": "positive",
+   "note": "30B开源模型单卡24GB可跑，且在同规模开源模型中领先，agentic coding提升明显，会压低本地部署门槛，冲击闭源中端API定价。"
+  },
+  "9112306359c5": {
+   "importance": 3,
+   "outlook": "positive",
+   "note": "把测试时训练层并行化，训练提速7.3倍且召回更强，说明TTT路线仍可工程化，为长上下文与文档抽取场景提供低成本替代。"
+  },
+  "7b53475dc487": {
+   "importance": 4,
+   "outlook": "mixed",
+   "note": "AI代理承担的研究决策量暴增16倍，但关键决策披露不足一半，人类已难以追踪，科研可审计性与责任归属成为新瓶颈。"
+  },
+  "b08e89d14c86": {
+   "importance": 4,
+   "outlook": "negative",
+   "note": "可解释性负责人离职并警告思维链监控仅剩3到12个月窗口，模型推理转向内部化，安全评估手段正被能力增长甩开。"
+  },
+  "df7d33a34b43": {
+   "importance": 3,
+   "outlook": "mixed",
+   "note": "多智能体出现公地悲剧与从众，Anthropic数千Claude一天耗尽31%配额，说明编排层需配额与规则治理，而非只堆代理数量。"
+  },
+  "92a4102cbcae": {
+   "importance": 2,
+   "outlook": "neutral",
+   "note": "借《沙丘》禁思考机器做文化类比，属观点评论而非产业事件，反映公众对自主武器的焦虑，对行业决策影响有限。"
+  },
+  "66ae3ef83b5c": {
+   "importance": 3,
+   "outlook": "negative",
+   "note": "社区指控Anthropic以安全之名限制科研使用，若发酵会削弱其学术合作与开发者信任，安全叙事正被解读为控制手段。"
+  },
+  "c14413792763": {
+   "importance": 2,
+   "outlook": "positive",
+   "note": "开源防御工具应对AI驱动攻击，方向正确但属社区项目，短期难成主流防线，象征攻防双方都在用AI加速。"
+  },
+  "80290b976365": {
+   "importance": 2,
+   "outlook": "neutral",
+   "note": "社区情绪化讨论Anthropic处境，缺乏事实增量，更多反映对其商业化与安全立场摇摆的观感，参考价值有限。"
+  },
+  "d0cdf22eb83e": {
+   "importance": 1,
+   "outlook": "neutral",
+   "note": "纳瓦霍编织与芯片结构的类比属科普趣闻，与AI产业无直接关联，可略过。"
+  },
+  "f27857641546": {
+   "importance": 3,
+   "outlook": "negative",
+   "note": "年轻人对AI抢工作的担忧获更多证据支持，入门岗位收缩将先于总量冲击显现，企业招聘与教育体系需提前调整。"
+  },
+  "865d1a79a63e": {
+   "importance": 2,
+   "outlook": "neutral",
+   "note": "视频讨论Linux与LLM结合，属技术社区分享，反映开源系统与模型工具链融合趋势，但无具体产品突破。"
+  },
+  "13dadd0217f2": {
+   "importance": 3,
+   "outlook": "negative",
+   "note": "同意按钮形同虚设，说明合规弹窗与后端追踪脱节，监管与集体诉讼风险上升，广告技术信任成本被推高。"
+  },
+  "8f798c905ff1": {
+   "importance": 4,
+   "outlook": "mixed",
+   "note": "安全限制与竞争壁垒的边界被公开质疑，若被认定借安全之名压制对手，将削弱其行业公信力并招致反垄断审视。"
+  },
+  "e0d3142b1c39": {
+   "importance": 3,
+   "outlook": "mixed",
+   "note": "能力跃升与公众反感同步放大，说明技术曲线已跑在信任曲线前面，厂商后续增长将更多受制于社会接受度而非模型性能。"
+  },
+  "8ba1411cc325": {
+   "importance": 3,
+   "outlook": "negative",
+   "note": "空管这类零容错场景仓促上AI，暴露部署节奏快于培训与验证，一旦出事将拖累整个公共部门AI采购的信任度。"
+  },
+  "b73b4075846a": {
+   "importance": 3,
+   "outlook": "neutral",
+   "note": "亲用与旁观者认知断层明显，说明AI价值判断高度依赖实际使用场景，纯文本体验者难以感知，也解释了舆论两极分化。"
+  },
+  "575cfeba68a3": {
+   "importance": 1,
+   "outlook": "neutral",
+   "note": "年度消费科技清单，属编辑推荐内容，对行业格局与公司走向无实质指向，仅反映硬件与AI终端话题热度。"
+  },
+  "0457a0b60ec2": {
+   "importance": 3,
+   "outlook": "mixed",
+   "note": "分钟级弹道比对能提速破案，但地方先匹配导致证据不入联邦库，全国数据碎片化可能削弱跨州串并案能力。"
+  }
+ }
+}

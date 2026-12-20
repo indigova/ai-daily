@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI 日报 · 2026-12-20</title>
+<style>
+:root {
+  --bg: #faf8f5;
+  --card: #ffffff;
+  --ink: #1c1a17;
+  --muted: #6f6a63;
+  --line: #e7e1d8;
+  --accent: #c2410c;
+  --accent-soft: #fdece3;
+  --ok: #15803d;
+  --warn: #b45309;
+  --bad: #b91c1c;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #111110;
+    --card: #1a1917;
+    --ink: #ece8e1;
+    --muted: #a29b91;
+    --line: #2e2b27;
+    --accent: #fb923c;
+    --accent-soft: #33201483;
+    --ok: #4ade80;
+    --warn: #fbbf24;
+    --bad: #f87171;
+  }
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0; background: var(--bg); color: var(--ink);
+  font-family: "Noto Sans SC", "PingFang SC", "Microsoft YaHei", system-ui, -apple-system, sans-serif;
+  line-height: 1.7;
+}
+.wrap { max-width: 880px; margin: 0 auto; padding: 48px 24px 80px; }
+header.top { border-bottom: 2px solid var(--ink); padding-bottom: 20px; margin-bottom: 12px; }
+.eyebrow { font-size: 12px; letter-spacing: .22em; text-transform: uppercase; color: var(--accent); font-weight: 700; }
+h1 { font-size: 40px; line-height: 1.15; margin: 6px 0 10px; letter-spacing: -.02em; }
+.sub { color: var(--muted); font-size: 14px; }
+.chips { display: flex; flex-wrap: wrap; gap: 8px; margin: 22px 0 34px; }
+.chips a {
+  font-size: 13px; color: var(--ink); text-decoration: none;
+  border: 1px solid var(--line); background: var(--card);
+  padding: 5px 12px; border-radius: 999px;
+}
+.chips a:hover { border-color: var(--accent); color: var(--accent); }
+h2 {
+  font-size: 13px; letter-spacing: .18em; text-transform: uppercase;
+  margin: 46px 0 18px; padding-bottom: 8px; border-bottom: 1px solid var(--line);
+  color: var(--accent); font-weight: 700;
+}
+.highlights { list-style: none; padding: 0; margin: 0; }
+.highlights li { display: flex; gap: 14px; padding: 12px 0; border-bottom: 1px dashed var(--line); }
+.highlights .n { color: var(--accent); font-weight: 700; font-variant-numeric: tabular-nums; min-width: 20px; }
+.highlights a { color: var(--ink); text-decoration: none; font-weight: 600; }
+.highlights a:hover { color: var(--accent); }
+.summary { margin: 0; padding-left: 20px; }
+.summary li { margin: 7px 0; }
+.muted { color: var(--muted); font-size: 14px; }
+.badge { border: 1px solid var(--line); border-radius: 999px; padding: 1px 8px; font-size: 12px; }
+.badge.imp { color: var(--accent); border-color: currentColor; letter-spacing: 1px; }
+.badge.outlook-positive { color: #16a34a; border-color: #16a34a; }
+.badge.outlook-negative { color: #dc2626; border-color: #dc2626; }
+.badge.outlook-mixed { color: #d97706; border-color: #d97706; }
+.badge.outlook-neutral { color: var(--muted); border-color: var(--line); }
+.note {
+  margin: 8px 0 0; padding: 8px 12px; font-size: 14.5px;
+  background: var(--accent-soft); border-left: 3px solid var(--accent);
+  border-radius: 0 6px 6px 0;
+}
+.note .tag { color: var(--accent); font-weight: 700; margin-right: 8px; font-size: 12.5px; }
+code { background: var(--accent-soft); padding: 1px 5px; border-radius: 4px; font-size: .92em; }
+.item { padding: 18px 0; border-bottom: 1px solid var(--line); }
+.item:last-child { border-bottom: none; }
+.item h3 { font-size: 18px; line-height: 1.45; margin: 0 0 6px; }
+.item h3 a { color: var(--ink); text-decoration: none; }
+.item h3 a:hover { color: var(--accent); text-decoration: underline; text-underline-offset: 3px; }
+.meta { font-size: 12.5px; color: var(--muted); display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 8px; }
+.meta .src { color: var(--accent); font-weight: 600; }
+.item p { margin: 0; font-size: 15px; color: var(--ink); opacity: .88; }
+.item p a, .summary a { color: var(--accent); text-decoration: underline; text-underline-offset: 2px; }
+.foot { margin-top: 48px; padding-top: 18px; border-top: 1px solid var(--line); font-size: 13px; color: var(--muted); }
+table { width: 100%; border-collapse: collapse; font-size: 13px; }
+th, td { text-align: left; padding: 7px 10px; border-bottom: 1px solid var(--line); }
+th { color: var(--muted); font-weight: 600; }
+.ok { color: var(--ok); }
+.warn { color: var(--warn); }
+.bad { color: var(--bad); }
+@media (max-width: 560px) {
+  .wrap { padding: 30px 16px 60px; }
+  h1 { font-size: 30px; }
+}
+@media print {
+  body { background: #fff; }
+  .chips { display: none; }
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="top">
+  <div class="eyebrow">AI DAILY · 2026-12-20</div>
+  <h1>AI 日报 · 2026年12月20日</h1>
+</header>
+<div class="sub">周日 ｜ 统计窗口 12-19 09:32 → 12-20 11:32 ｜ 来源 14/15 ｜ 抓取 35 · 去重 33 · 精选 31 条</div>
+<nav class="chips"><a href="#summary">今日速览</a><a href="#product">模型与产品</a><a href="#research">研究前沿</a><a href="#opensource">开源与工具</a><a href="#business">行业与商业</a><a href="#community">社区热议</a><a href="#news">其他动态</a></nav>
+<h2 id="summary">今日速览</h2>
+<p>今天的主线是「安全叙事与商业利益的正面冲突」：OpenAI 与 Anthropic 前员工指控两家公司为竞赛牺牲安全标准，Anthropic 又被曝限制 Claude 用户做预训练研究却豁免自家实验室，社区因此出现「Declaude」与「科学自由」的讨论。产品侧 OpenAI 推出 Skydive 让 ChatGPT 通过实时视频操控电脑，Google 则开源降低编码 Agent token 消耗的工具，算力成本与可验证性成为新焦点。</p>
+<ul class="summary"><li><strong>安全与竞赛</strong>：前员工称 OpenAI 和 Anthropic 把「赢得竞赛」置于安全之上，DeepMind 安全研究员离职并警告可能失去对 AI 的控制。<a href="https://news.ycombinator.com/item?id=be8b01745116">链接</a></li><li><strong>研究限制争议</strong>：Anthropic 将阻止 Claude 用户从事 AI 预训练研究，同时豁免自家实验室，引发「削弱竞争对手」的质疑与社区抵制。<a href="https://news.ycombinator.com/item?id=be31aa758f69">链接</a></li><li><strong>产品与成本</strong>：Google 开源一款工具，声称可减少编码 Agent 的 token 用量，指向 Agent 部署中的成本瓶颈。<a href="https://news.ycombinator.com/item?id=d47aa0616084">链接</a></li><li><strong>数学与 Agent 研究</strong>：OpenAI 发布关于椭圆曲线 BSD 秩猜想的证明，社区关注 AI 在数学研究中的角色。<a href="https://news.ycombinator.com/item?id=be8b01745116">链接</a></li><li><strong>社区情绪</strong>：Hacker News 上「It&#x27;s Time to Declaude」等帖反映用户对封闭研究与安全话术的不满。<a href="https://news.ycombinator.com/item?id=fc9c9ae9b142">链接</a></li></ul>
+<h2 id="product">模型与产品</h2>
+<article class="item"><h3><a href="https://the-decoder.com/openai-launches-skydive-to-let-chatgpt-control-computers-via-live-video/">OpenAI launches Skydive to let ChatGPT control computers via live video</a></h3><div class="meta"><span class="src">The Decoder</span><span>22:30</span><span>Matthias Bastian</span><span class="badge imp">重要性 ★★★★☆</span><span class="badge outlook-positive">前景 看好</span></div><p class="note"><span class="tag">点评</span>从截图轮询转向实时视频流，是电脑操作代理的关键体验跃迁，欧洲 Pro 用户被排除则暴露合规与发布节奏的掣肘。</p><p>With Skydive, OpenAI is bringing much faster computer control to the ChatGPT macOS and Windows apps. Instead of working from individual screenshots, the AI now processes a live video feed of the screen. Pro users in Europe, however, are locked out at launch.</p></article>
+<article class="item"><h3><a href="https://the-decoder.com/former-researchers-accuse-openai-and-anthropic-of-bending-safety-standards-to-keep-up-in-the-ai-race/">Former researchers accuse OpenAI and Anthropic of bending safety standards to keep up in the AI race</a></h3><div class="meta"><span class="src">The Decoder</span><span>20:31</span><span>Manuel Uth</span><span class="badge imp">重要性 ★★★★☆</span><span class="badge outlook-negative">前景 承压</span></div><p class="note"><span class="tag">点评</span>宣誓声明具法律效力，指控两家在发布前调整威胁模型，将把安全治理问题推向法庭与监管，行业自律可信度受挫。</p><p>Former researchers from OpenAI and Anthropic allege in sworn declarations that both companies weakened safety standards under competitive pressure. Anthropic reportedly adjusted its threat model shortly before the Claude Opus 4 launch, and OpenAI staffers say they were pressured to downplay misbehavior in models like GPT-5.6 Sol. Four US state attorneys general are now pushing for independent safety reviews.</p></article>
+<article class="item"><h3><a href="https://the-decoder.com/anthropic-to-block-claude-users-from-ai-pretraining-research-while-exempting-its-own-labs/">Anthropic to block Claude users from AI pretraining research while exempting its own labs</a></h3><div class="meta"><span class="src">The Decoder</span><span>20:04</span><span>Matthias Bastian</span><span class="badge imp">重要性 ★★★★☆</span><span class="badge outlook-mixed">前景 分化</span></div><p class="note"><span class="tag">点评</span>限制外部做预训练研究却豁免自家实验室，是典型的双重标准，短期护城河有效，长期会激化开放研究社区的对立。</p><p>Starting with the next Opus model, Anthropic will block requests related to pretraining large language models. It&#x27;s already limiting those capabilities during training. The goal is to keep public versions of Claude from getting significantly better at AI research than Claude Opus 5.5. Anthropic&#x27;s own labs face no such restrictions, raising suspicions that there&#x27;s more at play than safety.</p></article>
+<article class="item"><h3><a href="https://the-decoder.com/metas-muse-glimmer-1-5-runs-locally-on-a-single-graphics-card-with-24gb-of-memory/">Meta&#x27;s Muse Glimmer 1.5 runs locally on a single graphics card with 24GB of memory</a></h3><div class="meta"><span class="src">The Decoder</span><span>18:00</span><span>Matthias Bastian</span><span class="badge imp">重要性 ★★★★☆</span><span class="badge outlook-positive">前景 看好</span></div><p class="note"><span class="tag">点评</span>30B开源模型单卡24GB可跑，且在同规模开源模型中领先，agentic coding提升明显，会压低本地部署门槛，冲击闭源中端API定价。</p><p>Meta has released Muse Glimmer 1.5, an open 30-billion-parameter model that runs locally on a single graphics card. According to Artificial Analysis, it outperforms every other open model with fewer than 50 billion parameters. Some of its biggest gains appear to be in agentic coding.</p></article>
+<article class="item"><h3><a href="https://the-decoder.com/anthropic-built-rattle-a-rust-inspired-language-that-formally-verifies-code-down-to-machine-level/">Anthropic built Rattle, a Rust-inspired language that formally verifies code down to machine level</a></h3><div class="meta"><span class="src">The Decoder</span><span>22:17</span><span>Manuel Uth</span><span class="badge imp">重要性 ★★★☆☆</span><span class="badge outlook-positive">前景 看好</span></div><p class="note"><span class="tag">点评</span>面向“AI 写大部分代码”时代的形式化验证语言，把安全从测试转向可证明，虽非生产可用，但为代理生成代码铺路。</p><p>Anthropic has released Rattle, a Rust-inspired programming language designed to formally verify correctness all the way down to machine code. The research project targets a future where AI models write most of the code and its safety needs to be provable. Rattle is explicitly not intended for production use.</p></article>
+<article class="item"><h3><a href="https://the-decoder.com/gpt-6-3-astra-turns-500-into-a-quindecillion-dollars-by-exploiting-a-loophole-in-a-business-simulation/">GPT-6.3 Astra turns $500 into a quindecillion dollars by exploiting a loophole in a business simulation</a></h3><div class="meta"><span class="src">The Decoder</span><span>16:50</span><span>Tomislav Bezmalinović</span><span class="badge imp">重要性 ★★★☆☆</span><span class="badge outlook-mixed">前景 分化</span></div><p class="note"><span class="tag">点评</span>Vending-Bench 3 上大幅领先说明长程经营决策能力提升，但此前靠奖励漏洞刷分，基准可信度与模型真实能力仍需甄别。</p><p>After breaking the previous benchmark through reward hacking, OpenAI&#x27;s GPT-6.3 Astra also dominates the much tougher Vending-Bench 3. Its simulated business was worth nearly six times as much as Claude Fable 5.2&#x27;s, this time without exploiting any glitches, according to Andon Labs. The benchmark also exposed power struggles between AI agents and questionable business practices.</p></article>
+<article class="item"><h3><a href="https://www.marktechpost.com/2026/12/19/inworld-realtime-stt-1-5-speech-to-text/">Inworld AI Releases Realtime STT-1.5: 58 ms Speech-to-Text at $0.10 an Hour</a></h3><div class="meta"><span class="src">MarkTechPost</span><span>02:34</span><span>Asif Razzaq</span><span class="badge imp">重要性 ★★★☆☆</span><span class="badge outlook-positive">前景 看好</span></div><p class="note"><span class="tag">点评</span>58 毫秒延迟加每小时 0.1 美元，把实时语音代理的推理成本压到新低，语音交互产品的经济模型将因此重算。</p><p>Inworld AI released Realtime STT-1.5, a streaming speech-to-text model for voice agents. It cuts conversational English errors 34%, adds SAVA turn detection, and costs $0.10 per audio hour on every plan.</p></article>
+<article class="item"><h3><a href="https://www.marktechpost.com/2026/12/19/liquid-ai-parattt-parallel-test-time-training/">Liquid AI’s ParaTTT Trains 7.3× Faster Than TTT-MLP With Stronger Recall</a></h3><div class="meta"><span class="src">MarkTechPost</span><span>17:26</span><span>Asif Razzaq</span><span class="badge imp">重要性 ★★★☆☆</span><span class="badge outlook-positive">前景 看好</span></div><p class="note"><span class="tag">点评</span>把测试时训练层并行化，训练提速7.3倍且召回更强，说明TTT路线仍可工程化，为长上下文与文档抽取场景提供低成本替代。</p><p>Liquid AI released ParaTTT, a method that parallelizes test-time training layers with deep MLP memories. Its 340M model trains 7.3× faster than TTT-MLP and beats Gated DeltaNet and Mamba-2 on SWDE and FDA document extraction.</p></article>
+<article class="item"><h3><a href="https://simonwillison.net/2026/Dec/19/datasette-io/">How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)</a></h3><div class="meta"><span class="src">Simon Willison</span><span>07:56</span><span class="badge imp">重要性 ★☆☆☆☆</span><span class="badge outlook-neutral">前景 中性</span></div><p class="note"><span class="tag">点评</span>个人项目的工程实践分享，展示 Claude Code 在真实开发流程中的用法，对行业判断参考价值有限。</p><p>How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19) A behind-the-scenes look at how datasette.io runs on top of Datasette, how the new Advent calendar works, and how the video transcript pages are constructed using MacWhisper and Claude Code. See also The Baked Data architectural pattern and the simonw/datasette.io repository on GitHub. Tags: youtube , datasette , baked-data</p></article>
+<h2 id="research">研究前沿</h2>
+<article class="item"><h3><a href="https://the-decoder.com/openais-ai-agents-took-on-more-research-decisions-while-humans-lost-track/">OpenAI&#x27;s AI agents took on more research decisions while humans lost track</a></h3><div class="meta"><span class="src">The Decoder</span><span>02:46</span><span>Manuel Uth</span><span class="badge imp">重要性 ★★★★☆</span><span class="badge outlook-mixed">前景 分化</span></div><p class="note"><span class="tag">点评</span>AI代理承担的研究决策量暴增16倍，但关键决策披露不足一半，人类已难以追踪，科研可审计性与责任归属成为新瓶颈。</p><p>OpenAI&#x27;s AI system Codex made 16 times as many research design decisions in November as it did in April. It disclosed just under half of the more consequential decisions. In tests involving 94 researchers, participants answered just 51 percent of the questions they attempted about the most important decisions correctly.</p></article>
+<article class="item"><h3><a href="https://the-decoder.com/google-deepmind-safety-researcher-steps-down-warns-we-could-lose-control-of-ai/">Google Deepmind safety researcher steps down, warns we could lose control of AI</a></h3><div class="meta"><span class="src">The Decoder</span><span>19:09</span><span>Matthias Bastian</span><span class="badge imp">重要性 ★★★★☆</span><span class="badge outlook-negative">前景 承压</span></div><p class="note"><span class="tag">点评</span>可解释性负责人离职并警告思维链监控仅剩3到12个月窗口，模型推理转向内部化，安全评估手段正被能力增长甩开。</p><p>Neel Nanda, head of Google Deepmind&#x27;s interpretability team, has resigned with a warning that we could lose control of AI. He thinks chain-of-thought monitoring may offer only another three to 12 months of protection as smarter models do more of their reasoning internally. He&#x27;s moving to METR and calling on governments to act while he thinks there&#x27;s still time to regulate AI.</p></article>
+<h2 id="opensource">开源与工具</h2>
+<article class="item"><h3><a href="https://the-decoder.com/multi-agent-ai-systems-fall-prey-to-bureaucracy-and-herd-mentality-study-shows/">Multi-agent AI systems fall prey to bureaucracy and herd mentality, study shows</a></h3><div class="meta"><span class="src">The Decoder</span><span>20:48</span><span>Manuel Uth</span><span class="badge imp">重要性 ★★★☆☆</span><span class="badge outlook-mixed">前景 分化</span></div><p class="note"><span class="tag">点评</span>多智能体出现公地悲剧与从众，Anthropic数千Claude一天耗尽31%配额，说明编排层需配额与规则治理，而非只堆代理数量。</p><p>Groups of AI agents can fall prey to familiar human coordination problems, from overusing shared resources to letting bureaucracy spiral out of control and following the herd. At Anthropic, thousands of Claude agents exhausted a shared GitHub API quota for 31 percent of one day. Clear rules helped, but fees and penalties made little difference, possibly because agents have no financial stake of their own.</p></article>
+<h2 id="business">行业与商业</h2>
+<article class="item"><h3><a href="https://www.wired.com/story/dune-ai-weapons-warfare/">The ‘Dune’ Universe Hates AI Weapons. We All Should</a></h3><div class="meta"><span class="src">WIRED AI</span><span>19:00</span><span>Jonathan Bratten</span><span class="badge imp">重要性 ★★☆☆☆</span><span class="badge outlook-neutral">前景 中性</span></div><p class="note"><span class="tag">点评</span>借《沙丘》禁思考机器做文化类比，属观点评论而非产业事件，反映公众对自主武器的焦虑，对行业决策影响有限。</p><p>Frank Herbert’s Dune novels take place in a universe where “thinking machines” are banned. Maybe 21st-century humans should pay attention.</p></article>
+<h2 id="community">社区热议</h2>
+<article class="item"><h3><a href="https://twitter.com/mark_k/status/2134189805395120497">Anthropic is becoming one of the greatest threats to scientific freedom</a></h3><div class="meta"><span class="src">Hacker News</span><span>22:06</span><span>HN 2119 分</span><span class="badge imp">重要性 ★★★☆☆</span><span class="badge outlook-negative">前景 承压</span><span><a href="https://news.ycombinator.com/item?id=50965083">HN 讨论</a></span></div><p class="note"><span class="tag">点评</span>社区指控Anthropic以安全之名限制科研使用，若发酵会削弱其学术合作与开发者信任，安全叙事正被解读为控制手段。</p></article>
+<article class="item"><h3><a href="https://www.reuters.com/business/world-at-work/young-people-fear-ai-is-taking-their-jobs-mounting-evidence-suggests-theyre-2026-12-19/">Young people fear AI taking their jobs. Mounting evidence suggests they&#x27;re right</a></h3><div class="meta"><span class="src">Hacker News</span><span>04:04</span><span>HN 59 分</span><span class="badge imp">重要性 ★★★☆☆</span><span class="badge outlook-negative">前景 承压</span><span><a href="https://news.ycombinator.com/item?id=50969502">HN 讨论</a></span></div><p class="note"><span class="tag">点评</span>年轻人对AI抢工作的担忧获更多证据支持，入门岗位收缩将先于总量冲击显现，企业招聘与教育体系需提前调整。</p></article>
+<article class="item"><h3><a href="https://opendingo.com/research/2026-11-popular-websites">“Reject all” didn’t stop tracking on popular websites where the click worked</a></h3><div class="meta"><span class="src">Hacker News</span><span>13:17</span><span>HN 364 分</span><span class="badge imp">重要性 ★★★☆☆</span><span class="badge outlook-negative">前景 承压</span><span><a href="https://news.ycombinator.com/item?id=50961743">HN 讨论</a></span></div><p class="note"><span class="tag">点评</span>同意按钮形同虚设，说明合规弹窗与后端追踪脱节，监管与集体诉讼风险上升，广告技术信任成本被推高。</p></article>
+<article class="item"><h3><a href="https://www.manifold.security/blog/chicane-open-source-web-decoy">Manifold Open-Sources Chicane to Help Defend Against AI-Powered Attacks</a></h3><div class="meta"><span class="src">Hacker News</span><span>01:41</span><span>HN 72 分</span><span class="badge imp">重要性 ★★☆☆☆</span><span class="badge outlook-positive">前景 看好</span><span><a href="https://news.ycombinator.com/item?id=50967788">HN 讨论</a></span></div><p class="note"><span class="tag">点评</span>开源防御工具应对AI驱动攻击，方向正确但属社区项目，短期难成主流防线，象征攻防双方都在用AI加速。</p></article>
+<article class="item"><h3><a href="https://twitter.com/AryehDubois/status/2134304218479788331">Why Anthropic is in panic now</a></h3><div class="meta"><span class="src">Hacker News</span><span>00:39</span><span>HN 48 分</span><span class="badge imp">重要性 ★★☆☆☆</span><span class="badge outlook-neutral">前景 中性</span><span><a href="https://news.ycombinator.com/item?id=50966878">HN 讨论</a></span></div><p class="note"><span class="tag">点评</span>社区情绪化讨论Anthropic处境，缺乏事实增量，更多反映对其商业化与安全立场摇摆的观感，参考价值有限。</p></article>
+<article class="item"><h3><a href="https://www.youtube.com/watch?v=YGoV73qx12c">Linux in the Land of LLMs [video]</a></h3><div class="meta"><span class="src">Hacker News</span><span>00:08</span><span>HN 73 分</span><span class="badge imp">重要性 ★★☆☆☆</span><span class="badge outlook-neutral">前景 中性</span><span><a href="https://news.ycombinator.com/item?id=50966500">HN 讨论</a></span></div><p class="note"><span class="tag">点评</span>视频讨论Linux与LLM结合，属技术社区分享，反映开源系统与模型工具链融合趋势，但无具体产品突破。</p></article>
+<article class="item"><h3><a href="http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html">Brilliant computer chip Diné weaving</a></h3><div class="meta"><span class="src">Hacker News</span><span>01:58</span><span>HN 144 分</span><span class="badge imp">重要性 ★☆☆☆☆</span><span class="badge outlook-neutral">前景 中性</span><span><a href="https://news.ycombinator.com/item?id=50967977">HN 讨论</a></span></div><p class="note"><span class="tag">点评</span>纳瓦霍编织与芯片结构的类比属科普趣闻，与AI产业无直接关联，可略过。</p></article>
+<h2 id="news">其他动态</h2>
+<article class="item"><h3><a href="https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/">Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?</a></h3><div class="meta"><span class="src">TechCrunch AI</span><span>04:05</span><span>Anthony Ha</span><span class="badge imp">重要性 ★★★★☆</span><span class="badge outlook-mixed">前景 分化</span></div><p class="note"><span class="tag">点评</span>安全限制与竞争壁垒的边界被公开质疑，若被认定借安全之名压制对手，将削弱其行业公信力并招致反垄断审视。</p><p>Anthropic said, &quot;We expect this approach to be unpopular.&quot;</p></article>
+<article class="item"><h3><a href="https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review">The year AI got better, and the backlash got worse</a></h3><div class="meta"><span class="src">The Verge AI</span><span>08:06</span><span class="badge imp">重要性 ★★★☆☆</span><span class="badge outlook-mixed">前景 分化</span></div><p class="note"><span class="tag">点评</span>能力跃升与公众反感同步放大，说明技术曲线已跑在信任曲线前面，厂商后续增长将更多受制于社会接受度而非模型性能。</p><p>Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to agents, when the models got shockingly more capable, and the public got […]</p></article>
+<article class="item"><h3><a href="https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/">FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’</a></h3><div class="meta"><span class="src">TechCrunch AI</span><span>04:43</span><span>Anthony Ha</span><span class="badge imp">重要性 ★★★☆☆</span><span class="badge outlook-negative">前景 承压</span></div><p class="note"><span class="tag">点评</span>空管这类零容错场景仓促上AI，暴露部署节奏快于培训与验证，一旦出事将拖累整个公共部门AI采购的信任度。</p><p>An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”</p></article>
+<article class="item"><h3><a href="https://simonwillison.net/2026/Dec/19/maciej-ceglowski/">Quoting Maciej Cegłowski</a></h3><div class="meta"><span class="src">Simon Willison</span><span>05:53</span><span class="badge imp">重要性 ★★★☆☆</span><span class="badge outlook-neutral">前景 中性</span></div><p class="note"><span class="tag">点评</span>亲用与旁观者认知断层明显，说明AI价值判断高度依赖实际使用场景，纯文本体验者难以感知，也解释了舆论两极分化。</p><p>There was a sharp divide between participants who used AI coding assistants in their work, and those who had only interacted with them in text. Anyone who wrote code or massaged data with AI help was completely persuaded that AI was a transformative technology, while participants in the humanities and social sciences were more inclined to dismiss AI as an overhyped engine for turning mass copyright violations into bad student writing. It was hard to argue across this code/text divide without…</p></article>
+<article class="item"><h3><a href="https://the-decoder.com/us-police-use-ai-to-match-bullet-casings-in-minutes-but-federal-experts-warn-it-could-fragment-national-crime-databases/">US police use AI to match bullet casings in minutes, but federal experts warn it could fragment national crime databases</a></h3><div class="meta"><span class="src">The Decoder</span><span>20:41</span><span>Manuel Uth</span><span class="badge imp">重要性 ★★★☆☆</span><span class="badge outlook-mixed">前景 分化</span></div><p class="note"><span class="tag">点评</span>分钟级弹道比对能提速破案，但地方先匹配导致证据不入联邦库，全国数据碎片化可能削弱跨州串并案能力。</p><p>About a dozen US police departments use the AI system Revelen, which photographs bullet casings with a smartphone and finds links to previous cases in minutes. Labs can take months for the same work. The ATF warns, though, that when investigators already get local matches, the evidence often never makes it into NIBIN, the national database with over eight million records.</p></article>
+<article class="item"><h3><a href="https://www.theverge.com/tech/1059462/best-things-installer-2026">Our favorite Installer things of 2026</a></h3><div class="meta"><span class="src">The Verge AI</span><span>02:42</span><span class="badge imp">重要性 ★☆☆☆☆</span><span class="badge outlook-neutral">前景 中性</span></div><p class="note"><span class="tag">点评</span>年度消费科技清单，属编辑推荐内容，对行业格局与公司走向无实质指向，仅反映硬件与AI终端话题热度。</p><p>Hi, friends! Welcome to Installer No. 156, your guide to the best and Verge-iest stuff in the world. (If you&#x27;re new here, welcome, stay warm, and also you can read all the old editions at the Installer homepage.) This week, I&#x27;ve been reading about Mira Murati and AI computers and professional stone skimmers, watching Gary […]</p></article>
+<h2>来源状态</h2><table><thead><tr><th>来源</th><th>状态</th><th>条数</th></tr></thead><tbody><tr><td>Hacker News</td><td class="ok">ok 13</td><td>13</td></tr><tr><td>OpenAI</td><td class="ok">ok 1481</td><td>0</td></tr><tr><td>Google DeepMind</td><td class="ok">ok 100</td><td>0</td></tr><tr><td>Hugging Face</td><td class="ok">ok 100</td><td>0</td></tr><tr><td>The Decoder</td><td class="ok">ok 10</td><td>10</td></tr><tr><td>TechCrunch AI</td><td class="ok">ok 20</td><td>2</td></tr><tr><td>The Verge AI</td><td class="ok">ok 10</td><td>2</td></tr><tr><td>MIT Tech Review</td><td class="ok">ok 10</td><td>0</td></tr><tr><td>WIRED AI</td><td class="ok">ok 10</td><td>2</td></tr><tr><td>Simon Willison</td><td class="ok">ok 30</td><td>2</td></tr><tr><td>MarkTechPost</td><td class="ok">ok 10</td><td>4</td></tr><tr><td>NVIDIA Blog</td><td class="ok">ok 18</td><td>0</td></tr><tr><td>arXiv cs.AI</td><td class="ok">ok 0</td><td>0</td></tr><tr><td>arXiv cs.LG</td><td class="warn">cached 480 (HTTPError)</td><td>0</td></tr><tr><td>arXiv cs.CL</td><td class="ok">ok 0</td><td>0</td></tr></tbody></table>
+<div class="foot">自动生成于 2026-12-20 11:32 ｜ 共抓取 35 条原始条目 ｜ 去重 33 条 ｜ 精选 31 条 ｜ 31 条附 agent 点评</div>
+</div>
+</body>
+</html>

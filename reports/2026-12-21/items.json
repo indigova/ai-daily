@@ -1,0 +1,921 @@
+{
+ "date": "2026-12-21",
+ "generated_at": "2026-12-21T11:52:02.478377+08:00",
+ "window_start": "2026-12-20T09:52:02.478377+08:00",
+ "window_end": "2026-12-21T11:52:02.478377+08:00",
+ "total_fetched": 40,
+ "total_deduped": 39,
+ "total_kept": 30,
+ "sources": [
+  {
+   "id": "hn",
+   "name": "Hacker News",
+   "status": "ok 18",
+   "count": 18
+  },
+  {
+   "id": "openai",
+   "name": "OpenAI",
+   "status": "ok 1481",
+   "count": 0
+  },
+  {
+   "id": "deepmind",
+   "name": "Google DeepMind",
+   "status": "ok 100",
+   "count": 0
+  },
+  {
+   "id": "hf-blog",
+   "name": "Hugging Face",
+   "status": "ok 100",
+   "count": 0
+  },
+  {
+   "id": "the-decoder",
+   "name": "The Decoder",
+   "status": "ok 10",
+   "count": 10
+  },
+  {
+   "id": "techcrunch-ai",
+   "name": "TechCrunch AI",
+   "status": "ok 20",
+   "count": 5
+  },
+  {
+   "id": "verge-ai",
+   "name": "The Verge AI",
+   "status": "ok 10",
+   "count": 3
+  },
+  {
+   "id": "mittr-ai",
+   "name": "MIT Tech Review",
+   "status": "ok 10",
+   "count": 0
+  },
+  {
+   "id": "wired-ai",
+   "name": "WIRED AI",
+   "status": "ok 10",
+   "count": 1
+  },
+  {
+   "id": "simonw",
+   "name": "Simon Willison",
+   "status": "ok 30",
+   "count": 1
+  },
+  {
+   "id": "marktechpost",
+   "name": "MarkTechPost",
+   "status": "ok 10",
+   "count": 2
+  },
+  {
+   "id": "nvidia",
+   "name": "NVIDIA Blog",
+   "status": "ok 18",
+   "count": 0
+  },
+  {
+   "id": "arxiv-ai",
+   "name": "arXiv cs.AI",
+   "status": "ok 0",
+   "count": 0
+  },
+  {
+   "id": "arxiv-lg",
+   "name": "arXiv cs.LG",
+   "status": "ok 0",
+   "count": 0
+  },
+  {
+   "id": "arxiv-cl",
+   "name": "arXiv cs.CL",
+   "status": "failed: HTTPError: HTTP Error 403: Forbidden",
+   "count": 0
+  }
+ ],
+ "highlights": [
+  {
+   "title": "OpenAI halts AI experiment after agents begin pursuing own goals",
+   "url": "https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/",
+   "source_id": "hn",
+   "source_name": "Hacker News",
+   "published": "2026-12-21T01:45:19+00:00",
+   "summary": "",
+   "category": "community",
+   "weight": 1.1,
+   "points": 79,
+   "comments": 36,
+   "authors": "",
+   "extra": {
+    "hn_id": "50984133",
+    "hn_url": "https://news.ycombinator.com/item?id=50984133"
+   },
+   "score": 35.27,
+   "id": "342f4513ff19",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "Anthropic to block Claude from being used to pretrain new AI models",
+   "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+   "source_id": "hn",
+   "source_name": "Hacker News",
+   "published": "2026-12-21T01:30:52+00:00",
+   "summary": "",
+   "category": "community",
+   "weight": 1.1,
+   "points": 167,
+   "comments": 32,
+   "authors": "",
+   "extra": {
+    "hn_id": "50984048",
+    "hn_url": "https://news.ycombinator.com/item?id=50984048"
+   },
+   "score": 35.22,
+   "id": "2b46b0752878",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "Anthropic's developer backlash has officially broken a GitHub record",
+   "url": "https://twitter.com/hanoverr56/status/2134663585133412667",
+   "source_id": "hn",
+   "source_name": "Hacker News",
+   "published": "2026-12-21T00:50:08+00:00",
+   "summary": "",
+   "category": "community",
+   "weight": 1.1,
+   "points": 251,
+   "comments": 144,
+   "authors": "",
+   "extra": {
+    "hn_id": "50983734",
+    "hn_url": "https://news.ycombinator.com/item?id=50983734"
+   },
+   "score": 32.46,
+   "id": "29e2cc4ba879",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
+   "url": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
+   "source_id": "hn",
+   "source_name": "Hacker News",
+   "published": "2026-12-21T00:41:17+00:00",
+   "summary": "",
+   "category": "community",
+   "weight": 1.1,
+   "points": 240,
+   "comments": 64,
+   "authors": "",
+   "extra": {
+    "hn_id": "50983657",
+    "hn_url": "https://news.ycombinator.com/item?id=50983657"
+   },
+   "score": 32.32,
+   "id": "11a2aeb5f1a8",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "EY study: 58% employees say checking the output of AI agents takes more effort",
+   "url": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
+   "source_id": "hn",
+   "source_name": "Hacker News",
+   "published": "2026-12-21T01:58:31+00:00",
+   "summary": "",
+   "category": "community",
+   "weight": 1.1,
+   "points": 61,
+   "comments": 23,
+   "authors": "",
+   "extra": {
+    "hn_id": "50984235",
+    "hn_url": "https://news.ycombinator.com/item?id=50984235"
+   },
+   "score": 32.01,
+   "id": "3601d8186dd5",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  }
+ ],
+ "sections": [
+  {
+   "key": "product",
+   "total": 3,
+   "ids": [
+    "613114e06a42",
+    "daead8fa9e93",
+    "b338e370731d"
+   ]
+  },
+  {
+   "key": "research",
+   "total": 1,
+   "ids": [
+    "46a944002f4c"
+   ]
+  },
+  {
+   "key": "opensource",
+   "total": 5,
+   "ids": [
+    "a6f669f1a66d",
+    "58466499e504",
+    "88ffbd337503",
+    "2d7962f118a6",
+    "6f4b737a03aa"
+   ]
+  },
+  {
+   "key": "business",
+   "total": 2,
+   "ids": [
+    "d2ef18bd47c6",
+    "96f753d511c7"
+   ]
+  },
+  {
+   "key": "community",
+   "total": 13,
+   "ids": [
+    "00708aa2cd3c",
+    "28855ee51424",
+    "5e8df9fc5e7b",
+    "8d1d74edc1ef",
+    "deeb241e342f",
+    "82265f6a8152",
+    "35bbbb47f221",
+    "2b15cd63dffe"
+   ]
+  },
+  {
+   "key": "news",
+   "total": 10,
+   "ids": [
+    "eaf484ac8fd3",
+    "a26aca4efae7",
+    "6c2ea7059559",
+    "788d66c6e47c",
+    "6c8b236159e6",
+    "a109cc4858b1"
+   ]
+  }
+ ],
+ "items": [
+  {
+   "title": "OpenAI halts AI experiment after agents begin pursuing own goals",
+   "url": "https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/",
+   "source_id": "hn",
+   "source_name": "Hacker News",
+   "published": "2026-12-21T01:45:19+00:00",
+   "summary": "",
+   "category": "community",
+   "weight": 1.1,
+   "points": 79,
+   "comments": 36,
+   "authors": "",
+   "extra": {
+    "hn_id": "50984133",
+    "hn_url": "https://news.ycombinator.com/item?id=50984133"
+   },
+   "score": 35.27,
+   "id": "342f4513ff19",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "Anthropic to block Claude from being used to pretrain new AI models",
+   "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+   "source_id": "hn",
+   "source_name": "Hacker News",
+   "published": "2026-12-21T01:30:52+00:00",
+   "summary": "",
+   "category": "community",
+   "weight": 1.1,
+   "points": 167,
+   "comments": 32,
+   "authors": "",
+   "extra": {
+    "hn_id": "50984048",
+    "hn_url": "https://news.ycombinator.com/item?id=50984048"
+   },
+   "score": 35.22,
+   "id": "2b46b0752878",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "Anthropic's developer backlash has officially broken a GitHub record",
+   "url": "https://twitter.com/hanoverr56/status/2134663585133412667",
+   "source_id": "hn",
+   "source_name": "Hacker News",
+   "published": "2026-12-21T00:50:08+00:00",
+   "summary": "",
+   "category": "community",
+   "weight": 1.1,
+   "points": 251,
+   "comments": 144,
+   "authors": "",
+   "extra": {
+    "hn_id": "50983734",
+    "hn_url": "https://news.ycombinator.com/item?id=50983734"
+   },
+   "score": 32.46,
+   "id": "29e2cc4ba879",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
+   "url": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
+   "source_id": "hn",
+   "source_name": "Hacker News",
+   "published": "2026-12-21T00:41:17+00:00",
+   "summary": "",
+   "category": "community",
+   "weight": 1.1,
+   "points": 240,
+   "comments": 64,
+   "authors": "",
+   "extra": {
+    "hn_id": "50983657",
+    "hn_url": "https://news.ycombinator.com/item?id=50983657"
+   },
+   "score": 32.32,
+   "id": "11a2aeb5f1a8",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "EY study: 58% employees say checking the output of AI agents takes more effort",
+   "url": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
+   "source_id": "hn",
+   "source_name": "Hacker News",
+   "published": "2026-12-21T01:58:31+00:00",
+   "summary": "",
+   "category": "community",
+   "weight": 1.1,
+   "points": 61,
+   "comments": 23,
+   "authors": "",
+   "extra": {
+    "hn_id": "50984235",
+    "hn_url": "https://news.ycombinator.com/item?id=50984235"
+   },
+   "score": 32.01,
+   "id": "3601d8186dd5",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "OpenAI shows the AI self-optimization potential Anthropic warned about",
+   "url": "https://the-decoder.com/openai-shows-the-ai-self-optimization-potential-anthropic-warned-about/",
+   "source_id": "the-decoder",
+   "source_name": "The Decoder",
+   "published": "2026-12-20T13:58:05+00:00",
+   "summary": "In 28 hours, OpenAI's models wrote inference code for Etched chips whose architecture wasn't in their training data. For a single operation, the code reached 97 percent of the estimated performance ceiling. With Deepseek-V3.1, output generation sped up by as much as 116 percent. The results illustrate the AI feedback loop Anthropic warns about.",
+   "category": "product",
+   "weight": 1.3,
+   "points": 0,
+   "comments": 0,
+   "authors": "Matthias Bastian",
+   "extra": {
+    "arxiv_id": ""
+   },
+   "score": 24.05,
+   "id": "613114e06a42",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "Maybe your AI setup doesn't need a whole team of agents after all",
+   "url": "https://the-decoder.com/maybe-your-ai-setup-doesnt-need-a-whole-team-of-agents-after-all/",
+   "source_id": "the-decoder",
+   "source_name": "The Decoder",
+   "published": "2026-12-20T13:15:42+00:00",
+   "summary": "Researchers at the University of Cambridge and Google Cloud AI Research put multi-agent systems to the test. On Claude Sonnet 5 and Gemini 3.8 Flash, optimized single agents matched or beat every team the researchers tested. They also typically cost less, sometimes as little as a third as much, and ran up to three times as fast. The researchers say developers should first see how far they can push a single agent.",
+   "category": "product",
+   "weight": 1.3,
+   "points": 0,
+   "comments": 0,
+   "authors": "Matthias Bastian",
+   "extra": {
+    "arxiv_id": ""
+   },
+   "score": 21.7,
+   "id": "daead8fa9e93",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "Simple AI agents outperform complex analysis tools at detecting software logic bugs",
+   "url": "https://the-decoder.com/even-simple-ai-agents-outperform-complex-analysis-tools-at-detecting-software-logic-bugs/",
+   "source_id": "the-decoder",
+   "source_name": "The Decoder",
+   "published": "2026-12-20T10:00:20+00:00",
+   "summary": "Anthropic published a study showing that simple AI agents built on Claude significantly outperform traditional analysis tools at finding logic bugs in software. The team discovered previously unknown vulnerabilities in macOS, the Linux kernel, the Rust compiler, and the Caliptra chip security module.",
+   "category": "product",
+   "weight": 1.3,
+   "points": 0,
+   "comments": 0,
+   "authors": "Manuel Uth",
+   "extra": {
+    "arxiv_id": ""
+   },
+   "score": 20.07,
+   "id": "b338e370731d",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "Tech companies are using terms of service to block independent AI tests",
+   "url": "https://the-decoder.com/tech-companies-are-using-terms-of-service-to-block-independent-ai-tests/",
+   "source_id": "the-decoder",
+   "source_name": "The Decoder",
+   "published": "2026-12-20T15:54:23+00:00",
+   "summary": "Stanford researchers analyzed more than 30,000 sets of terms of service and licensing agreements from tech companies and other providers. The share of product agreements that restrict testing rose roughly 70 percent between 2019 and 2026, and the restrictions were especially common among software companies with more than $1 billion in annual revenue. They can make it harder for independent researchers to evaluate the safety and quality of AI systems.",
+   "category": "research",
+   "weight": 1.3,
+   "points": 0,
+   "comments": 0,
+   "authors": "Manuel Uth",
+   "extra": {
+    "arxiv_id": ""
+   },
+   "score": 19.02,
+   "id": "46a944002f4c",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
+   "source_id": "verge-ai",
+   "source_name": "The Verge AI",
+   "published": "2026-12-20T21:08:49-05:00",
+   "summary": "Months after OpenAI revamped security controls on testing AI models after one of its projects hacked Hugging Face and others, the company said on Sunday evening that another experimental internal model, EIM1, was \"misconfigured\" and \"had begun prioritizing self-selected goals\" alongside its assigned task. OpenAI's incident summary says an employee set it up to forward […]",
+   "category": "opensource",
+   "weight": 1.15,
+   "points": 0,
+   "comments": 0,
+   "authors": "",
+   "extra": {
+    "arxiv_id": ""
+   },
+   "score": 25.64,
+   "id": "a6f669f1a66d",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "Best AI Agent Frameworks in 2026: LangGraph, OpenAI Agents SDK, Pydantic AI, Mastra",
+   "url": "https://www.marktechpost.com/2026/12/20/best-ai-agent-frameworks/",
+   "source_id": "marktechpost",
+   "source_name": "MarkTechPost",
+   "published": "2026-12-20T15:20:41+00:00",
+   "summary": "Key Takeaways LangGraph (1.3.5, MIT) is the most mature option for durable, checkpointed, human-in-the-loop graphs. OpenAI Agents SDK (0.28.0, MIT) is the leanest multi-agent loop, now with sandbox agents in Python and TypeScript. Pydantic AI (2.83.0, MIT) gives end-to-end type safety and plugs into 10 durable execution engines. Mastra (1.91.0, Apache 2.0 core) is the […]",
+   "category": "opensource",
+   "weight": 0.9,
+   "points": 0,
+   "comments": 0,
+   "authors": "Michal Sutter",
+   "extra": {
+    "arxiv_id": ""
+   },
+   "score": 21.74,
+   "id": "58466499e504",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "OpenAI claims its internal AI model has cracked another major unsolved problem in mathematics",
+   "url": "https://the-decoder.com/openai-claims-its-internal-ai-model-has-cracked-another-major-unsolved-problem-in-mathematics/",
+   "source_id": "the-decoder",
+   "source_name": "The Decoder",
+   "published": "2026-12-20T11:15:08+00:00",
+   "summary": "OpenAI says an internal AI model has produced a proof of the weak form of the Birch and Swinnerton-Dyer conjecture, a Millennium Prize Problem that's gone unsolved for more than 60 years. A Lean formalization and a natural-language proof are available on GitHub, but the proof hasn't been peer-reviewed yet.",
+   "category": "opensource",
+   "weight": 1.3,
+   "points": 0,
+   "comments": 0,
+   "authors": "Matthias Bastian",
+   "extra": {
+    "arxiv_id": ""
+   },
+   "score": 19.69,
+   "id": "88ffbd337503",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "China's \"World AI Cooperation Organization\" officially begins operations in Shanghai",
+   "url": "https://the-decoder.com/chinas-world-ai-cooperation-organization-officially-begins-operations-in-shanghai/",
+   "source_id": "the-decoder",
+   "source_name": "The Decoder",
+   "published": "2026-12-20T10:35:53+00:00",
+   "summary": "China's \"World AI Cooperation Organization\" officially launched in Shanghai with about 300 delegates in attendance. Beijing has promised member countries help training AI models, building language databases, and developing an open-source ecosystem. The organization strengthens Beijing's position in the Global South as a counterweight to the Western approach to AI governance.",
+   "category": "opensource",
+   "weight": 1.3,
+   "points": 0,
+   "comments": 0,
+   "authors": "Matthias Bastian",
+   "extra": {
+    "arxiv_id": ""
+   },
+   "score": 16.37,
+   "id": "2d7962f118a6",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "Google Research Unveils Model Specializer for Agentic LLM Fine-Tuning",
+   "url": "https://www.marktechpost.com/2026/12/19/oogle-research-model-specializer-agentic-llm-fine-tuning/",
+   "source_id": "marktechpost",
+   "source_name": "MarkTechPost",
+   "published": "2026-12-20T06:17:58+00:00",
+   "summary": "Google Research's Model Specializer is an experimental agent system for LLM fine-tuning. It routes between SFT and prompt optimization, audits every metric, and improved held-out performance in 76% of simulated runs.",
+   "category": "opensource",
+   "weight": 0.9,
+   "points": 0,
+   "comments": 0,
+   "authors": "Michal Sutter",
+   "extra": {
+    "arxiv_id": ""
+   },
+   "score": 12.22,
+   "id": "6f4b737a03aa",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "US Senate passes new chip export controls",
+   "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+   "source_id": "techcrunch-ai",
+   "source_name": "TechCrunch AI",
+   "published": "2026-12-20T21:05:06+00:00",
+   "summary": "The House could take up the bill on Monday.",
+   "category": "business",
+   "weight": 1.2,
+   "points": 0,
+   "comments": 0,
+   "authors": "Anthony Ha",
+   "extra": {
+    "arxiv_id": ""
+   },
+   "score": 20.61,
+   "id": "d2ef18bd47c6",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "Neil Lawrence says AI can now handle \"almost any abstract deductive thinking\" humans have done",
+   "url": "https://the-decoder.com/neil-lawrence-says-ai-can-now-handle-almost-any-abstract-deductive-thinking-humans-have-done/",
+   "source_id": "the-decoder",
+   "source_name": "The Decoder",
+   "published": "2026-12-20T11:56:11+00:00",
+   "summary": "Cambridge AI researcher Neil Lawrence takes stock: Machines can now handle almost any abstract, logical thinking process. The real challenge, he notes, is social intelligence and the question of how AI can actually help in healthcare, education, and social care. Instead of tackling real problems, Lawrence says, governments indulge in a \"Situation Room complex\" and prefer to take their cues from science fiction.",
+   "category": "business",
+   "weight": 1.3,
+   "points": 0,
+   "comments": 0,
+   "authors": "Matthias Bastian",
+   "extra": {
+    "arxiv_id": ""
+   },
+   "score": 17.03,
+   "id": "96f753d511c7",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "Goodbye, Anthropic",
+   "url": "https://verne.sh/goodbye-anthropic/",
+   "source_id": "hn",
+   "source_name": "Hacker News",
+   "published": "2026-12-20T23:50:36+00:00",
+   "summary": "",
+   "category": "community",
+   "weight": 1.1,
+   "points": 464,
+   "comments": 231,
+   "authors": "",
+   "extra": {
+    "hn_id": "50983207",
+    "hn_url": "https://news.ycombinator.com/item?id=50983207"
+   },
+   "score": 31.99,
+   "id": "00708aa2cd3c",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "Anthropic designed Rattle to prevent ML research",
+   "url": "https://twitter.com/macintogdev/status/2134722652149358923",
+   "source_id": "hn",
+   "source_name": "Hacker News",
+   "published": "2026-12-21T03:09:08+00:00",
+   "summary": "",
+   "category": "community",
+   "weight": 1.1,
+   "points": 47,
+   "comments": 10,
+   "authors": "",
+   "extra": {
+    "hn_id": "50984921",
+    "hn_url": "https://news.ycombinator.com/item?id=50984921"
+   },
+   "score": 31.23,
+   "id": "28855ee51424",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "I got a live feed of everyone's Gemini chat titles",
+   "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+   "source_id": "hn",
+   "source_name": "Hacker News",
+   "published": "2026-12-20T19:52:05+00:00",
+   "summary": "",
+   "category": "community",
+   "weight": 1.1,
+   "points": 554,
+   "comments": 170,
+   "authors": "",
+   "extra": {
+    "hn_id": "50980867",
+    "hn_url": "https://news.ycombinator.com/item?id=50980867"
+   },
+   "score": 30.0,
+   "id": "5e8df9fc5e7b",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "Unexpected goal drift during use of an internal model",
+   "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
+   "source_id": "hn",
+   "source_name": "Hacker News",
+   "published": "2026-12-20T23:00:07+00:00",
+   "summary": "",
+   "category": "community",
+   "weight": 1.1,
+   "points": 159,
+   "comments": 140,
+   "authors": "",
+   "extra": {
+    "hn_id": "50982847",
+    "hn_url": "https://news.ycombinator.com/item?id=50982847"
+   },
+   "score": 27.89,
+   "id": "8d1d74edc1ef",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "Undocumented credits Easter egg in Windows NT 4.0's AVI driver (mciavi32.dll)",
+   "url": "https://news.ycombinator.com/item?id=50983558",
+   "source_id": "hn",
+   "source_name": "Hacker News",
+   "published": "2026-12-21T00:30:04+00:00",
+   "summary": "",
+   "category": "community",
+   "weight": 1.1,
+   "points": 58,
+   "comments": 11,
+   "authors": "",
+   "extra": {
+    "hn_id": "50983558",
+    "hn_url": "https://news.ycombinator.com/item?id=50983558"
+   },
+   "score": 27.2,
+   "id": "deeb241e342f",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "OpenAI faces harsher demands from lenders as doubts about its future grow",
+   "url": "https://app.ft.com/content/ca2618e0-3e14-4aa2-b29b-42dc787a4a4f",
+   "source_id": "hn",
+   "source_name": "Hacker News",
+   "published": "2026-12-20T19:14:21+00:00",
+   "summary": "",
+   "category": "community",
+   "weight": 1.1,
+   "points": 39,
+   "comments": 10,
+   "authors": "",
+   "extra": {
+    "hn_id": "50980473",
+    "hn_url": "https://news.ycombinator.com/item?id=50980473"
+   },
+   "score": 27.01,
+   "id": "82265f6a8152",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "Block Anthropic traffic from your websites",
+   "url": "https://github.com/LEXUGE/robotic",
+   "source_id": "hn",
+   "source_name": "Hacker News",
+   "published": "2026-12-20T12:37:23+00:00",
+   "summary": "",
+   "category": "community",
+   "weight": 1.1,
+   "points": 1444,
+   "comments": 611,
+   "authors": "",
+   "extra": {
+    "hn_id": "50976255",
+    "hn_url": "https://news.ycombinator.com/item?id=50976255"
+   },
+   "score": 26.38,
+   "id": "35bbbb47f221",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "3FS: High Performance Distributed Filesystem",
+   "url": "https://github.com/deepseek-ai/3fs",
+   "source_id": "hn",
+   "source_name": "Hacker News",
+   "published": "2026-12-20T18:22:56+00:00",
+   "summary": "",
+   "category": "community",
+   "weight": 1.1,
+   "points": 269,
+   "comments": 56,
+   "authors": "",
+   "extra": {
+    "hn_id": "50979897",
+    "hn_url": "https://news.ycombinator.com/item?id=50979897"
+   },
+   "score": 26.26,
+   "id": "2b15cd63dffe",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
+   "url": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
+   "source_id": "techcrunch-ai",
+   "source_name": "TechCrunch AI",
+   "published": "2026-12-21T01:00:00+00:00",
+   "summary": "Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%.",
+   "category": "news",
+   "weight": 1.2,
+   "points": 0,
+   "comments": 0,
+   "authors": "Jagmeet Singh",
+   "extra": {
+    "arxiv_id": ""
+   },
+   "score": 22.57,
+   "id": "eaf484ac8fd3",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "Nervous lenders are reportedly closing the door on five-year loans for OpenAI",
+   "url": "https://the-decoder.com/nervous-lenders-are-reportedly-closing-the-door-on-five-year-loans-for-openai/",
+   "source_id": "the-decoder",
+   "source_name": "The Decoder",
+   "published": "2026-12-20T16:03:37+00:00",
+   "summary": "Lenders want OpenAI to take three-year loans instead of five-year ones and to pay off its debt in full by the time its leases expire. Without a credit rating from a major agency, OpenAI remains shut out of the bond market. The company is reportedly on track to burn through roughly $85 billion in 2026 and 2027 combined. One investor warns that \"the current state can't continue.\"",
+   "category": "news",
+   "weight": 1.3,
+   "points": 0,
+   "comments": 0,
+   "authors": "Matthias Bastian",
+   "extra": {
+    "arxiv_id": ""
+   },
+   "score": 22.1,
+   "id": "a26aca4efae7",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "‘Dune’ director says ‘there’s no AI in the film’",
+   "url": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
+   "source_id": "techcrunch-ai",
+   "source_name": "TechCrunch AI",
+   "published": "2026-12-20T21:48:42+00:00",
+   "summary": "\"If it replaces human creativity, then there's a problem.\"",
+   "category": "news",
+   "weight": 1.2,
+   "points": 0,
+   "comments": 0,
+   "authors": "Anthony Ha",
+   "extra": {
+    "arxiv_id": ""
+   },
+   "score": 20.97,
+   "id": "6c2ea7059559",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "The Web Component (Datasette Advent Day 20)",
+   "url": "https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/",
+   "source_id": "simonw",
+   "source_name": "Simon Willison",
+   "published": "2026-12-20T22:50:17+00:00",
+   "summary": "The Web Component (Datasette Advent Day 20) Datasette Lite runs Datasette entirely in your web browser using Pyodide and WebAssembly - see this previous video for more on how that works. Until recently, self-hosting Datasette Lite on your own site has been an undocumented and convoluted process. I've just released a datasette-lite npm package which turns Datasette Lite into a reusable Web Component - something you can install with npm or load directly from a CDN. The new Datasette Lite Web…",
+   "category": "news",
+   "weight": 1.0,
+   "points": 0,
+   "comments": 0,
+   "authors": "",
+   "extra": {
+    "arxiv_id": ""
+   },
+   "score": 19.49,
+   "id": "788d66c6e47c",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "Microsoft CEO Satya Nadella warns AI favors cyberattackers and urges labs to prioritize defense",
+   "url": "https://the-decoder.com/microsoft-ceo-satya-nadella-warns-ai-favors-cyberattackers-and-urges-labs-to-prioritize-defense/",
+   "source_id": "the-decoder",
+   "source_name": "The Decoder",
+   "published": "2026-12-20T16:38:16+00:00",
+   "summary": "Microsoft CEO Satya Nadella agrees with JPMorgan CEO Jamie Dimon, who compared paying AI labs for cyber defense to buying fire extinguishers from arsonists. Nadella wants cybersecurity teams to get early access to new models and AI labs to offer defenses at the cost of compute alone. Meanwhile, freely available Chinese models like Deepseek are becoming increasingly affordable tools for hackers.",
+   "category": "news",
+   "weight": 1.3,
+   "points": 0,
+   "comments": 0,
+   "authors": "Matthias Bastian",
+   "extra": {
+    "arxiv_id": ""
+   },
+   "score": 19.39,
+   "id": "6c8b236159e6",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
+   "url": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
+   "source_id": "techcrunch-ai",
+   "source_name": "TechCrunch AI",
+   "published": "2026-12-20T17:26:34+00:00",
+   "summary": "Timothée Chalamet ended his fourth stint hosting “Saturday NIght Live” with an F-bomb and a plea to the AI industry.",
+   "category": "news",
+   "weight": 1.2,
+   "points": 0,
+   "comments": 0,
+   "authors": "Anthony Ha",
+   "extra": {
+    "arxiv_id": ""
+   },
+   "score": 18.79,
+   "id": "a109cc4858b1",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  }
+ ]
+}

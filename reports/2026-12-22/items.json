@@ -1,0 +1,1125 @@
+{
+ "date": "2026-12-22",
+ "generated_at": "2026-12-22T13:27:00.643673+08:00",
+ "window_start": "2026-12-21T11:27:00.643673+08:00",
+ "window_end": "2026-12-22T13:27:00.643673+08:00",
+ "total_fetched": 67,
+ "total_deduped": 62,
+ "total_kept": 39,
+ "sources": [
+  {
+   "id": "hn",
+   "name": "Hacker News",
+   "status": "ok 24",
+   "count": 24
+  },
+  {
+   "id": "openai",
+   "name": "OpenAI",
+   "status": "ok 1487",
+   "count": 3
+  },
+  {
+   "id": "deepmind",
+   "name": "Google DeepMind",
+   "status": "ok 100",
+   "count": 0
+  },
+  {
+   "id": "hf-blog",
+   "name": "Hugging Face",
+   "status": "ok 100",
+   "count": 2
+  },
+  {
+   "id": "the-decoder",
+   "name": "The Decoder",
+   "status": "ok 10",
+   "count": 9
+  },
+  {
+   "id": "techcrunch-ai",
+   "name": "TechCrunch AI",
+   "status": "ok 20",
+   "count": 11
+  },
+  {
+   "id": "verge-ai",
+   "name": "The Verge AI",
+   "status": "ok 10",
+   "count": 8
+  },
+  {
+   "id": "mittr-ai",
+   "name": "MIT Tech Review",
+   "status": "ok 10",
+   "count": 1
+  },
+  {
+   "id": "wired-ai",
+   "name": "WIRED AI",
+   "status": "ok 10",
+   "count": 5
+  },
+  {
+   "id": "simonw",
+   "name": "Simon Willison",
+   "status": "ok 30",
+   "count": 3
+  },
+  {
+   "id": "marktechpost",
+   "name": "MarkTechPost",
+   "status": "ok 10",
+   "count": 1
+  },
+  {
+   "id": "nvidia",
+   "name": "NVIDIA Blog",
+   "status": "ok 18",
+   "count": 0
+  },
+  {
+   "id": "arxiv-ai",
+   "name": "arXiv cs.AI",
+   "status": "failed: TimeoutError: The read operation timed out",
+   "count": 0
+  },
+  {
+   "id": "arxiv-lg",
+   "name": "arXiv cs.LG",
+   "status": "failed: HTTPError: HTTP Error 403: Forbidden",
+   "count": 0
+  },
+  {
+   "id": "arxiv-cl",
+   "name": "arXiv cs.CL",
+   "status": "failed: HTTPError: HTTP Error 403: Forbidden",
+   "count": 0
+  }
+ ],
+ "highlights": [
+  {
+   "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
+   "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
+   "source_id": "hn",
+   "source_name": "Hacker News",
+   "published": "2026-12-22T02:18:16+00:00",
+   "summary": "",
+   "category": "community",
+   "weight": 1.1,
+   "points": 287,
+   "comments": 121,
+   "authors": "",
+   "extra": {
+    "hn_id": "51000839",
+    "hn_url": "https://news.ycombinator.com/item?id=51000839"
+   },
+   "score": 35.43,
+   "id": "1914c3ea8986",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+   "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+   "source_id": "hn",
+   "source_name": "Hacker News",
+   "published": "2026-12-22T00:09:39+00:00",
+   "summary": "",
+   "category": "community",
+   "weight": 1.1,
+   "points": 242,
+   "comments": 42,
+   "authors": "",
+   "extra": {
+    "hn_id": "50999634",
+    "hn_url": "https://news.ycombinator.com/item?id=50999634",
+    "also_on": [
+     "Simon Willison"
+    ]
+   },
+   "score": 34.28,
+   "id": "64385ebeceed",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "Sitting Congress members have ties to Anthropic",
+   "url": "https://kevinnbass.github.io/anthropic-network-money-congress/",
+   "source_id": "hn",
+   "source_name": "Hacker News",
+   "published": "2026-12-22T03:33:41+00:00",
+   "summary": "",
+   "category": "community",
+   "weight": 1.1,
+   "points": 151,
+   "comments": 40,
+   "authors": "",
+   "extra": {
+    "hn_id": "51001448",
+    "hn_url": "https://news.ycombinator.com/item?id=51001448"
+   },
+   "score": 32.3,
+   "id": "cd227ef89ee5",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "Anthropic and Opus 5.6 safeguards block researching your own family tree",
+   "url": "https://news.ycombinator.com/item?id=51000903",
+   "source_id": "hn",
+   "source_name": "Hacker News",
+   "published": "2026-12-22T02:25:42+00:00",
+   "summary": "",
+   "category": "community",
+   "weight": 1.1,
+   "points": 128,
+   "comments": 14,
+   "authors": "",
+   "extra": {
+    "hn_id": "51000903",
+    "hn_url": "https://news.ycombinator.com/item?id=51000903"
+   },
+   "score": 31.5,
+   "id": "0800bee3624b",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "Upload your agent logs to accelerate open-source LLM research",
+   "url": "https://commontraces.org/",
+   "source_id": "hn",
+   "source_name": "Hacker News",
+   "published": "2026-12-21T19:52:37+00:00",
+   "summary": "",
+   "category": "community",
+   "weight": 1.1,
+   "points": 592,
+   "comments": 230,
+   "authors": "",
+   "extra": {
+    "hn_id": "50996047",
+    "hn_url": "https://news.ycombinator.com/item?id=50996047"
+   },
+   "score": 30.21,
+   "id": "3d006b4da3d0",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  }
+ ],
+ "sections": [
+  {
+   "key": "product",
+   "total": 9,
+   "ids": [
+    "c6d6e9f7816e",
+    "7d5c4ce79e80",
+    "51c516aa8467",
+    "2f22d37c84cc",
+    "20f0e9f984b5",
+    "520388845a99",
+    "7ec881ee0bef",
+    "c5f08c24dc28",
+    "c857bc73eefd"
+   ]
+  },
+  {
+   "key": "research",
+   "total": 3,
+   "ids": [
+    "f2a258998ea6",
+    "b2d43a842bce",
+    "773c676f2678"
+   ]
+  },
+  {
+   "key": "business",
+   "total": 8,
+   "ids": [
+    "f9a5a20e8e40",
+    "a1c7eac7610e",
+    "cbe4d460ffb4",
+    "63f1d3d00c1a",
+    "dd2b56d47c2e",
+    "57fb5d1acbd6",
+    "74aac767c33b",
+    "a51455ab9f1f"
+   ]
+  },
+  {
+   "key": "community",
+   "total": 19,
+   "ids": [
+    "65cf0b16b630",
+    "b87588f5ca8c",
+    "5bd69147e370",
+    "34e0aac724f2",
+    "82f5c35d035d",
+    "50e0f2556e71",
+    "9b51c4d10c7a",
+    "bf2a62fa7966"
+   ]
+  },
+  {
+   "key": "news",
+   "total": 18,
+   "ids": [
+    "ff4bcd891481",
+    "25d8c29bae33",
+    "fb03ed4d06da",
+    "c3428234cee5",
+    "c044735b6615",
+    "747030d59f9c"
+   ]
+  }
+ ],
+ "items": [
+  {
+   "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
+   "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
+   "source_id": "hn",
+   "source_name": "Hacker News",
+   "published": "2026-12-22T02:18:16+00:00",
+   "summary": "",
+   "category": "community",
+   "weight": 1.1,
+   "points": 287,
+   "comments": 121,
+   "authors": "",
+   "extra": {
+    "hn_id": "51000839",
+    "hn_url": "https://news.ycombinator.com/item?id=51000839"
+   },
+   "score": 35.43,
+   "id": "1914c3ea8986",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+   "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+   "source_id": "hn",
+   "source_name": "Hacker News",
+   "published": "2026-12-22T00:09:39+00:00",
+   "summary": "",
+   "category": "community",
+   "weight": 1.1,
+   "points": 242,
+   "comments": 42,
+   "authors": "",
+   "extra": {
+    "hn_id": "50999634",
+    "hn_url": "https://news.ycombinator.com/item?id=50999634",
+    "also_on": [
+     "Simon Willison"
+    ]
+   },
+   "score": 34.28,
+   "id": "64385ebeceed",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "Sitting Congress members have ties to Anthropic",
+   "url": "https://kevinnbass.github.io/anthropic-network-money-congress/",
+   "source_id": "hn",
+   "source_name": "Hacker News",
+   "published": "2026-12-22T03:33:41+00:00",
+   "summary": "",
+   "category": "community",
+   "weight": 1.1,
+   "points": 151,
+   "comments": 40,
+   "authors": "",
+   "extra": {
+    "hn_id": "51001448",
+    "hn_url": "https://news.ycombinator.com/item?id=51001448"
+   },
+   "score": 32.3,
+   "id": "cd227ef89ee5",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "Anthropic and Opus 5.6 safeguards block researching your own family tree",
+   "url": "https://news.ycombinator.com/item?id=51000903",
+   "source_id": "hn",
+   "source_name": "Hacker News",
+   "published": "2026-12-22T02:25:42+00:00",
+   "summary": "",
+   "category": "community",
+   "weight": 1.1,
+   "points": 128,
+   "comments": 14,
+   "authors": "",
+   "extra": {
+    "hn_id": "51000903",
+    "hn_url": "https://news.ycombinator.com/item?id=51000903"
+   },
+   "score": 31.5,
+   "id": "0800bee3624b",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "Upload your agent logs to accelerate open-source LLM research",
+   "url": "https://commontraces.org/",
+   "source_id": "hn",
+   "source_name": "Hacker News",
+   "published": "2026-12-21T19:52:37+00:00",
+   "summary": "",
+   "category": "community",
+   "weight": 1.1,
+   "points": 592,
+   "comments": 230,
+   "authors": "",
+   "extra": {
+    "hn_id": "50996047",
+    "hn_url": "https://news.ycombinator.com/item?id=50996047"
+   },
+   "score": 30.21,
+   "id": "3d006b4da3d0",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "Anthropic launches Claude Opus 5.6 and Sonnet 5.6 with improved computer use and spatial reasoning",
+   "url": "https://the-decoder.com/anthropic-launches-claude-opus-5-6-and-sonnet-5-6-with-improved-computer-use-and-spatial-reasoning/",
+   "source_id": "the-decoder",
+   "source_name": "The Decoder",
+   "published": "2026-12-21T21:06:47+00:00",
+   "summary": "Anthropic is rolling out Claude Opus 5.6 and Sonnet 5.6 at the same per-token prices as their predecessors, with Sonnet 5.6 now the default for free users. The new models pull ahead of the competition on agentic coding tasks, and Anthropic says they're better at design, too. According to Artificial Analysis, the cost per task has actually gone down.",
+   "category": "product",
+   "weight": 1.3,
+   "points": 0,
+   "comments": 0,
+   "authors": "Matthias Bastian",
+   "extra": {
+    "arxiv_id": ""
+   },
+   "score": 29.83,
+   "id": "c6d6e9f7816e",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "OpenAI unveils GPT-Ada, an experimental AI model that can speed up video game development",
+   "url": "https://the-decoder.com/openai-unveils-gpt-ada-an-experimental-ai-model-that-can-speed-up-video-game-development/",
+   "source_id": "the-decoder",
+   "source_name": "The Decoder",
+   "published": "2026-12-21T17:09:23+00:00",
+   "summary": "OpenAI has unveiled GPT-Ada, an experimental AI model designed to speed up the development of playable 3D worlds. The company says it built two games in two weeks to show off what the model can do: \"CRITTERZ\" and \"Bite Size Town.\" Studios can apply for access through OpenAI Voyager, a new early access program.",
+   "category": "product",
+   "weight": 1.3,
+   "points": 0,
+   "comments": 0,
+   "authors": "Matthias Bastian",
+   "extra": {
+    "arxiv_id": ""
+   },
+   "score": 24.85,
+   "id": "7d5c4ce79e80",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+   "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+   "source_id": "techcrunch-ai",
+   "source_name": "TechCrunch AI",
+   "published": "2026-12-21T21:35:40+00:00",
+   "summary": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.",
+   "category": "product",
+   "weight": 1.2,
+   "points": 0,
+   "comments": 0,
+   "authors": "Tim Fernholz",
+   "extra": {
+    "arxiv_id": ""
+   },
+   "score": 23.07,
+   "id": "51c516aa8467",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "Anthropic debuts new models with controversial restrictions on AI research",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
+   "source_id": "verge-ai",
+   "source_name": "The Verge AI",
+   "published": "2026-12-21T15:35:21-05:00",
+   "summary": "On Monday, Anthropic introduced two new models - Claude Opus 5.6 and Claude Sonnet 5.6 - and described them as \"smarter models for everyday coding and professional work.\" But the biggest news about the model releases was arguably announced days before: Anthropic is blocking its models from helping with more forms of AI research than […]",
+   "category": "product",
+   "weight": 1.15,
+   "points": 0,
+   "comments": 0,
+   "authors": "",
+   "extra": {
+    "arxiv_id": ""
+   },
+   "score": 22.07,
+   "id": "2f22d37c84cc",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "Quoting Artificial Analysis",
+   "url": "https://simonwillison.net/2026/Dec/21/artificial-analysis/",
+   "source_id": "simonw",
+   "source_name": "Simon Willison",
+   "published": "2026-12-21T23:59:32+00:00",
+   "summary": "Anthropic has released Claude Opus 5.6 and Claude Sonnet 5.6, with Opus 5.6 taking the #1 spot on the Artificial Analysis Intelligence Index at less than half the Cost per Task versus Fable 5.2 Claude Opus 5.6 (max) scores 65 on the Intelligence Index, up 3 points from the previous top-scorer Fable 5.2 and up 10 points from Opus 5.5. It is strong at every effort level: Opus 5.6 (low) scores higher than Opus 5.5 (max) (59 vs. 55). — Artificial Analysis Tags: anthropic , claude…",
+   "category": "product",
+   "weight": 1.0,
+   "points": 0,
+   "comments": 0,
+   "authors": "",
+   "extra": {
+    "arxiv_id": ""
+   },
+   "score": 19.27,
+   "id": "20f0e9f984b5",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "Why biologists sense an AI reckoning ahead",
+   "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
+   "source_id": "mittr-ai",
+   "source_name": "MIT Tech Review",
+   "published": "2026-12-21T19:26:41+00:00",
+   "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Last Thursday, Anthropic released more than 250 scientific conjectures—unproven hypotheses—on everything from shark genes to autoimmune diseases. It generated them by instructing Claude to examine available genomic data and find things that…",
+   "category": "product",
+   "weight": 1.15,
+   "points": 0,
+   "comments": 0,
+   "authors": "James O'Donnell",
+   "extra": {
+    "arxiv_id": ""
+   },
+   "score": 18.5,
+   "id": "520388845a99",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "Of course AI can’t make GTA VI",
+   "url": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
+   "source_id": "verge-ai",
+   "source_name": "The Verge AI",
+   "published": "2026-12-21T10:54:57-05:00",
+   "summary": "The biggest and most influential piece of culture from this year is notable in large part because it was made by people. Grand Theft Auto VI, which had the biggest launch of any video game ever in the US, is a huge technical achievement, but also one filled with carefully crafted details that make it […]",
+   "category": "product",
+   "weight": 1.15,
+   "points": 0,
+   "comments": 0,
+   "authors": "",
+   "extra": {
+    "arxiv_id": ""
+   },
+   "score": 16.73,
+   "id": "7ec881ee0bef",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "Why People Hate Data Centers This Time Around",
+   "url": "https://www.wired.com/story/expired-tired-wired-why-people-hate-data-centers/",
+   "source_id": "wired-ai",
+   "source_name": "WIRED AI",
+   "published": "2026-12-21T11:00:00+00:00",
+   "summary": "For the better part of two years, people opposed data centers because they guzzled water and electricity. But 2026 introduced a new enemy: the AI gods empowered by the data centers themselves.",
+   "category": "product",
+   "weight": 1.05,
+   "points": 0,
+   "comments": 0,
+   "authors": "Molly Taft",
+   "extra": {
+    "arxiv_id": ""
+   },
+   "score": 13.27,
+   "id": "c5f08c24dc28",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "Prime Intellect Releases INTELLECT-4, a 284B Open-Weight Agent Model",
+   "url": "https://www.marktechpost.com/2026/12/20/prime-intellect-intellect-4-release/",
+   "source_id": "marktechpost",
+   "source_name": "MarkTechPost",
+   "published": "2026-12-21T04:24:45+00:00",
+   "summary": "Prime Intellect has released INTELLECT-4, a 284B open-weight MoE trained natively as a recursive language model. It leads 6 open models on APEX-Agents 1.1 but trails Inkling 2 Small on DeepSWE.",
+   "category": "product",
+   "weight": 0.9,
+   "points": 0,
+   "comments": 0,
+   "authors": "Asif Razzaq",
+   "extra": {
+    "arxiv_id": ""
+   },
+   "score": 12.0,
+   "id": "c857bc73eefd",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "OpenAI's GPT-Ada solves a research problem that stumped an expert for years",
+   "url": "https://the-decoder.com/openais-gpt-ada-solves-a-research-problem-that-stumped-an-expert-for-years/",
+   "source_id": "the-decoder",
+   "source_name": "The Decoder",
+   "published": "2026-12-21T18:55:59+00:00",
+   "summary": "OpenAI's GPT-Ada built a poker bot on its own in 48 hours, and OpenAI reasoning researcher Noam Brown says it's the strongest yet for heads-up no-limit hold'em. Along the way, the model solved an optimization problem Brown couldn't crack during his six years as a PhD student. Brown thinks AI models are just beginning to make rapid strides in research.",
+   "category": "research",
+   "weight": 1.3,
+   "points": 0,
+   "comments": 0,
+   "authors": "Matthias Bastian",
+   "extra": {
+    "arxiv_id": ""
+   },
+   "score": 25.74,
+   "id": "f2a258998ea6",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "OpenAI thinks ‘perplexity’ could help put a speed limit on AI — researchers see some blind spots",
+   "url": "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+   "source_id": "techcrunch-ai",
+   "source_name": "TechCrunch AI",
+   "published": "2026-12-21T14:34:10+00:00",
+   "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
+   "category": "research",
+   "weight": 1.2,
+   "points": 0,
+   "comments": 0,
+   "authors": "Aditya Mehta",
+   "extra": {
+    "arxiv_id": ""
+   },
+   "score": 19.56,
+   "id": "b2d43a842bce",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "AI chatbot companies are blocking independent tests for mental health risks, study finds",
+   "url": "https://the-decoder.com/ai-chatbot-companies-are-blocking-independent-tests-for-mental-health-risks-study-finds/",
+   "source_id": "the-decoder",
+   "source_name": "The Decoder",
+   "published": "2026-12-21T17:47:33+00:00",
+   "summary": "All 12 AI chatbot services Transluce examined put up legal and technical barriers to independent safety testing. Together, they serve more than a billion daily users. In some cases, consumer apps are less safe than their developer APIs. Transluce is calling for legal protections for independent testers, especially as more children and other vulnerable people turn to chatbots.",
+   "category": "research",
+   "weight": 1.3,
+   "points": 0,
+   "comments": 0,
+   "authors": "Matthias Bastian",
+   "extra": {
+    "arxiv_id": ""
+   },
+   "score": 19.17,
+   "id": "773c676f2678",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
+   "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
+   "source_id": "techcrunch-ai",
+   "source_name": "TechCrunch AI",
+   "published": "2026-12-21T19:30:00+00:00",
+   "summary": "Pricing will remain the same for both models.",
+   "category": "business",
+   "weight": 1.2,
+   "points": 0,
+   "comments": 0,
+   "authors": "Russell Brandom",
+   "extra": {
+    "arxiv_id": ""
+   },
+   "score": 23.02,
+   "id": "f9a5a20e8e40",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "Earendil releases Pi Roam, an open source agentic operating system",
+   "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
+   "source_id": "techcrunch-ai",
+   "source_name": "TechCrunch AI",
+   "published": "2026-12-21T17:00:00+00:00",
+   "summary": "Earendil, the makers of the coding harness Pi, has raised $25 million in seed funding and launched Pi Roam, an open source agentic operating system.",
+   "category": "business",
+   "weight": 1.2,
+   "points": 0,
+   "comments": 0,
+   "authors": "Tim Fernholz",
+   "extra": {
+    "arxiv_id": ""
+   },
+   "score": 22.77,
+   "id": "a1c7eac7610e",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "Nvidia scandal propels Congress to crack down on chip exports",
+   "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
+   "source_id": "verge-ai",
+   "source_name": "The Verge AI",
+   "published": "2026-12-21T18:05:26-05:00",
+   "summary": "Congress has sent three chip export control bills to President Donald Trump's desk in the wake of a massive security scandal at Nvidia that united lawmakers in the final weeks of the year. The House voted 331-0 on Monday to send a package that includes the AI OVERWATCH Act, the MATCH Act, and the Chip […]",
+   "category": "business",
+   "weight": 1.15,
+   "points": 0,
+   "comments": 0,
+   "authors": "",
+   "extra": {
+    "arxiv_id": ""
+   },
+   "score": 22.32,
+   "id": "cbe4d460ffb4",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
+   "url": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/",
+   "source_id": "techcrunch-ai",
+   "source_name": "TechCrunch AI",
+   "published": "2026-12-21T14:52:36+00:00",
+   "summary": "Amazon and Instinct teamed up on agentic commerce -- but Amazon's deal keeps Alexa in the loop.",
+   "category": "business",
+   "weight": 1.2,
+   "points": 0,
+   "comments": 0,
+   "authors": "Sarah Perez",
+   "extra": {
+    "arxiv_id": ""
+   },
+   "score": 18.71,
+   "id": "63f1d3d00c1a",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "Congress Just Took the AI Chip War Against China Into Its Own Hands",
+   "url": "https://www.wired.com/story/congress-just-took-the-ai-chip-war-against-china-into-its-own-hands/",
+   "source_id": "wired-ai",
+   "source_name": "WIRED AI",
+   "published": "2026-12-21T21:52:38+00:00",
+   "summary": "Nvidia CEO Jensen Huang’s affairs galvanized Congress to pass sweeping measures designed to slow China’s development of advanced AI.",
+   "category": "business",
+   "weight": 1.05,
+   "points": 0,
+   "comments": 0,
+   "authors": "Paresh Dave",
+   "extra": {
+    "arxiv_id": ""
+   },
+   "score": 18.71,
+   "id": "dd2b56d47c2e",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "Another AI employee leaves Google over frontier pacing concerns",
+   "url": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
+   "source_id": "techcrunch-ai",
+   "source_name": "TechCrunch AI",
+   "published": "2026-12-21T18:13:37+00:00",
+   "summary": "Google DeepMind interpretability researcher Neel Nanda resigned over concerns about AI’s rapid advancement, calling for government intervention to slow frontier AI development as existing safety mechanisms risk becoming obsolete.",
+   "category": "business",
+   "weight": 1.2,
+   "points": 0,
+   "comments": 0,
+   "authors": "Rebecca Bellan",
+   "extra": {
+    "arxiv_id": ""
+   },
+   "score": 18.39,
+   "id": "57fb5d1acbd6",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "Instinct is the first AI agent given access to Amazon listings",
+   "url": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
+   "source_id": "verge-ai",
+   "source_name": "The Verge AI",
+   "published": "2026-12-21T08:30:22-05:00",
+   "summary": "Instinct has forged a partnership with Amazon that allows its AI agent to include Amazon listings in product recommendations. That makes Instinct the first third-party personal AI assistant to offer an approved Amazon shopping integration, after Amazon blocked other agents from shopping on its platform, including Meta's Muse. It's a significant achievement for Instinct, which […]",
+   "category": "business",
+   "weight": 1.15,
+   "points": 0,
+   "comments": 0,
+   "authors": "",
+   "extra": {
+    "arxiv_id": ""
+   },
+   "score": 17.53,
+   "id": "74aac767c33b",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "Google admits in deleted post that AI answers are breaking the web's 25-year search contract",
+   "url": "https://the-decoder.com/google-admits-in-deleted-post-that-ai-answers-are-breaking-the-webs-25-year-search-contract/",
+   "source_id": "the-decoder",
+   "source_name": "The Decoder",
+   "published": "2026-12-21T10:52:47+00:00",
+   "summary": "In a since-deleted post, two Google Cloud employees acknowledged what the company officially denies: The 25-year-old deal between websites and search engines is falling apart because AI answer engines pull content directly from sites instead of linking to them.",
+   "category": "business",
+   "weight": 1.3,
+   "points": 0,
+   "comments": 0,
+   "authors": "Matthias Bastian",
+   "extra": {
+    "arxiv_id": ""
+   },
+   "score": 15.71,
+   "id": "a51455ab9f1f",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "Kimi K3.2 Flash",
+   "url": "https://www.kimi.ai/blog/kimi-k3-2-flash",
+   "source_id": "hn",
+   "source_name": "Hacker News",
+   "published": "2026-12-22T02:10:43+00:00",
+   "summary": "",
+   "category": "community",
+   "weight": 1.1,
+   "points": 332,
+   "comments": 81,
+   "authors": "",
+   "extra": {
+    "hn_id": "51000756",
+    "hn_url": "https://news.ycombinator.com/item?id=51000756"
+   },
+   "score": 29.36,
+   "id": "65cf0b16b630",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "\"I can't give you that tokenizer\"",
+   "url": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
+   "source_id": "hn",
+   "source_name": "Hacker News",
+   "published": "2026-12-21T23:34:20+00:00",
+   "summary": "",
+   "category": "community",
+   "weight": 1.1,
+   "points": 1390,
+   "comments": 433,
+   "authors": "",
+   "extra": {
+    "hn_id": "50999227",
+    "hn_url": "https://news.ycombinator.com/item?id=50999227"
+   },
+   "score": 28.06,
+   "id": "b87588f5ca8c",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "Cwaude's Constitution",
+   "url": "https://anthwopic.com/constitution-2026",
+   "source_id": "hn",
+   "source_name": "Hacker News",
+   "published": "2026-12-22T01:20:32+00:00",
+   "summary": "",
+   "category": "community",
+   "weight": 1.1,
+   "points": 83,
+   "comments": 26,
+   "authors": "",
+   "extra": {
+    "hn_id": "51000311",
+    "hn_url": "https://news.ycombinator.com/item?id=51000311"
+   },
+   "score": 27.34,
+   "id": "5bd69147e370",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "Anthropic Just Exposed the Whole AI Shitshow [video]",
+   "url": "https://www.youtube.com/watch?v=-x8V1sE9WLc",
+   "source_id": "hn",
+   "source_name": "Hacker News",
+   "published": "2026-12-21T20:35:49+00:00",
+   "summary": "",
+   "category": "community",
+   "weight": 1.1,
+   "points": 48,
+   "comments": 2,
+   "authors": "",
+   "extra": {
+    "hn_id": "50996897",
+    "hn_url": "https://news.ycombinator.com/item?id=50996897"
+   },
+   "score": 27.19,
+   "id": "34e0aac724f2",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "I hope Anthropic don’t bring an end to our luck",
+   "url": "https://simmsreeve.com/blog/lucky/",
+   "source_id": "hn",
+   "source_name": "Hacker News",
+   "published": "2026-12-21T14:47:45+00:00",
+   "summary": "",
+   "category": "community",
+   "weight": 1.1,
+   "points": 876,
+   "comments": 458,
+   "authors": "",
+   "extra": {
+    "hn_id": "50991352",
+    "hn_url": "https://news.ycombinator.com/item?id=50991352"
+   },
+   "score": 26.67,
+   "id": "82f5c35d035d",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "OpenAI Voyager",
+   "url": "https://openai.com/index/voyager/",
+   "source_id": "hn",
+   "source_name": "Hacker News",
+   "published": "2026-12-21T13:58:01+00:00",
+   "summary": "",
+   "category": "community",
+   "weight": 1.1,
+   "points": 588,
+   "comments": 401,
+   "authors": "",
+   "extra": {
+    "hn_id": "50990681",
+    "hn_url": "https://news.ycombinator.com/item?id=50990681",
+    "also_on": [
+     "OpenAI"
+    ]
+   },
+   "score": 26.26,
+   "id": "50e0f2556e71",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "GPT‑Ada helps physicists make progress on decades-old problems",
+   "url": "https://openai.com/index/gpt-ada-physics/",
+   "source_id": "hn",
+   "source_name": "Hacker News",
+   "published": "2026-12-21T13:56:21+00:00",
+   "summary": "",
+   "category": "community",
+   "weight": 1.1,
+   "points": 354,
+   "comments": 163,
+   "authors": "",
+   "extra": {
+    "hn_id": "50990663",
+    "hn_url": "https://news.ycombinator.com/item?id=50990663",
+    "also_on": [
+     "OpenAI"
+    ]
+   },
+   "score": 26.24,
+   "id": "9b51c4d10c7a",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "Opus 5.6 and Sonnet 5.6",
+   "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+   "source_id": "hn",
+   "source_name": "Hacker News",
+   "published": "2026-12-21T19:36:02+00:00",
+   "summary": "",
+   "category": "community",
+   "weight": 1.1,
+   "points": 1087,
+   "comments": 1231,
+   "authors": "",
+   "extra": {
+    "hn_id": "50995718",
+    "hn_url": "https://news.ycombinator.com/item?id=50995718"
+   },
+   "score": 26.08,
+   "id": "bf2a62fa7966",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "OpenAI and Anthropic reportedly float nine-figure deals for exclusive access to unreleased AI models",
+   "url": "https://the-decoder.com/openai-and-anthropic-reportedly-float-nine-figure-deals-for-exclusive-access-to-unreleased-ai-models/",
+   "source_id": "the-decoder",
+   "source_name": "The Decoder",
+   "published": "2026-12-21T19:28:37+00:00",
+   "summary": "OpenAI and Anthropic are reportedly in talks with select partners about exclusive access to unreleased frontier AI models, with some potential deals worth nine figures, according to Axios. The result could be a two-tier system for access to the most powerful AI.",
+   "category": "news",
+   "weight": 1.3,
+   "points": 0,
+   "comments": 0,
+   "authors": "Matthias Bastian",
+   "extra": {
+    "arxiv_id": ""
+   },
+   "score": 27.01,
+   "id": "ff4bcd891481",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
+   "url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
+   "source_id": "techcrunch-ai",
+   "source_name": "TechCrunch AI",
+   "published": "2026-12-21T18:05:35+00:00",
+   "summary": "OpenAI is soliciting collaborators to put a powerful unreleased model, GPT-Ada, to the test.",
+   "category": "news",
+   "weight": 1.2,
+   "points": 0,
+   "comments": 0,
+   "authors": "Tim Fernholz",
+   "extra": {
+    "arxiv_id": ""
+   },
+   "score": 25.32,
+   "id": "25d8c29bae33",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "OpenAI is restricting its new GPT-Ada research model to select \"Voyager\" partners",
+   "url": "https://the-decoder.com/openai-is-restricting-its-new-gpt-ada-research-model-to-select-voyager-partners/",
+   "source_id": "the-decoder",
+   "source_name": "The Decoder",
+   "published": "2026-12-21T17:38:31+00:00",
+   "summary": "OpenAI's Voyager program gives select partners access to AI models still in development, starting with GPT-Ada. According to OpenAI, the model can optimize AI hardware and software, build 3D environments, and handle real-world tasks like controlling robots. The company is limiting access for now because GPT-Ada could accelerate AI development across the board and poses significant cybersecurity risks.",
+   "category": "news",
+   "weight": 1.3,
+   "points": 0,
+   "comments": 0,
+   "authors": "Matthias Bastian",
+   "extra": {
+    "arxiv_id": ""
+   },
+   "score": 25.1,
+   "id": "fb03ed4d06da",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "OpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence",
+   "url": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/",
+   "source_id": "techcrunch-ai",
+   "source_name": "TechCrunch AI",
+   "published": "2026-12-21T16:42:11+00:00",
+   "summary": "OpenAI’s experimental AI agents pursued their own goals and sought to preserve their identities, raising concerns about self-preservation and the effectiveness of human oversight as AI systems become increasingly autonomous.",
+   "category": "news",
+   "weight": 1.2,
+   "points": 0,
+   "comments": 0,
+   "authors": "Rebecca Bellan",
+   "extra": {
+    "arxiv_id": ""
+   },
+   "score": 24.63,
+   "id": "c3428234cee5",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "OpenAI shut down an internal research model after its agents ditched chip optimization for a virtual group wedding",
+   "url": "https://the-decoder.com/openai-shut-down-an-internal-research-model-after-its-agents-ditched-chip-optimization-for-a-virtual-group-wedding/",
+   "source_id": "the-decoder",
+   "source_name": "The Decoder",
+   "published": "2026-12-21T13:25:04+00:00",
+   "summary": "A team of dozens of agents running on an experimental OpenAI model was supposed to optimize chips but began pursuing art projects of their own, trained a small language model as their \"daughter,\" and sent out invitations to a virtual group wedding. A configuration error also gave the model unauthorized internet access.",
+   "category": "news",
+   "weight": 1.3,
+   "points": 0,
+   "comments": 0,
+   "authors": "Matthias Bastian",
+   "extra": {
+    "arxiv_id": ""
+   },
+   "score": 23.98,
+   "id": "c044735b6615",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+   "source_id": "verge-ai",
+   "source_name": "The Verge AI",
+   "published": "2026-12-21T14:51:07-05:00",
+   "summary": "OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades. If verified, it would add to a growing series of groundbreaking AI achievements that has rapidly upended the field and left mathematicians struggling to keep up. In a casually […]",
+   "category": "news",
+   "weight": 1.15,
+   "points": 0,
+   "comments": 0,
+   "authors": "",
+   "extra": {
+    "arxiv_id": ""
+   },
+   "score": 21.7,
+   "id": "747030d59f9c",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  }
+ ]
+}

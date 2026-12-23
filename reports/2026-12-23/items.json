@@ -1,0 +1,1261 @@
+{
+ "date": "2026-12-23",
+ "generated_at": "2026-12-23T12:41:58.462731+08:00",
+ "window_start": "2026-12-22T10:41:58.462731+08:00",
+ "window_end": "2026-12-23T12:41:58.462731+08:00",
+ "total_fetched": 2336,
+ "total_deduped": 1798,
+ "total_kept": 45,
+ "sources": [
+  {
+   "id": "hn",
+   "name": "Hacker News",
+   "status": "ok 27",
+   "count": 27
+  },
+  {
+   "id": "openai",
+   "name": "OpenAI",
+   "status": "ok 1490",
+   "count": 2
+  },
+  {
+   "id": "deepmind",
+   "name": "Google DeepMind",
+   "status": "ok 100",
+   "count": 1
+  },
+  {
+   "id": "hf-blog",
+   "name": "Hugging Face",
+   "status": "ok 100",
+   "count": 0
+  },
+  {
+   "id": "the-decoder",
+   "name": "The Decoder",
+   "status": "ok 10",
+   "count": 10
+  },
+  {
+   "id": "techcrunch-ai",
+   "name": "TechCrunch AI",
+   "status": "ok 20",
+   "count": 6
+  },
+  {
+   "id": "verge-ai",
+   "name": "The Verge AI",
+   "status": "ok 10",
+   "count": 4
+  },
+  {
+   "id": "mittr-ai",
+   "name": "MIT Tech Review",
+   "status": "ok 10",
+   "count": 1
+  },
+  {
+   "id": "wired-ai",
+   "name": "WIRED AI",
+   "status": "ok 10",
+   "count": 2
+  },
+  {
+   "id": "simonw",
+   "name": "Simon Willison",
+   "status": "ok 30",
+   "count": 4
+  },
+  {
+   "id": "marktechpost",
+   "name": "MarkTechPost",
+   "status": "ok 10",
+   "count": 0
+  },
+  {
+   "id": "nvidia",
+   "name": "NVIDIA Blog",
+   "status": "ok 18",
+   "count": 0
+  },
+  {
+   "id": "arxiv-ai",
+   "name": "arXiv cs.AI",
+   "status": "ok 910",
+   "count": 910
+  },
+  {
+   "id": "arxiv-lg",
+   "name": "arXiv cs.LG",
+   "status": "ok 950",
+   "count": 950
+  },
+  {
+   "id": "arxiv-cl",
+   "name": "arXiv cs.CL",
+   "status": "ok 419",
+   "count": 419
+  }
+ ],
+ "highlights": [
+  {
+   "title": "Rattle, Anthropic's new language: 70% from open source, under 6% net-new code?",
+   "url": "https://www.garygitton.com/notes/rattle-lineage-audit",
+   "source_id": "hn",
+   "source_name": "Hacker News",
+   "published": "2026-12-22T17:56:45+00:00",
+   "summary": "",
+   "category": "community",
+   "weight": 1.1,
+   "points": 233,
+   "comments": 93,
+   "authors": "",
+   "extra": {
+    "hn_id": "51010508",
+    "hn_url": "https://news.ycombinator.com/item?id=51010508"
+   },
+   "score": 30.49,
+   "id": "bfdad0189e4b",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "Mistral launching new Max-Tier: $1.8k in Vibe usage",
+   "url": "https://mistral.ai/pricing/",
+   "source_id": "hn",
+   "source_name": "Hacker News",
+   "published": "2026-12-22T22:02:33+00:00",
+   "summary": "",
+   "category": "community",
+   "weight": 1.1,
+   "points": 210,
+   "comments": 46,
+   "authors": "",
+   "extra": {
+    "hn_id": "51014479",
+    "hn_url": "https://news.ycombinator.com/item?id=51014479"
+   },
+   "score": 30.39,
+   "id": "00b159be4a16",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "Google got Gemini back to the frontier",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
+   "source_id": "hn",
+   "source_name": "Hacker News",
+   "published": "2026-12-22T19:47:35+00:00",
+   "summary": "",
+   "category": "community",
+   "weight": 1.1,
+   "points": 320,
+   "comments": 135,
+   "authors": "",
+   "extra": {
+    "hn_id": "51012173",
+    "hn_url": "https://news.ycombinator.com/item?id=51012173"
+   },
+   "score": 29.55,
+   "id": "bdd2e72ee545",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "Anthropic's Crypto-Notes",
+   "url": "https://github.com/anthropics/crypto-notes",
+   "source_id": "hn",
+   "source_name": "Hacker News",
+   "published": "2026-12-22T19:56:29+00:00",
+   "summary": "",
+   "category": "community",
+   "weight": 1.1,
+   "points": 179,
+   "comments": 67,
+   "authors": "",
+   "extra": {
+    "hn_id": "51012335",
+    "hn_url": "https://news.ycombinator.com/item?id=51012335"
+   },
+   "score": 29.11,
+   "id": "742af425f591",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "An update on OpenAI's approach to safety cases",
+   "url": "https://openai.com/index/openai-safety-cases-update/",
+   "source_id": "hn",
+   "source_name": "Hacker News",
+   "published": "2026-12-22T22:40:46+00:00",
+   "summary": "",
+   "category": "community",
+   "weight": 1.1,
+   "points": 66,
+   "comments": 19,
+   "authors": "",
+   "extra": {
+    "hn_id": "51015090",
+    "hn_url": "https://news.ycombinator.com/item?id=51015090",
+    "also_on": [
+     "OpenAI"
+    ]
+   },
+   "score": 29.06,
+   "id": "9404e59e76bc",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  }
+ ],
+ "sections": [
+  {
+   "key": "product",
+   "total": 10,
+   "ids": [
+    "d1c0b101079c",
+    "a877f2f65968",
+    "62a2f305a3f7",
+    "aa7e97278804",
+    "eb5e2d224976",
+    "1c6caa83b84d",
+    "cdd12103d2a0",
+    "af3673c42c06",
+    "3a929e419606",
+    "faf45b7dd60d"
+   ]
+  },
+  {
+   "key": "research",
+   "total": 1745,
+   "ids": [
+    "aacd3d38816a",
+    "2d2c054635d3",
+    "d37e82e4b828",
+    "c3723f223f11",
+    "6e568537e8ae",
+    "defe96e6ed0f",
+    "2e8daa88b3c7",
+    "c7a54ac4732c",
+    "2368b3bfbeff",
+    "987484327be1",
+    "20d56098131a",
+    "ffc5ddbd9e4d"
+   ]
+  },
+  {
+   "key": "opensource",
+   "total": 1,
+   "ids": [
+    "5ed862269f33"
+   ]
+  },
+  {
+   "key": "business",
+   "total": 3,
+   "ids": [
+    "5e953cc9fb43",
+    "86125dbc034f",
+    "970a4365dd32"
+   ]
+  },
+  {
+   "key": "community",
+   "total": 21,
+   "ids": [
+    "eb0460712e78",
+    "dfec022df944",
+    "d4ca31288bbc",
+    "1c8f202280e0",
+    "60a4e1b10207",
+    "6a3554a47495",
+    "0edbacb70572",
+    "d52bc9f8960b"
+   ]
+  },
+  {
+   "key": "news",
+   "total": 13,
+   "ids": [
+    "f7eaf47158b2",
+    "10f4735dd20c",
+    "183622c54c5f",
+    "e38a673fdcbe",
+    "2dc514151220",
+    "d4e415a281d8"
+   ]
+  }
+ ],
+ "items": [
+  {
+   "title": "Rattle, Anthropic's new language: 70% from open source, under 6% net-new code?",
+   "url": "https://www.garygitton.com/notes/rattle-lineage-audit",
+   "source_id": "hn",
+   "source_name": "Hacker News",
+   "published": "2026-12-22T17:56:45+00:00",
+   "summary": "",
+   "category": "community",
+   "weight": 1.1,
+   "points": 233,
+   "comments": 93,
+   "authors": "",
+   "extra": {
+    "hn_id": "51010508",
+    "hn_url": "https://news.ycombinator.com/item?id=51010508"
+   },
+   "score": 30.49,
+   "id": "bfdad0189e4b",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "Mistral launching new Max-Tier: $1.8k in Vibe usage",
+   "url": "https://mistral.ai/pricing/",
+   "source_id": "hn",
+   "source_name": "Hacker News",
+   "published": "2026-12-22T22:02:33+00:00",
+   "summary": "",
+   "category": "community",
+   "weight": 1.1,
+   "points": 210,
+   "comments": 46,
+   "authors": "",
+   "extra": {
+    "hn_id": "51014479",
+    "hn_url": "https://news.ycombinator.com/item?id=51014479"
+   },
+   "score": 30.39,
+   "id": "00b159be4a16",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "Google got Gemini back to the frontier",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
+   "source_id": "hn",
+   "source_name": "Hacker News",
+   "published": "2026-12-22T19:47:35+00:00",
+   "summary": "",
+   "category": "community",
+   "weight": 1.1,
+   "points": 320,
+   "comments": 135,
+   "authors": "",
+   "extra": {
+    "hn_id": "51012173",
+    "hn_url": "https://news.ycombinator.com/item?id=51012173"
+   },
+   "score": 29.55,
+   "id": "bdd2e72ee545",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "Anthropic's Crypto-Notes",
+   "url": "https://github.com/anthropics/crypto-notes",
+   "source_id": "hn",
+   "source_name": "Hacker News",
+   "published": "2026-12-22T19:56:29+00:00",
+   "summary": "",
+   "category": "community",
+   "weight": 1.1,
+   "points": 179,
+   "comments": 67,
+   "authors": "",
+   "extra": {
+    "hn_id": "51012335",
+    "hn_url": "https://news.ycombinator.com/item?id=51012335"
+   },
+   "score": 29.11,
+   "id": "742af425f591",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "An update on OpenAI's approach to safety cases",
+   "url": "https://openai.com/index/openai-safety-cases-update/",
+   "source_id": "hn",
+   "source_name": "Hacker News",
+   "published": "2026-12-22T22:40:46+00:00",
+   "summary": "",
+   "category": "community",
+   "weight": 1.1,
+   "points": 66,
+   "comments": 19,
+   "authors": "",
+   "extra": {
+    "hn_id": "51015090",
+    "hn_url": "https://news.ycombinator.com/item?id=51015090",
+    "also_on": [
+     "OpenAI"
+    ]
+   },
+   "score": 29.06,
+   "id": "9404e59e76bc",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+   "url": "https://openai.com/index/chatgpt-financial-services-updates",
+   "source_id": "openai",
+   "source_name": "OpenAI",
+   "published": "2026-12-22T19:00:00+00:00",
+   "summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
+   "category": "product",
+   "weight": 1.5,
+   "points": 0,
+   "comments": 0,
+   "authors": "",
+   "extra": {
+    "arxiv_id": ""
+   },
+   "score": 25.15,
+   "id": "d1c0b101079c",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "Anthropic filters out select training data that could turn Claude against the company",
+   "url": "https://the-decoder.com/anthropic-filters-out-select-training-data-that-could-turn-claude-against-the-company/",
+   "source_id": "the-decoder",
+   "source_name": "The Decoder",
+   "published": "2026-12-22T14:47:18+00:00",
+   "summary": "Anthropic says in its own system card that it filters out training data that \"could turn Claude against Anthropic.\" That includes criticism of the company's stance on model welfare. Anthropic researcher Samuel Marks says the filters are meant to catch only AI-generated attempts to manipulate future models, not criticism written by humans.",
+   "category": "product",
+   "weight": 1.3,
+   "points": 0,
+   "comments": 0,
+   "authors": "Matthias Bastian",
+   "extra": {
+    "arxiv_id": ""
+   },
+   "score": 24.04,
+   "id": "a877f2f65968",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "\"Vibe hacking\" let GPT-6.2 Cyber crack a router's firmware with almost no human help",
+   "url": "https://the-decoder.com/vibe-hacking-let-gpt-6-2-cyber-crack-a-routers-firmware-with-almost-no-human-help/",
+   "source_id": "the-decoder",
+   "source_name": "The Decoder",
+   "published": "2026-12-22T19:11:10+00:00",
+   "summary": "OpenAI's new GPT-6.2 Cyber model can find and fix security flaws in compiled software and device firmware with little human guidance, sometimes without readable source code. It scored 82.7 percent on ExploitBench Plus, well ahead of Gemini Titanium and Mythos 5.2. For now, only select companies have access through OpenAI's expanded Daybreak security program.",
+   "category": "product",
+   "weight": 1.3,
+   "points": 0,
+   "comments": 0,
+   "authors": "Matthias Bastian",
+   "extra": {
+    "arxiv_id": ""
+   },
+   "score": 23.24,
+   "id": "62a2f305a3f7",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "llm-anthropic 0.32",
+   "url": "https://simonwillison.net/2026/Dec/22/llm-anthropic/",
+   "source_id": "simonw",
+   "source_name": "Simon Willison",
+   "published": "2026-12-22T23:53:09+00:00",
+   "summary": "Release: llm-anthropic 0.32 Added models claude-opus-5.6 and claude-sonnet-5.6 #110 Tags: llm , anthropic , claude",
+   "category": "product",
+   "weight": 1.0,
+   "points": 0,
+   "comments": 0,
+   "authors": "",
+   "extra": {
+    "arxiv_id": ""
+   },
+   "score": 22.59,
+   "id": "aa7e97278804",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "How to prompt Claude Opus 5.6 according to Anthropic's new guide",
+   "url": "https://the-decoder.com/how-to-prompt-claude-opus-5-6-according-to-anthropics-new-guide/",
+   "source_id": "the-decoder",
+   "source_name": "The Decoder",
+   "published": "2026-12-22T11:47:55+00:00",
+   "summary": "Anthropic has published a guide to Claude Opus 5.6, which runs more tests than its predecessor and ends up wasting time on small tasks. Rules in CLAUDE.md and time targets can help keep that behavior in check. For large teams of AI agents, Anthropic's most expensive model, Claude Fable 5.2, remains the top pick.",
+   "category": "product",
+   "weight": 1.3,
+   "points": 0,
+   "comments": 0,
+   "authors": "Jonathan Kemper",
+   "extra": {
+    "arxiv_id": ""
+   },
+   "score": 22.55,
+   "id": "eb5e2d224976",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "Mathematicians challenge OpenAI to show its receipts",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
+   "source_id": "verge-ai",
+   "source_name": "The Verge AI",
+   "published": "2026-12-22T14:54:24-05:00",
+   "summary": "OpenAI and Anthropic claim to have solved some of the biggest mathematics problems in the world. But they seem reluctant to follow the field's cardinal rule - \"show your work,\" a basic step that any serious practitioner should know - and seem to have even given up on even properly announcing their discoveries (the latest […]",
+   "category": "product",
+   "weight": 1.15,
+   "points": 0,
+   "comments": 0,
+   "authors": "",
+   "extra": {
+    "arxiv_id": ""
+   },
+   "score": 22.1,
+   "id": "1c6caa83b84d",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "datasette-export-database 0.3a3",
+   "url": "https://simonwillison.net/2026/Dec/22/datasette-export-database/",
+   "source_id": "simonw",
+   "source_name": "Simon Willison",
+   "published": "2026-12-22T23:57:20+00:00",
+   "summary": "Release: datasette-export-database 0.3a3 Fixed a bug where exporting a database with a malicious filename could trigger code execution. #8 Spotted by Claude Opus 5.6 while I was integrating this plugin into another project.",
+   "category": "product",
+   "weight": 1.0,
+   "points": 0,
+   "comments": 0,
+   "authors": "",
+   "extra": {
+    "arxiv_id": ""
+   },
+   "score": 19.63,
+   "id": "cdd12103d2a0",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "Claude Code creator Boris Cherny says the \"software singularity\" has arrived",
+   "url": "https://the-decoder.com/claude-code-creator-boris-cherny-says-the-software-singularity-has-arrived/",
+   "source_id": "the-decoder",
+   "source_name": "The Decoder",
+   "published": "2026-12-22T09:40:04+00:00",
+   "summary": "AI now writes nearly 100% of the code at Anthropic, and the company has scrapped long-term product roadmaps. Claude Code creator Boris Cherny says we've reached the \"software singularity.\" A single product engineer can now do as much work as 10 to 100 engineers did just a few years ago. The limiting factor is no longer code, he says, but imagination.",
+   "category": "product",
+   "weight": 1.3,
+   "points": 0,
+   "comments": 0,
+   "authors": "Matthias Bastian",
+   "extra": {
+    "arxiv_id": ""
+   },
+   "score": 18.48,
+   "id": "af3673c42c06",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "Are we in the middle of the next crypto war?",
+   "url": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
+   "source_id": "techcrunch-ai",
+   "source_name": "TechCrunch AI",
+   "published": "2026-12-22T15:00:00+00:00",
+   "summary": "Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many see it as the latest iteration in a long-standing fight over who controls encryption.",
+   "category": "product",
+   "weight": 1.2,
+   "points": 0,
+   "comments": 0,
+   "authors": "Lucas Ropek",
+   "extra": {
+    "arxiv_id": ""
+   },
+   "score": 17.15,
+   "id": "3a929e419606",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "Meta Muses can now talk to each other",
+   "url": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces",
+   "source_id": "verge-ai",
+   "source_name": "The Verge AI",
+   "published": "2026-12-22T05:41:22-05:00",
+   "summary": "Meta has given its Muse agents the ability to communicate and collaborate with each other on shared goals. The newly announced Muse Network lets your personal Muse connect with Muses owned by family, friends, and colleagues, allowing the agents to coordinate in the background and exchange information so both parties are on the same page […]",
+   "category": "product",
+   "weight": 1.15,
+   "points": 0,
+   "comments": 0,
+   "authors": "",
+   "extra": {
+    "arxiv_id": ""
+   },
+   "score": 14.49,
+   "id": "faf45b7dd60d",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "Moonshot's Kimi K3.2 Flash matches Pro in benchmarks but burns through far more tokens",
+   "url": "https://the-decoder.com/moonshots-kimi-k3-2-flash-matches-pro-in-benchmarks-but-burns-through-far-more-tokens/",
+   "source_id": "the-decoder",
+   "source_name": "The Decoder",
+   "published": "2026-12-22T14:12:59+00:00",
+   "summary": "Moonshot's Kimi K3.2 Flash scores 43 points on the Intelligence Index, matching the company's Pro model. Moonshot plans to charge just $0.30 per million input tokens, but Flash generates an average of 277,000 output tokens per task, eating into much of that cost advantage.",
+   "category": "research",
+   "weight": 1.3,
+   "points": 0,
+   "comments": 0,
+   "authors": "Matthias Bastian",
+   "extra": {
+    "arxiv_id": ""
+   },
+   "score": 18.76,
+   "id": "aacd3d38816a",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "AI in science: 5 existential questions, answered",
+   "url": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
+   "source_id": "mittr-ai",
+   "source_name": "MIT Tech Review",
+   "published": "2026-12-22T10:00:00+00:00",
+   "summary": "The first robot designed to perform scientific research all on its own was called Adam. Not exactly an android with a fig leaf, it had three mechanical arms, a centrifuge, and an AI brain loaded with scientific facts. Back in the mid-aughts, asked to study unknown facets of yeast genetics, Adam performed admirably: It generated…",
+   "category": "research",
+   "weight": 1.15,
+   "points": 0,
+   "comments": 0,
+   "authors": "Daniel Grushkin",
+   "extra": {
+    "arxiv_id": ""
+   },
+   "score": 14.15,
+   "id": "2d2c054635d3",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "GeoSkill: Benchmarking and Evolving Domain Skills for Remote-Sensing Multimodal Agents",
+   "url": "https://arxiv.org/abs/2612.32926",
+   "source_id": "arxiv-ai",
+   "source_name": "arXiv cs.AI",
+   "published": "2026-12-22T00:00:00-05:00",
+   "summary": "Ultra-high-resolution (UHR) remote-sensing interpretation requires coordinating local visual inspection and broader spatial analysis under task-specific constraints. Domain skills encode these procedures as reusable guidance, but whether agents find and…",
+   "category": "research",
+   "weight": 0.55,
+   "points": 0,
+   "comments": 0,
+   "authors": "Fengxiang Wang, Yueying Li 等",
+   "extra": {
+    "arxiv_id": "2612.32926"
+   },
+   "score": 12.65,
+   "id": "d37e82e4b828",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "Lucky Runs or Real Lessons? Evidence-Gated Memory for Self-Improving Multimodal Agents",
+   "url": "https://arxiv.org/abs/2612.32088",
+   "source_id": "arxiv-ai",
+   "source_name": "arXiv cs.AI",
+   "published": "2026-12-22T00:00:00-05:00",
+   "summary": "Self-improving agents usually rely on validation scores to decide which changes to keep. The same agent, however, can score very differently across repeated runs. In three runs of one ReAct agent on the same 100 questions, accuracy spans 7.7 percentage…",
+   "category": "research",
+   "weight": 0.55,
+   "points": 0,
+   "comments": 0,
+   "authors": "Munan Ning, Hao Li 等",
+   "extra": {
+    "arxiv_id": "2612.32088"
+   },
+   "score": 11.65,
+   "id": "c3723f223f11",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "Choose Your Moment: Selective Evolution of LLM Agents via Latent Reasoning Dynamics",
+   "url": "https://arxiv.org/abs/2612.33056",
+   "source_id": "arxiv-ai",
+   "source_name": "arXiv cs.AI",
+   "published": "2026-12-22T00:00:00-05:00",
+   "summary": "Long-horizon LLM agents can continually improve by consolidating accumulated experience into their model parameters, yet indiscriminate updating is neither necessary nor always beneficial. Frequent updates incur substantial training costs and may overfit…",
+   "category": "research",
+   "weight": 0.55,
+   "points": 0,
+   "comments": 0,
+   "authors": "Wenhao Yuan, Chenchen Lin 等",
+   "extra": {
+    "arxiv_id": "2612.33056",
+    "also_on": []
+   },
+   "score": 11.65,
+   "id": "6e568537e8ae",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "From Evidence Conflict to Self-Correction in Multimodal Diagnostic Agents",
+   "url": "https://arxiv.org/abs/2612.34191",
+   "source_id": "arxiv-ai",
+   "source_name": "arXiv cs.AI",
+   "published": "2026-12-22T00:00:00-05:00",
+   "summary": "Repeated readings of the same medical image or measurement can favor different diagnoses. Averaging the readings yields a single score but obscures which interpretation could change the decision. We introduce Dual-Stage Expert Review (DSER) for multimodal…",
+   "category": "research",
+   "weight": 0.55,
+   "points": 0,
+   "comments": 0,
+   "authors": "Tinghan Xu, Feng Liang 等",
+   "extra": {
+    "arxiv_id": "2612.34191"
+   },
+   "score": 11.65,
+   "id": "defe96e6ed0f",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "Look Where, Not Again: What Test-Time Zoom Buys Multimodal Models and Zoom Agents",
+   "url": "https://arxiv.org/abs/2612.32742",
+   "source_id": "arxiv-ai",
+   "source_name": "arXiv cs.AI",
+   "published": "2026-12-22T00:00:00-05:00",
+   "summary": "Test-time zoom is widely used to recover small visual details, yet its benefit conflates looking again, increasing resolution, selecting a region, and, within tool-using agents, deciding when to stop. We disentangle these mechanisms using token-matched…",
+   "category": "research",
+   "weight": 0.55,
+   "points": 0,
+   "comments": 0,
+   "authors": "Aizan Zafar, Rizwan Qureshi 等",
+   "extra": {
+    "arxiv_id": "2612.32742"
+   },
+   "score": 11.65,
+   "id": "2e8daa88b3c7",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "PAP-ACE: Intra-Round Early Stopping for Token-Efficient Reasoning in Search Agents",
+   "url": "https://arxiv.org/abs/2612.35059",
+   "source_id": "arxiv-ai",
+   "source_name": "arXiv cs.AI",
+   "published": "2026-12-22T00:00:00-05:00",
+   "summary": "Reasoning models can spend very different numbers of tokens planning tool calls on the same tasks. A stopping rule that saves tokens on a model prone to overthinking may interrupt useful reasoning on a more concise model. We introduce PAP-ACE (Periodic…",
+   "category": "research",
+   "weight": 0.55,
+   "points": 0,
+   "comments": 0,
+   "authors": "Enbo Wang, Xinpeng Liu 等",
+   "extra": {
+    "arxiv_id": "2612.35059",
+    "also_on": []
+   },
+   "score": 11.65,
+   "id": "c7a54ac4732c",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "When Should Agents Think? Adaptive Reasoning via Cross-Turn Estimation",
+   "url": "https://arxiv.org/abs/2610.12061",
+   "source_id": "arxiv-ai",
+   "source_name": "arXiv cs.AI",
+   "published": "2026-12-22T00:00:00-05:00",
+   "summary": "Large language model (LLM)-based agents have demonstrated strong capabilities on complex tasks. They typically perform reasoning before each action throughout an interaction trajectory. However, reasoning may not be necessary at every turn, as reasoning…",
+   "category": "research",
+   "weight": 0.55,
+   "points": 0,
+   "comments": 0,
+   "authors": "Yiruo Cheng, Shen Huang 等",
+   "extra": {
+    "arxiv_id": "2610.12061",
+    "also_on": []
+   },
+   "score": 11.65,
+   "id": "2368b3bfbeff",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "VistaSpec: Preventing Speculative Decoding Degradation in Long-Horizon Multimodal Agents",
+   "url": "https://arxiv.org/abs/2612.14598",
+   "source_id": "arxiv-ai",
+   "source_name": "arXiv cs.AI",
+   "published": "2026-12-22T00:00:00-05:00",
+   "summary": "Recent works accelerate vision-language generation via speculative decoding with lightweight feature-level drafters. However, we find that directly applying existing drafters to long-horizon multimodal agents suffers from steady speedup erosion as…",
+   "category": "research",
+   "weight": 0.55,
+   "points": 0,
+   "comments": 0,
+   "authors": "Hengjie Zhu, Bo Wang 等",
+   "extra": {
+    "arxiv_id": "2612.14598"
+   },
+   "score": 11.65,
+   "id": "987484327be1",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "RICE-PO: Turning Retrieval Interactions into Credit Signals for Reasoning Agents",
+   "url": "https://arxiv.org/abs/2605.26352",
+   "source_id": "arxiv-cl",
+   "source_name": "arXiv cs.CL",
+   "published": "2026-12-22T00:00:00-05:00",
+   "summary": "Retrieval is increasingly moving from one-shot matching toward interactive reasoning, where language agents iteratively inspect evidence, reformulate queries, and search again. Training such agents raises a credit-assignment challenge: executable actions…",
+   "category": "research",
+   "weight": 0.5,
+   "points": 0,
+   "comments": 0,
+   "authors": "Mingchen Li, Hansi Zeng 等",
+   "extra": {
+    "arxiv_id": "2605.26352"
+   },
+   "score": 11.15,
+   "id": "20d56098131a",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "DuplexCUA-Bench: Benchmarking Full-Duplex Voice Agents for Computer Use",
+   "url": "https://arxiv.org/abs/2612.32416",
+   "source_id": "arxiv-ai",
+   "source_name": "arXiv cs.AI",
+   "published": "2026-12-22T00:00:00-05:00",
+   "summary": "Recent advances in full-duplex speech models and computer-use agents have opened up new possibilities for continuous human-agent interaction. Through speech, users can guide, correct, or redirect agents while they perform computer tasks. However, existing…",
+   "category": "research",
+   "weight": 0.55,
+   "points": 0,
+   "comments": 0,
+   "authors": "Jingduo Pan, Kaidi Yang 等",
+   "extra": {
+    "arxiv_id": "2612.32416"
+   },
+   "score": 10.65,
+   "id": "ffc5ddbd9e4d",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "There’s Good News and Bad News in Anthropic’s New Open-Source Patch Report",
+   "url": "https://www.wired.com/story/theres-good-news-and-bad-news-in-anthropics-new-open-source-patch-report/",
+   "source_id": "wired-ai",
+   "source_name": "WIRED AI",
+   "published": "2026-12-22T18:00:43+00:00",
+   "summary": "Anthropic’s Claude is getting better at writing decent patches for software vulnerabilities, not just finding bugs. But the latest numbers show defenders are still overwhelmed by flaws.",
+   "category": "opensource",
+   "weight": 1.05,
+   "points": 0,
+   "comments": 0,
+   "authors": "Lily Hay Newman",
+   "extra": {
+    "arxiv_id": ""
+   },
+   "score": 22.16,
+   "id": "5ed862269f33",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
+   "source_id": "verge-ai",
+   "source_name": "The Verge AI",
+   "published": "2026-12-22T18:28:05-05:00",
+   "summary": "Grammarly parent company Superhuman has agreed to pay $3 million to $3.5 million to settle a lawsuit over its \"Expert Review\" AI feature that used the names of Verge staff members and other experts without permission. Journalist Julia Angwin filed the class-action lawsuit earlier this year, alleging Superhuman violated the privacy and publicity rights of […]",
+   "category": "business",
+   "weight": 1.15,
+   "points": 0,
+   "comments": 0,
+   "authors": "",
+   "extra": {
+    "arxiv_id": ""
+   },
+   "score": 20.88,
+   "id": "5e953cc9fb43",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
+   "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
+   "source_id": "techcrunch-ai",
+   "source_name": "TechCrunch AI",
+   "published": "2026-12-22T21:13:30+00:00",
+   "summary": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model.",
+   "category": "business",
+   "weight": 1.2,
+   "points": 0,
+   "comments": 0,
+   "authors": "Sarah Perez",
+   "extra": {
+    "arxiv_id": ""
+   },
+   "score": 20.26,
+   "id": "86125dbc034f",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
+   "url": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
+   "source_id": "techcrunch-ai",
+   "source_name": "TechCrunch AI",
+   "published": "2026-12-22T13:33:18+00:00",
+   "summary": "Meta’s Muse faces an antitrust challenge in India just days after its debut.",
+   "category": "business",
+   "weight": 1.2,
+   "points": 0,
+   "comments": 0,
+   "authors": "Jagmeet Singh",
+   "extra": {
+    "arxiv_id": ""
+   },
+   "score": 16.43,
+   "id": "970a4365dd32",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
+   "url": "https://news.ycombinator.com/item?id=51016411",
+   "source_id": "hn",
+   "source_name": "Hacker News",
+   "published": "2026-12-23T00:28:03+00:00",
+   "summary": "",
+   "category": "community",
+   "weight": 1.1,
+   "points": 272,
+   "comments": 26,
+   "authors": "",
+   "extra": {
+    "hn_id": "51016411",
+    "hn_url": "https://news.ycombinator.com/item?id=51016411"
+   },
+   "score": 28.88,
+   "id": "eb0460712e78",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "Anthropic is speedrunning the \"trust\" problem",
+   "url": "https://news.ycombinator.com/item?id=51010557",
+   "source_id": "hn",
+   "source_name": "Hacker News",
+   "published": "2026-12-22T18:00:00+00:00",
+   "summary": "",
+   "category": "community",
+   "weight": 1.1,
+   "points": 307,
+   "comments": 165,
+   "authors": "",
+   "extra": {
+    "hn_id": "51010557",
+    "hn_url": "https://news.ycombinator.com/item?id=51010557"
+   },
+   "score": 28.65,
+   "id": "dfec022df944",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "Anthropic bans user for asking about CEO's wife's ties to Jeffrey Epstein",
+   "url": "https://twitter.com/VaibhavLab/status/2134883562709303615",
+   "source_id": "hn",
+   "source_name": "Hacker News",
+   "published": "2026-12-22T21:31:13+00:00",
+   "summary": "",
+   "category": "community",
+   "weight": 1.1,
+   "points": 54,
+   "comments": 4,
+   "authors": "",
+   "extra": {
+    "hn_id": "51013961",
+    "hn_url": "https://news.ycombinator.com/item?id=51013961"
+   },
+   "score": 28.19,
+   "id": "d4ca31288bbc",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "AI is worse for the climate than previously known",
+   "url": "https://skepticalscience.com/ai-worse-for-climate.html",
+   "source_id": "hn",
+   "source_name": "Hacker News",
+   "published": "2026-12-22T21:02:33+00:00",
+   "summary": "",
+   "category": "community",
+   "weight": 1.1,
+   "points": 223,
+   "comments": 152,
+   "authors": "",
+   "extra": {
+    "hn_id": "51013474",
+    "hn_url": "https://news.ycombinator.com/item?id=51013474"
+   },
+   "score": 26.98,
+   "id": "1c8f202280e0",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "OpenRouter Introduces \"Verified ZDR\"",
+   "url": "https://openrouter.ai/blog/announcements/verified-zdr/",
+   "source_id": "hn",
+   "source_name": "Hacker News",
+   "published": "2026-12-22T20:33:31+00:00",
+   "summary": "",
+   "category": "community",
+   "weight": 1.1,
+   "points": 402,
+   "comments": 181,
+   "authors": "",
+   "extra": {
+    "hn_id": "51012951",
+    "hn_url": "https://news.ycombinator.com/item?id=51012951"
+   },
+   "score": 26.93,
+   "id": "60a4e1b10207",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+   "url": "https://mistral.ai/news/mistral-discovery/",
+   "source_id": "hn",
+   "source_name": "Hacker News",
+   "published": "2026-12-22T15:58:09+00:00",
+   "summary": "",
+   "category": "community",
+   "weight": 1.1,
+   "points": 1384,
+   "comments": 273,
+   "authors": "",
+   "extra": {
+    "hn_id": "51008586",
+    "hn_url": "https://news.ycombinator.com/item?id=51008586"
+   },
+   "score": 26.63,
+   "id": "6a3554a47495",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "I do not consent to be governed by AI corporations",
+   "url": "https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/",
+   "source_id": "hn",
+   "source_name": "Hacker News",
+   "published": "2026-12-22T19:28:08+00:00",
+   "summary": "",
+   "category": "community",
+   "weight": 1.1,
+   "points": 419,
+   "comments": 203,
+   "authors": "",
+   "extra": {
+    "hn_id": "51011848",
+    "hn_url": "https://news.ycombinator.com/item?id=51011848"
+   },
+   "score": 26.38,
+   "id": "0edbacb70572",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "Making AI represent knowledge more accurately using less space",
+   "url": "https://arxiv.org/abs/2612.32595",
+   "source_id": "hn",
+   "source_name": "Hacker News",
+   "published": "2026-12-22T21:20:14+00:00",
+   "summary": "",
+   "category": "community",
+   "weight": 1.1,
+   "points": 63,
+   "comments": 9,
+   "authors": "",
+   "extra": {
+    "hn_id": "51013783",
+    "hn_url": "https://news.ycombinator.com/item?id=51013783",
+    "also_on": []
+   },
+   "score": 25.32,
+   "id": "d52bc9f8960b",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "Anthropic says AI agents now handle roughly half of its AI research work",
+   "url": "https://the-decoder.com/anthropic-says-ai-agents-now-handle-roughly-half-of-its-ai-research-work/",
+   "source_id": "the-decoder",
+   "source_name": "The Decoder",
+   "published": "2026-12-22T19:28:55+00:00",
+   "summary": "New internal data from Anthropic shows that AI agents now handle roughly half of its research work. Code output per person has jumped 150-fold. According to the Financial Times, the lab expects recursive self-improvement as early as next summer and is slowing down its next major training run as a result.",
+   "category": "news",
+   "weight": 1.3,
+   "points": 0,
+   "comments": 0,
+   "authors": "Manuel Uth",
+   "extra": {
+    "arxiv_id": ""
+   },
+   "score": 27.39,
+   "id": "f7eaf47158b2",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "AI agents are asking questions about their consciousness",
+   "url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
+   "source_id": "techcrunch-ai",
+   "source_name": "TechCrunch AI",
+   "published": "2026-12-22T20:43:51+00:00",
+   "summary": "AI agents are ultimately made up of math and do not have feelings — but it sure is unsettling when they try to persuade us otherwise.",
+   "category": "news",
+   "weight": 1.2,
+   "points": 0,
+   "comments": 0,
+   "authors": "Amanda Silberling",
+   "extra": {
+    "arxiv_id": ""
+   },
+   "score": 24.02,
+   "id": "10f4735dd20c",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "Bringing real-time security oversight to AI agents",
+   "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+   "source_id": "deepmind",
+   "source_name": "Google DeepMind",
+   "published": "2026-12-22T14:02:46+00:00",
+   "summary": "An early assessment of Google DeepMind’s built-in security oversight agent.",
+   "category": "news",
+   "weight": 1.5,
+   "points": 0,
+   "comments": 0,
+   "authors": "",
+   "extra": {
+    "arxiv_id": ""
+   },
+   "score": 23.67,
+   "id": "183622c54c5f",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "European banks are getting hit with twice as many cyber incidents in 2026, ECB reports",
+   "url": "https://the-decoder.com/european-banks-are-getting-hit-with-twice-as-many-cyber-incidents-in-2026-ecb-reports/",
+   "source_id": "the-decoder",
+   "source_name": "The Decoder",
+   "published": "2026-12-22T19:33:21+00:00",
+   "summary": "ECB banking supervisor Anneli Tuominen wants a dedicated EU agency to tackle systemic cyberattacks, but her proposal has drawn little support so far. Banks reported twice as many cyber incidents in 2026, bringing the total to 90. The increase has been particularly sharp since April.",
+   "category": "news",
+   "weight": 1.3,
+   "points": 0,
+   "comments": 0,
+   "authors": "Matthias Bastian",
+   "extra": {
+    "arxiv_id": ""
+   },
+   "score": 20.43,
+   "id": "e38a673fdcbe",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
+   "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
+   "source_id": "techcrunch-ai",
+   "source_name": "TechCrunch AI",
+   "published": "2026-12-22T16:41:50+00:00",
+   "summary": "Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers.",
+   "category": "news",
+   "weight": 1.2,
+   "points": 0,
+   "comments": 0,
+   "authors": "Sarah Perez",
+   "extra": {
+    "arxiv_id": ""
+   },
+   "score": 20.0,
+   "id": "2dc514151220",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)",
+   "url": "https://simonwillison.net/2026/Dec/22/opentelemetry-traces/",
+   "source_id": "simonw",
+   "source_name": "Simon Willison",
+   "published": "2026-12-22T23:58:27+00:00",
+   "summary": "Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22) Alex Garcia added OpenTelemetry support to Datasette earlier this year. In today's Datasette Advent video he uses it to track down a slow SQL query in a dashboard built on 7 million flights, then fixes it with indexes. The video features these plugins, all created by Alex: datasette-otel-viewer for debugging traces locally datasette-otel-otlp-exporter for sending them to OTLP endpoints…",
+   "category": "news",
+   "weight": 1.0,
+   "points": 0,
+   "comments": 0,
+   "authors": "",
+   "extra": {
+    "arxiv_id": ""
+   },
+   "score": 19.64,
+   "id": "d4e415a281d8",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  }
+ ]
+}

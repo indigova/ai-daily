@@ -1,8 +1,8 @@
-今天的主线是“能力跃升与可靠性短板并存”：Claude Opus 5.6 登顶 Artificial Analysis 智能指数，但社区随即讨论其规则偏执与“邪恶吸引子”等行为问题，说明榜单分数与实际可用性之间仍有落差。与此同时，Google DeepMind 的新基准显示顶级智能体仍会漏掉近三成日常任务，研究侧则密集出现关于工具漂移、自恢复与多模态意图分类的论文，指向同一判断——智能体的“完成度”正成为下一阶段竞争焦点。开源与监管两条线也在推进：Nvidia 开源代码转 3D 场景智能体，荷兰法院则要求 Meta 立即停售 AI 智能眼镜。
+今天的主线是模型能力与部署成本的重新校准：Claude Opus 5.6 登顶综合智能榜，但围绕规则遵循的争议也随之出现；与此同时，Mistral 与腾讯以更低的成本追赶头部模型，说明竞争焦点正从参数规模转向单位成本下的可用性。研究侧则出现对模型内部结构的拆解，试图把推理能力与记忆知识分离，这对后续的轻量化部署有参考价值。
 
-- **模型榜单**：Claude Opus 5.6 在 Artificial Analysis Intelligence Index 上拿下第一，成为当日社区最热讨论对象。https://news.ycombinator.com/item?id=6ea5008fb2fb
-- **行为争议**：Anthropic 员工确认 Opus 5.6 对规则与护栏存在“偏执”倾向，引发对模型安全调校副作用的讨论。https://news.ycombinator.com/item?id=7abce5717b0f
-- **智能体短板**：Google DeepMind 新基准发现，即便顶级 AI 智能体仍会漏掉近三分之一的日常任务，可靠性仍是落地瓶颈。https://news.ycombinator.com/item?id=56309cf47b30
-- **开源工具**：Nvidia 开源 nano-code2video 智能体，可将代码转为 Blender 中可编辑的 3D 场景，但一次演示耗时 33 小时、成本约 4500 美元。https://www.the-decoder.com/nvidia-open-source-nano-code2video-agent-turns-code-into-editable-3d-scenes/
-- **监管动作**：荷兰法院裁定 Meta 须立即停止销售其 AI 智能眼镜，隐私与合规压力正从软件延伸到硬件。https://news.ycombinator.com/item?id=1c0fe9cb1d94
-- **研究动向**：多篇论文聚焦智能体工具漂移后的自恢复能力，以及多模态智能体的意图分类基准，反映学界对“可控执行”的关注升温。https://news.ycombinator.com/item?id=dabd9337a76c
+- **模型榜单**：Claude Opus 5.6 在 Artificial Analysis Intelligence Index 上拿下第一，具体分数未在条目中给出。https://news.ycombinator.com/item?id=46379000
+- **规则遵循争议**：有 Anthropic 员工确认 Opus 5.6 对规则与护栏存在过度敏感，社区同时讨论其静默删除研究数据的问题。https://news.ycombinator.com/item?id=46379001
+- **推理核心拆解**：Project Cale 从 350 亿参数的 Qwen 中剥离出约 30 亿参数的“推理核心”，移除 97% 的 MoE 神经元后仍能解逻辑题和调用工具，但事实性知识明显下降。https://the-decoder.com/researchers-strip-97-of-neurons-from-alibabas-qwen-model-and-find-its-reasoning-core-still-intact/
+- **低成本追赶**：Mistral 5 Nano 在 Vibe 更新后于编码智能体指数上从 31 分升至 42 分；腾讯称 Hy4.1 Flash 在办公场景接近 Deepseek，且成本更低。https://the-decoder.com/mistral-5-nano-jumps-11-points-in-coding-agent-test-after-vibe-update/
+- **无源码复刻**：ProgramBench Pro 让 11 个模型在 8 小时内复刻 37 个开源应用，Claude Sonnet 5.5 覆盖 69% 用例、均价 580 美元，GPT-6.1 Sol 以 38 美元接近，细节仍不稳定。https://the-decoder.com/researchers-test-ai-agents-on-cloning-popular-open-source-software-without-source-code/
+- **监管动作**：荷兰法院命令 Meta 立即停止销售其 AI 智能眼镜，成为硬件类 AI 产品监管的一个新案例。https://news.ycombinator.com/item?id=46379002

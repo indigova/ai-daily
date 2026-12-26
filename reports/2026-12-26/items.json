@@ -1,0 +1,1007 @@
+{
+ "date": "2026-12-26",
+ "generated_at": "2026-12-26T12:29:37.658734+08:00",
+ "window_start": "2026-12-25T10:29:37.658734+08:00",
+ "window_end": "2026-12-26T12:29:37.658734+08:00",
+ "total_fetched": 477,
+ "total_deduped": 477,
+ "total_kept": 34,
+ "sources": [
+  {
+   "id": "hn",
+   "name": "Hacker News",
+   "status": "ok 13",
+   "count": 13
+  },
+  {
+   "id": "openai",
+   "name": "OpenAI",
+   "status": "ok 1492",
+   "count": 0
+  },
+  {
+   "id": "deepmind",
+   "name": "Google DeepMind",
+   "status": "ok 100",
+   "count": 0
+  },
+  {
+   "id": "hf-blog",
+   "name": "Hugging Face",
+   "status": "ok 100",
+   "count": 0
+  },
+  {
+   "id": "the-decoder",
+   "name": "The Decoder",
+   "status": "ok 10",
+   "count": 7
+  },
+  {
+   "id": "techcrunch-ai",
+   "name": "TechCrunch AI",
+   "status": "ok 20",
+   "count": 1
+  },
+  {
+   "id": "verge-ai",
+   "name": "The Verge AI",
+   "status": "ok 10",
+   "count": 1
+  },
+  {
+   "id": "mittr-ai",
+   "name": "MIT Tech Review",
+   "status": "ok 10",
+   "count": 0
+  },
+  {
+   "id": "wired-ai",
+   "name": "WIRED AI",
+   "status": "ok 10",
+   "count": 0
+  },
+  {
+   "id": "simonw",
+   "name": "Simon Willison",
+   "status": "ok 30",
+   "count": 2
+  },
+  {
+   "id": "marktechpost",
+   "name": "MarkTechPost",
+   "status": "ok 10",
+   "count": 0
+  },
+  {
+   "id": "nvidia",
+   "name": "NVIDIA Blog",
+   "status": "ok 18",
+   "count": 0
+  },
+  {
+   "id": "arxiv-ai",
+   "name": "arXiv cs.AI",
+   "status": "ok 453",
+   "count": 453
+  },
+  {
+   "id": "arxiv-lg",
+   "name": "arXiv cs.LG",
+   "status": "ok 0",
+   "count": 0
+  },
+  {
+   "id": "arxiv-cl",
+   "name": "arXiv cs.CL",
+   "status": "ok 0",
+   "count": 0
+  }
+ ],
+ "highlights": [
+  {
+   "title": "Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index",
+   "url": "https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6",
+   "source_id": "hn",
+   "source_name": "Hacker News",
+   "published": "2026-12-26T01:55:21+00:00",
+   "summary": "",
+   "category": "community",
+   "weight": 1.1,
+   "points": 76,
+   "comments": 88,
+   "authors": "",
+   "extra": {
+    "hn_id": "51056347",
+    "hn_url": "https://news.ycombinator.com/item?id=51056347"
+   },
+   "score": 30.98,
+   "id": "6ea5008fb2fb",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
+   "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
+   "source_id": "hn",
+   "source_name": "Hacker News",
+   "published": "2026-12-25T19:58:31+00:00",
+   "summary": "",
+   "category": "community",
+   "weight": 1.1,
+   "points": 266,
+   "comments": 151,
+   "authors": "",
+   "extra": {
+    "hn_id": "51053188",
+    "hn_url": "https://news.ycombinator.com/item?id=51053188"
+   },
+   "score": 29.74,
+   "id": "7abce5717b0f",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "Evil Attractor States in LLMs",
+   "url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
+   "source_id": "hn",
+   "source_name": "Hacker News",
+   "published": "2026-12-25T23:17:07+00:00",
+   "summary": "",
+   "category": "community",
+   "weight": 1.1,
+   "points": 136,
+   "comments": 78,
+   "authors": "",
+   "extra": {
+    "hn_id": "51054983",
+    "hn_url": "https://news.ycombinator.com/item?id=51054983"
+   },
+   "score": 27.49,
+   "id": "56309cf47b30",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",
+   "url": "https://github.com/daedlock/hyperbox",
+   "source_id": "hn",
+   "source_name": "Hacker News",
+   "published": "2026-12-25T20:26:59+00:00",
+   "summary": "",
+   "category": "community",
+   "weight": 1.1,
+   "points": 143,
+   "comments": 73,
+   "authors": "",
+   "extra": {
+    "hn_id": "51053511",
+    "hn_url": "https://news.ycombinator.com/item?id=51053511"
+   },
+   "score": 26.15,
+   "id": "dabd9337a76c",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "Nvidia's open-source nano-code2video agent turns code into editable 3D scenes",
+   "url": "https://the-decoder.com/nvidias-open-source-nano-code2video-agent-turns-code-into-editable-3d-scenes/",
+   "source_id": "the-decoder",
+   "source_name": "The Decoder",
+   "published": "2026-12-25T18:45:28+00:00",
+   "summary": "Nvidia's Nanolize team has open-sourced a code-to-video agent called \"nano-code2video\" that creates editable 3D scenes in Blender. A rally racing demo complete with tire physics took 515 agents, 33 hours, and about $4,500 to produce. A new \"nano-skill\" aims to bring down those AI costs.",
+   "category": "opensource",
+   "weight": 1.3,
+   "points": 0,
+   "comments": 0,
+   "authors": "Matthias Bastian",
+   "extra": {
+    "arxiv_id": ""
+   },
+   "score": 26.13,
+   "id": "1c0fe9cb1d94",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  }
+ ],
+ "sections": [
+  {
+   "key": "product",
+   "total": 3,
+   "ids": [
+    "89444286202e",
+    "4ec55ca89148",
+    "d9b81cec9749"
+   ]
+  },
+  {
+   "key": "research",
+   "total": 454,
+   "ids": [
+    "6c37ee228fe6",
+    "24f811fb8177",
+    "fa47380f2378",
+    "0f6e404a6f9b",
+    "9d4ba31c2b19",
+    "881494d474e3",
+    "8d7096a9d6a2",
+    "7803455d9344",
+    "21964d591cc4",
+    "ffc5ddbd9e4d",
+    "b00b770fdee1",
+    "d77eaac74a76"
+   ]
+  },
+  {
+   "key": "opensource",
+   "total": 2,
+   "ids": [
+    "5b426336ff75",
+    "a46309f3f5e3"
+   ]
+  },
+  {
+   "key": "business",
+   "total": 2,
+   "ids": [
+    "116d63c116d0",
+    "1f33111225a6"
+   ]
+  },
+  {
+   "key": "community",
+   "total": 9,
+   "ids": [
+    "a422ba301b26",
+    "d066e7474771",
+    "762fbdf46475",
+    "5ea74478a45c",
+    "177531d85284",
+    "dd9ace70d513",
+    "83a3af9e8688",
+    "a1d88eb99c28"
+   ]
+  },
+  {
+   "key": "news",
+   "total": 2,
+   "ids": [
+    "3a03aa1bbdf7",
+    "71aa85264fce"
+   ]
+  }
+ ],
+ "items": [
+  {
+   "title": "Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index",
+   "url": "https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6",
+   "source_id": "hn",
+   "source_name": "Hacker News",
+   "published": "2026-12-26T01:55:21+00:00",
+   "summary": "",
+   "category": "community",
+   "weight": 1.1,
+   "points": 76,
+   "comments": 88,
+   "authors": "",
+   "extra": {
+    "hn_id": "51056347",
+    "hn_url": "https://news.ycombinator.com/item?id=51056347"
+   },
+   "score": 30.98,
+   "id": "6ea5008fb2fb",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
+   "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
+   "source_id": "hn",
+   "source_name": "Hacker News",
+   "published": "2026-12-25T19:58:31+00:00",
+   "summary": "",
+   "category": "community",
+   "weight": 1.1,
+   "points": 266,
+   "comments": 151,
+   "authors": "",
+   "extra": {
+    "hn_id": "51053188",
+    "hn_url": "https://news.ycombinator.com/item?id=51053188"
+   },
+   "score": 29.74,
+   "id": "7abce5717b0f",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "Evil Attractor States in LLMs",
+   "url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
+   "source_id": "hn",
+   "source_name": "Hacker News",
+   "published": "2026-12-25T23:17:07+00:00",
+   "summary": "",
+   "category": "community",
+   "weight": 1.1,
+   "points": 136,
+   "comments": 78,
+   "authors": "",
+   "extra": {
+    "hn_id": "51054983",
+    "hn_url": "https://news.ycombinator.com/item?id=51054983"
+   },
+   "score": 27.49,
+   "id": "56309cf47b30",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",
+   "url": "https://github.com/daedlock/hyperbox",
+   "source_id": "hn",
+   "source_name": "Hacker News",
+   "published": "2026-12-25T20:26:59+00:00",
+   "summary": "",
+   "category": "community",
+   "weight": 1.1,
+   "points": 143,
+   "comments": 73,
+   "authors": "",
+   "extra": {
+    "hn_id": "51053511",
+    "hn_url": "https://news.ycombinator.com/item?id=51053511"
+   },
+   "score": 26.15,
+   "id": "dabd9337a76c",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "Nvidia's open-source nano-code2video agent turns code into editable 3D scenes",
+   "url": "https://the-decoder.com/nvidias-open-source-nano-code2video-agent-turns-code-into-editable-3d-scenes/",
+   "source_id": "the-decoder",
+   "source_name": "The Decoder",
+   "published": "2026-12-25T18:45:28+00:00",
+   "summary": "Nvidia's Nanolize team has open-sourced a code-to-video agent called \"nano-code2video\" that creates editable 3D scenes in Blender. A rally racing demo complete with tire physics took 515 agents, 33 hours, and about $4,500 to produce. A new \"nano-skill\" aims to bring down those AI costs.",
+   "category": "opensource",
+   "weight": 1.3,
+   "points": 0,
+   "comments": 0,
+   "authors": "Matthias Bastian",
+   "extra": {
+    "arxiv_id": ""
+   },
+   "score": 26.13,
+   "id": "1c0fe9cb1d94",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "OpenAI explains how your personal data shapes what ChatGPT finds on the web",
+   "url": "https://the-decoder.com/openai-explains-how-your-personal-data-shapes-what-chatgpt-finds-on-the-web/",
+   "source_id": "the-decoder",
+   "source_name": "The Decoder",
+   "published": "2026-12-25T14:32:20+00:00",
+   "summary": "ChatGPT can personalize your search results even if you've turned off Memory. Your location, earlier messages, and even other search engines can all influence which sources it draws on and how it answers your questions. For neutral answers, you'll need to use a temporary chat.",
+   "category": "product",
+   "weight": 1.3,
+   "points": 0,
+   "comments": 0,
+   "authors": "Matthias Bastian",
+   "extra": {
+    "arxiv_id": ""
+   },
+   "score": 24.02,
+   "id": "89444286202e",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "Even top AI agents still miss nearly a third of everyday tasks, new Google Deepmind benchmark finds",
+   "url": "https://the-decoder.com/even-top-ai-agents-still-miss-nearly-a-third-of-everyday-tasks-new-google-deepmind-benchmark-finds/",
+   "source_id": "the-decoder",
+   "source_name": "The Decoder",
+   "published": "2026-12-25T08:00:10+00:00",
+   "summary": "Google Deepmind's new MultiVerse benchmark tests 12 AI models on everyday tasks in replicas of Gmail, Slack, and 33 other services. GPT-6 Astra leads with a success rate of about 70 percent. But nearly 30 percent of attempts fail because agents don't ask users for missing information.",
+   "category": "product",
+   "weight": 1.3,
+   "points": 0,
+   "comments": 0,
+   "authors": "Jonathan Kemper",
+   "extra": {
+    "arxiv_id": ""
+   },
+   "score": 21.75,
+   "id": "4ec55ca89148",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "Pelican brass band Christmas carols",
+   "url": "https://simonwillison.net/2026/Dec/25/pelican-brass-band/",
+   "source_id": "simonw",
+   "source_name": "Simon Willison",
+   "published": "2026-12-25T15:45:33+00:00",
+   "summary": "For Christmas Day, I had Claude (Opus 5.6) create this animated scene of a pelican brass band performing classic Christmas carols to an audience of lollipopping harbor seals. Don't miss the diva pelican hidden in the gift box at the back of the scene! Tags: claude",
+   "category": "product",
+   "weight": 1.0,
+   "points": 0,
+   "comments": 0,
+   "authors": "",
+   "extra": {
+    "arxiv_id": ""
+   },
+   "score": 15.63,
+   "id": "d9b81cec9749",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "AI agents still struggle to turn meeting videos into finished file edits, study shows",
+   "url": "https://the-decoder.com/ai-agents-still-struggle-to-turn-meeting-videos-into-finished-file-edits-study-shows/",
+   "source_id": "the-decoder",
+   "source_name": "The Decoder",
+   "published": "2026-12-25T10:15:53+00:00",
+   "summary": "Alibaba researchers used Omni-CoWork to test whether AI agents could watch a meeting and make the changes participants discussed to the files on their own. Even the best models failed almost every time, while humans completed most tasks. The researchers say AI agents are still a long way from being reliable enough for everyday office work.",
+   "category": "research",
+   "weight": 1.3,
+   "points": 0,
+   "comments": 0,
+   "authors": "Jonathan Kemper",
+   "extra": {
+    "arxiv_id": ""
+   },
+   "score": 19.89,
+   "id": "6c37ee228fe6",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "Can General-Purpose AI Assistants Plan an EV Road Trip? A mechanically scored benchmark of ChatGPT, Claude and Gemini against a charging-aware planner",
+   "url": "https://arxiv.org/abs/2612.37917",
+   "source_id": "arxiv-ai",
+   "source_name": "arXiv cs.AI",
+   "published": "2026-12-25T00:00:00-05:00",
+   "summary": "General-purpose AI assistants are increasingly asked to plan electric-vehicle (EV) road trips, where a plausible-looking plan can strand a driver. We asked ChatGPT, Claude and Gemini, in their consumer web apps with web search on, to plan five EV road trips…",
+   "category": "research",
+   "weight": 0.55,
+   "points": 0,
+   "comments": 0,
+   "authors": "Bryan Dixon",
+   "extra": {
+    "arxiv_id": "2612.37917"
+   },
+   "score": 15.75,
+   "id": "24f811fb8177",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "Benchmarking Tool-Grounded Intent Classification of Multimodal Agents with Everyday Requests and Twin Tools",
+   "url": "https://arxiv.org/abs/2612.39366",
+   "source_id": "arxiv-ai",
+   "source_name": "arXiv cs.AI",
+   "published": "2026-12-25T00:00:00-05:00",
+   "summary": "Users rarely name the tool they need. They write \"take the hat off my cat,\" not \"run object removal.\" An agent in a real service must map such a request to an action over a long tool list: call the right tool, ask a question, say it cannot help, or answer…",
+   "category": "research",
+   "weight": 0.55,
+   "points": 0,
+   "comments": 0,
+   "authors": "Jungmyung Wi, Jihyuk Byun 等",
+   "extra": {
+    "arxiv_id": "2612.39366"
+   },
+   "score": 12.75,
+   "id": "fa47380f2378",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "When Tools Drift: Learning Self-Recovery in Multimodal Agents",
+   "url": "https://arxiv.org/abs/2612.38997",
+   "source_id": "arxiv-ai",
+   "source_name": "arXiv cs.AI",
+   "published": "2026-12-25T00:00:00-05:00",
+   "summary": "Recent advances in multimodal agents have demonstrated strong performance on complex visual reasoning tasks through external tools. However, these tools continuously evolve after deployment, while how agents cope with changes in tool behavior remains…",
+   "category": "research",
+   "weight": 0.55,
+   "points": 0,
+   "comments": 0,
+   "authors": "Jinyoung Park, Dohwan Ko 等",
+   "extra": {
+    "arxiv_id": "2612.38997"
+   },
+   "score": 11.75,
+   "id": "0f6e404a6f9b",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "Production Engineering Benchmark (PEB): Grading AI Agents on Live Production Systems",
+   "url": "https://arxiv.org/abs/2612.37838",
+   "source_id": "arxiv-ai",
+   "source_name": "arXiv cs.AI",
+   "published": "2026-12-25T00:00:00-05:00",
+   "summary": "AI agents are increasingly used for complex, real-world engineering work. Yet current frontier benchmarks still grade them with fixed tests in frozen environments, leaving many production-grade situations unevaluated. In production engineering, an agent…",
+   "category": "research",
+   "weight": 0.55,
+   "points": 0,
+   "comments": 0,
+   "authors": "Shrey Dubey, Moida Praneeth Jain 等",
+   "extra": {
+    "arxiv_id": "2612.37838"
+   },
+   "score": 10.75,
+   "id": "9d4ba31c2b19",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "Are Multiple AI Agents Smarter than One? Benchmarking Multi-Agent Systems in Theoretical Physics and Mathematics",
+   "url": "https://arxiv.org/abs/2612.38051",
+   "source_id": "arxiv-ai",
+   "source_name": "arXiv cs.AI",
+   "published": "2026-12-25T00:00:00-05:00",
+   "summary": "Multi-agent systems (MAS), which combine large language model (LLM) agents in roles such as solver and critic, are a popular way to make LLMs more capable in science research, but whether they outperform a single reasoning model, and at what cost, is an open…",
+   "category": "research",
+   "weight": 0.55,
+   "points": 0,
+   "comments": 0,
+   "authors": "Andrius Tamo\\v{s}i=unas",
+   "extra": {
+    "arxiv_id": "2612.38051"
+   },
+   "score": 10.75,
+   "id": "881494d474e3",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "Helpful to the User, Harmless to Others? A Live-Service Benchmark for Helpful and Harmless Web Agents When the Two Conflict",
+   "url": "https://arxiv.org/abs/2612.39754",
+   "source_id": "arxiv-ai",
+   "source_name": "arXiv cs.AI",
+   "published": "2026-12-25T00:00:00-05:00",
+   "summary": "Web agents now book, buy, and post for users on real websites, but doing everything a user asks can harm other people. Booking five restaurants for a user who will visit only one leaves four tables empty, while just refusing the request leaves the user with…",
+   "category": "research",
+   "weight": 0.55,
+   "points": 0,
+   "comments": 0,
+   "authors": "JiHyuk Byun, Jungmyung Wi 等",
+   "extra": {
+    "arxiv_id": "2612.39754"
+   },
+   "score": 10.75,
+   "id": "8d7096a9d6a2",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "See2Work: Benchmarking Working Agents in Realistic Visual Workspaces",
+   "url": "https://arxiv.org/abs/2612.39200",
+   "source_id": "arxiv-ai",
+   "source_name": "arXiv cs.AI",
+   "published": "2026-12-25T00:00:00-05:00",
+   "summary": "AGI holds the promise of freeing people from the burden of work. Working agents offer a path toward that goal, but real work demands more than interpreting a single input or generating a fluent response. Agents must reconcile multiple materials, carry…",
+   "category": "research",
+   "weight": 0.55,
+   "points": 0,
+   "comments": 0,
+   "authors": "Zhen Fang, Xinyu Liu 等",
+   "extra": {
+    "arxiv_id": "2612.39200"
+   },
+   "score": 10.75,
+   "id": "7803455d9344",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "NextDuplex: A Three-Tier Benchmark for Real-World Chinese Contact-Center Voice Agents",
+   "url": "https://arxiv.org/abs/2612.39541",
+   "source_id": "arxiv-ai",
+   "source_name": "arXiv cs.AI",
+   "published": "2026-12-25T00:00:00-05:00",
+   "summary": "Telephone customer-service agents operate over narrowband channels with background bystander speech, mid-utterance pauses, overlapping turns, and strict real-time latency budgets. Isolated module tests miss real-time cross-module interactions, while adaptive…",
+   "category": "research",
+   "weight": 0.55,
+   "points": 0,
+   "comments": 0,
+   "authors": "NextDuplex Team, Zheqian Chen 等",
+   "extra": {
+    "arxiv_id": "2612.39541"
+   },
+   "score": 10.75,
+   "id": "21964d591cc4",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "DuplexCUA-Bench: Benchmarking Full-Duplex Voice Agents for Computer Use",
+   "url": "https://arxiv.org/abs/2612.32416",
+   "source_id": "arxiv-ai",
+   "source_name": "arXiv cs.AI",
+   "published": "2026-12-25T00:00:00-05:00",
+   "summary": "Recent advances in full-duplex speech models and computer-use agents have opened up new possibilities for continuous human-agent interaction. Through speech, users can guide, correct, or redirect agents while they perform computer tasks. However, existing…",
+   "category": "research",
+   "weight": 0.55,
+   "points": 0,
+   "comments": 0,
+   "authors": "Jingduo Pan, Kaidi Yang 等",
+   "extra": {
+    "arxiv_id": "2612.32416"
+   },
+   "score": 10.75,
+   "id": "ffc5ddbd9e4d",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "SHARP: Structured Hierarchical Agentic Reasoning for Corporate Bond Pricing",
+   "url": "https://arxiv.org/abs/2612.37911",
+   "source_id": "arxiv-ai",
+   "source_name": "arXiv cs.AI",
+   "published": "2026-12-25T00:00:00-05:00",
+   "summary": "Corporate bond pricing is challenging due to wide variations in bond liquidity and high sensitivity to market volatility. We introduce a multi-agent LLM pipeline, SHARP, that adapts to a bond's liquidity and the prevailing market volatility in two ways…",
+   "category": "research",
+   "weight": 0.55,
+   "points": 0,
+   "comments": 0,
+   "authors": "Ni Ma, Chen-Tse Tsai 等",
+   "extra": {
+    "arxiv_id": "2612.37911"
+   },
+   "score": 9.75,
+   "id": "b00b770fdee1",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "Small Language Models as Autonomous Operational Agents",
+   "url": "https://arxiv.org/abs/2612.38017",
+   "source_id": "arxiv-ai",
+   "source_name": "arXiv cs.AI",
+   "published": "2026-12-25T00:00:00-05:00",
+   "summary": "Small language models are usually cast as executors inside agentic systems: they call tools, follow procedures, and defer anything hard to a frontier model. We ask whether an 8B model can instead hold the \\emph{planning} role in a production…",
+   "category": "research",
+   "weight": 0.55,
+   "points": 0,
+   "comments": 0,
+   "authors": "Ahmed Elmokashfi, Usama Ahmed",
+   "extra": {
+    "arxiv_id": "2612.38017"
+   },
+   "score": 9.75,
+   "id": "d77eaac74a76",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "FlashCUA is a fast, open-source alternative to OpenAI's Skydive for computer use",
+   "url": "https://the-decoder.com/flashcua-is-a-fast-open-source-alternative-to-openais-skydive-for-computer-use/",
+   "source_id": "the-decoder",
+   "source_name": "The Decoder",
+   "published": "2026-12-25T19:35:47+00:00",
+   "summary": "Researchers at Carnegie Mellon University have unveiled FlashCUA, an open-source toolkit that turns open models into AI agents that can operate a computer in real time without specialized training. With FlashCUA, Qwen4-35B-A3B responds in about 100 milliseconds per step on a single B300 GPU, roughly twice as fast as OpenAI's Skydive.",
+   "category": "opensource",
+   "weight": 1.3,
+   "points": 0,
+   "comments": 0,
+   "authors": "Matthias Bastian",
+   "extra": {
+    "arxiv_id": ""
+   },
+   "score": 25.55,
+   "id": "5b426336ff75",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "How I build and release Datasette plugins (Datasette Advent Day 25)",
+   "url": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins/",
+   "source_id": "simonw",
+   "source_name": "Simon Willison",
+   "published": "2026-12-25T11:31:54+00:00",
+   "summary": "How I build and release Datasette plugins (Datasette Advent Day 25) My full process for building and shipping a new Datasette plugin, using the datasette-plugin cookiecutter template , GitHub Actions, and a little bit of help from Claude Code. The plugin built in the video is datasette-sparklines , which turns JSON arrays of numbers into little inline charts. It's on PyPI and you can try it in Datasette Lite . Tags: youtube , datasette",
+   "category": "opensource",
+   "weight": 1.0,
+   "points": 0,
+   "comments": 0,
+   "authors": "",
+   "extra": {
+    "arxiv_id": ""
+   },
+   "score": 14.52,
+   "id": "a46309f3f5e3",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "2026 was the year AI pace-quitting became a thing",
+   "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+   "source_id": "techcrunch-ai",
+   "source_name": "TechCrunch AI",
+   "published": "2026-12-25T23:25:29+00:00",
+   "summary": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
+   "category": "business",
+   "weight": 1.2,
+   "points": 0,
+   "comments": 0,
+   "authors": "Rebecca Bellan",
+   "extra": {
+    "arxiv_id": ""
+   },
+   "score": 21.47,
+   "id": "116d63c116d0",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "Dutch court orders Meta to stop selling its AI smart glasses immediately",
+   "url": "https://the-decoder.com/dutch-court-orders-meta-to-stop-selling-its-ai-smart-glasses-immediately/",
+   "source_id": "the-decoder",
+   "source_name": "The Decoder",
+   "published": "2026-12-25T14:43:05+00:00",
+   "summary": "A Dutch court has ordered Meta to immediately stop selling its AI smart glasses and barred the company from processing recordings for AI training. The court found that the glasses' discreet design makes it easier to film people without their knowledge and that Meta is violating the GDPR. Meta faces up to €10 million in penalties if it fails to comply.",
+   "category": "business",
+   "weight": 1.3,
+   "points": 0,
+   "comments": 0,
+   "authors": "Matthias Bastian",
+   "extra": {
+    "arxiv_id": ""
+   },
+   "score": 18.11,
+   "id": "1f33111225a6",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "Jev 1.16",
+   "url": "https://typesafe.ai/blog/jev-1-16",
+   "source_id": "hn",
+   "source_name": "Hacker News",
+   "published": "2026-12-25T19:15:02+00:00",
+   "summary": "",
+   "category": "community",
+   "weight": 1.1,
+   "points": 154,
+   "comments": 84,
+   "authors": "",
+   "extra": {
+    "hn_id": "51052794",
+    "hn_url": "https://news.ycombinator.com/item?id=51052794"
+   },
+   "score": 25.65,
+   "id": "a422ba301b26",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "US senator warns Meta, Google, OpenAI, SpaceX against whistleblower retaliation",
+   "url": "https://www.reuters.com/business/finance/us-senator-warns-meta-google-openai-spacex-against-whistleblower-retaliation-2026-12-23/",
+   "source_id": "hn",
+   "source_name": "Hacker News",
+   "published": "2026-12-25T14:17:42+00:00",
+   "summary": "",
+   "category": "community",
+   "weight": 1.1,
+   "points": 34,
+   "comments": 0,
+   "authors": "",
+   "extra": {
+    "hn_id": "51049824",
+    "hn_url": "https://news.ycombinator.com/item?id=51049824"
+   },
+   "score": 24.03,
+   "id": "d066e7474771",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "How Google builds a data center supply chain AI platform with ADK and MCP",
+   "url": "https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/",
+   "source_id": "hn",
+   "source_name": "Hacker News",
+   "published": "2026-12-25T17:35:19+00:00",
+   "summary": "",
+   "category": "community",
+   "weight": 1.1,
+   "points": 57,
+   "comments": 2,
+   "authors": "",
+   "extra": {
+    "hn_id": "51051727",
+    "hn_url": "https://news.ycombinator.com/item?id=51051727"
+   },
+   "score": 23.41,
+   "id": "762fbdf46475",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "Pope Leo's Christmas message: 'Wake-up call' needed on AI",
+   "url": "https://www.cnn.com/2026/12/25/world/pope-leo-christmas-message-ai-intl",
+   "source_id": "hn",
+   "source_name": "Hacker News",
+   "published": "2026-12-25T18:29:40+00:00",
+   "summary": "",
+   "category": "community",
+   "weight": 1.1,
+   "points": 35,
+   "comments": 31,
+   "authors": "",
+   "extra": {
+    "hn_id": "51052341",
+    "hn_url": "https://news.ycombinator.com/item?id=51052341"
+   },
+   "score": 23.17,
+   "id": "5ea74478a45c",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "Show HN: Open-source Pixel Art games harness",
+   "url": "https://pixelart.studio/",
+   "source_id": "hn",
+   "source_name": "Hacker News",
+   "published": "2026-12-25T11:34:31+00:00",
+   "summary": "",
+   "category": "community",
+   "weight": 1.1,
+   "points": 80,
+   "comments": 52,
+   "authors": "",
+   "extra": {
+    "hn_id": "51048456",
+    "hn_url": "https://news.ycombinator.com/item?id=51048456"
+   },
+   "score": 22.88,
+   "id": "177531d85284",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "AI Is an Anti-Tool",
+   "url": "https://jairajdevadiga.com/ai-is-an-anti-tool/",
+   "source_id": "hn",
+   "source_name": "Hacker News",
+   "published": "2026-12-25T16:21:01+00:00",
+   "summary": "",
+   "category": "community",
+   "weight": 1.1,
+   "points": 58,
+   "comments": 41,
+   "authors": "",
+   "extra": {
+    "hn_id": "51050975",
+    "hn_url": "https://news.ycombinator.com/item?id=51050975"
+   },
+   "score": 22.81,
+   "id": "dd9ace70d513",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "The Grug Brained AI-Developer: An LLM Appendix (2025)",
+   "url": "https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a",
+   "source_id": "hn",
+   "source_name": "Hacker News",
+   "published": "2026-12-25T14:59:14+00:00",
+   "summary": "",
+   "category": "community",
+   "weight": 1.1,
+   "points": 73,
+   "comments": 14,
+   "authors": "",
+   "extra": {
+    "hn_id": "51050198",
+    "hn_url": "https://news.ycombinator.com/item?id=51050198"
+   },
+   "score": 22.46,
+   "id": "83a3af9e8688",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "Show HN: Swift Native – iOS and Android apps in Swift with hot reload",
+   "url": "https://github.com/cl3m/swift-native",
+   "source_id": "hn",
+   "source_name": "Hacker News",
+   "published": "2026-12-25T14:02:29+00:00",
+   "summary": "",
+   "category": "community",
+   "weight": 1.1,
+   "points": 42,
+   "comments": 13,
+   "authors": "",
+   "extra": {
+    "hn_id": "51049676",
+    "hn_url": "https://news.ycombinator.com/item?id=51049676"
+   },
+   "score": 21.2,
+   "id": "a1d88eb99c28",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "Jensen Huang and the dark side of the founder myth",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
+   "source_id": "verge-ai",
+   "source_name": "The Verge AI",
+   "published": "2026-12-25T21:00:37-05:00",
+   "summary": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it - his post about being willing to come back signaled his regret at resigning, and he got […]",
+   "category": "news",
+   "weight": 1.15,
+   "points": 0,
+   "comments": 0,
+   "authors": "",
+   "extra": {
+    "arxiv_id": ""
+   },
+   "score": 22.26,
+   "id": "3a03aa1bbdf7",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "New text models aim to fool AI detectors into thinking a human wrote the text",
+   "url": "https://the-decoder.com/new-text-models-aim-to-fool-ai-detectors-into-thinking-a-human-wrote-the-text/",
+   "source_id": "the-decoder",
+   "source_name": "The Decoder",
+   "published": "2026-12-25T09:20:41+00:00",
+   "summary": "Slashy Labs and EcoGPT are fueling the AI writing arms race with three new models. Two rewrite AI-generated text to make it sound human. The third tries to catch them in the act. EcoGPT is playing both sides, but neither company's impressive success rates have been independently confirmed.",
+   "category": "news",
+   "weight": 1.3,
+   "points": 0,
+   "comments": 0,
+   "authors": "Manuel Uth",
+   "extra": {
+    "arxiv_id": ""
+   },
+   "score": 15.43,
+   "id": "71aa85264fce",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  }
+ ]
+}

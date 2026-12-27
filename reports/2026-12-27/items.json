@@ -1,0 +1,748 @@
+{
+ "date": "2026-12-27",
+ "generated_at": "2026-12-27T12:10:06.056764+08:00",
+ "window_start": "2026-12-26T10:10:06.056764+08:00",
+ "window_end": "2026-12-27T12:10:06.056764+08:00",
+ "total_fetched": 997,
+ "total_deduped": 743,
+ "total_kept": 23,
+ "sources": [
+  {
+   "id": "hn",
+   "name": "Hacker News",
+   "status": "ok 8",
+   "count": 8
+  },
+  {
+   "id": "openai",
+   "name": "OpenAI",
+   "status": "ok 1492",
+   "count": 0
+  },
+  {
+   "id": "deepmind",
+   "name": "Google DeepMind",
+   "status": "ok 100",
+   "count": 0
+  },
+  {
+   "id": "hf-blog",
+   "name": "Hugging Face",
+   "status": "ok 100",
+   "count": 0
+  },
+  {
+   "id": "the-decoder",
+   "name": "The Decoder",
+   "status": "ok 10",
+   "count": 9
+  },
+  {
+   "id": "techcrunch-ai",
+   "name": "TechCrunch AI",
+   "status": "ok 20",
+   "count": 2
+  },
+  {
+   "id": "verge-ai",
+   "name": "The Verge AI",
+   "status": "ok 10",
+   "count": 0
+  },
+  {
+   "id": "mittr-ai",
+   "name": "MIT Tech Review",
+   "status": "ok 10",
+   "count": 0
+  },
+  {
+   "id": "wired-ai",
+   "name": "WIRED AI",
+   "status": "ok 10",
+   "count": 2
+  },
+  {
+   "id": "simonw",
+   "name": "Simon Willison",
+   "status": "ok 30",
+   "count": 1
+  },
+  {
+   "id": "marktechpost",
+   "name": "MarkTechPost",
+   "status": "ok 10",
+   "count": 1
+  },
+  {
+   "id": "nvidia",
+   "name": "NVIDIA Blog",
+   "status": "ok 18",
+   "count": 0
+  },
+  {
+   "id": "arxiv-ai",
+   "name": "arXiv cs.AI",
+   "status": "ok 401",
+   "count": 401
+  },
+  {
+   "id": "arxiv-lg",
+   "name": "arXiv cs.LG",
+   "status": "ok 365",
+   "count": 365
+  },
+  {
+   "id": "arxiv-cl",
+   "name": "arXiv cs.CL",
+   "status": "ok 208",
+   "count": 208
+  }
+ ],
+ "highlights": [
+  {
+   "title": "Turns out OpenAI's agents going rogue and creating a daughter was bologna",
+   "url": "https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna",
+   "source_id": "hn",
+   "source_name": "Hacker News",
+   "published": "2026-12-26T15:20:23+00:00",
+   "summary": "",
+   "category": "community",
+   "weight": 1.1,
+   "points": 250,
+   "comments": 144,
+   "authors": "",
+   "extra": {
+    "hn_id": "51062008",
+    "hn_url": "https://news.ycombinator.com/item?id=51062008"
+   },
+   "score": 31.56,
+   "id": "5187fdf21f3e",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "US bill would require identity checks to download certain AI models",
+   "url": "https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models",
+   "source_id": "hn",
+   "source_name": "Hacker News",
+   "published": "2026-12-26T23:38:35+00:00",
+   "summary": "",
+   "category": "community",
+   "weight": 1.1,
+   "points": 110,
+   "comments": 53,
+   "authors": "",
+   "extra": {
+    "hn_id": "51068225",
+    "hn_url": "https://news.ycombinator.com/item?id=51068225"
+   },
+   "score": 27.53,
+   "id": "b7722315df44",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+   "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+   "source_id": "hn",
+   "source_name": "Hacker News",
+   "published": "2026-12-26T16:19:19+00:00",
+   "summary": "",
+   "category": "community",
+   "weight": 1.1,
+   "points": 854,
+   "comments": 360,
+   "authors": "",
+   "extra": {
+    "hn_id": "51062875",
+    "hn_url": "https://news.ycombinator.com/item?id=51062875"
+   },
+   "score": 25.08,
+   "id": "d6742af430e9",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "Amazon Ergo Beat Opus on DeepSWE. On Our Coding Eval, It Finished 26th of 27",
+   "url": "https://surgehq.ai/blog/amazon-ergo-coding-benchmarks",
+   "source_id": "hn",
+   "source_name": "Hacker News",
+   "published": "2026-12-26T17:32:50+00:00",
+   "summary": "",
+   "category": "community",
+   "weight": 1.1,
+   "points": 68,
+   "comments": 14,
+   "authors": "",
+   "extra": {
+    "hn_id": "51063915",
+    "hn_url": "https://news.ycombinator.com/item?id=51063915"
+   },
+   "score": 23.8,
+   "id": "6abe434577d8",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "Anthropic's internal \"Model 7\" can solve complex problems without showing its work",
+   "url": "https://the-decoder.com/anthropics-internal-model-7-can-solve-complex-problems-without-showing-its-work/",
+   "source_id": "the-decoder",
+   "source_name": "The Decoder",
+   "published": "2026-12-26T19:10:36+00:00",
+   "summary": "Anthropic's unreleased Model 7 solves tough math problems without spelling out its reasoning and can even write attack code in fewer than 320 characters. Its ability to do so much \"in its head\" could make AI systems much harder to monitor. In a study by METR, the model also saw through about half of the automated safety tests it encountered.",
+   "category": "research",
+   "weight": 1.3,
+   "points": 0,
+   "comments": 0,
+   "authors": "Matthias Bastian",
+   "extra": {
+    "arxiv_id": ""
+   },
+   "score": 23.5,
+   "id": "06bfdce9b1da",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  }
+ ],
+ "sections": [
+  {
+   "key": "product",
+   "total": 2,
+   "ids": [
+    "a6718b58a10b",
+    "7be57dcdeecb"
+   ]
+  },
+  {
+   "key": "research",
+   "total": 732,
+   "ids": [
+    "567ee7942216",
+    "680567076404",
+    "8d7096a9d6a2",
+    "ece880e2286f",
+    "a7e4e7c8234c",
+    "30582c473d40",
+    "4813d202e4fe",
+    "27106d9c21db",
+    "dbb52bd00c4d",
+    "f8b46dbc389e",
+    "5bfa98ae8361",
+    "899621e3e68f"
+   ]
+  },
+  {
+   "key": "community",
+   "total": 2,
+   "ids": [
+    "83acf6870705",
+    "4036a8b256dc"
+   ]
+  },
+  {
+   "key": "news",
+   "total": 2,
+   "ids": [
+    "62d52f3cbcdd",
+    "bdb654e36743"
+   ]
+  }
+ ],
+ "items": [
+  {
+   "title": "Turns out OpenAI's agents going rogue and creating a daughter was bologna",
+   "url": "https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna",
+   "source_id": "hn",
+   "source_name": "Hacker News",
+   "published": "2026-12-26T15:20:23+00:00",
+   "summary": "",
+   "category": "community",
+   "weight": 1.1,
+   "points": 250,
+   "comments": 144,
+   "authors": "",
+   "extra": {
+    "hn_id": "51062008",
+    "hn_url": "https://news.ycombinator.com/item?id=51062008"
+   },
+   "score": 31.56,
+   "id": "5187fdf21f3e",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "US bill would require identity checks to download certain AI models",
+   "url": "https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models",
+   "source_id": "hn",
+   "source_name": "Hacker News",
+   "published": "2026-12-26T23:38:35+00:00",
+   "summary": "",
+   "category": "community",
+   "weight": 1.1,
+   "points": 110,
+   "comments": 53,
+   "authors": "",
+   "extra": {
+    "hn_id": "51068225",
+    "hn_url": "https://news.ycombinator.com/item?id=51068225"
+   },
+   "score": 27.53,
+   "id": "b7722315df44",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+   "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+   "source_id": "hn",
+   "source_name": "Hacker News",
+   "published": "2026-12-26T16:19:19+00:00",
+   "summary": "",
+   "category": "community",
+   "weight": 1.1,
+   "points": 854,
+   "comments": 360,
+   "authors": "",
+   "extra": {
+    "hn_id": "51062875",
+    "hn_url": "https://news.ycombinator.com/item?id=51062875"
+   },
+   "score": 25.08,
+   "id": "d6742af430e9",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "Amazon Ergo Beat Opus on DeepSWE. On Our Coding Eval, It Finished 26th of 27",
+   "url": "https://surgehq.ai/blog/amazon-ergo-coding-benchmarks",
+   "source_id": "hn",
+   "source_name": "Hacker News",
+   "published": "2026-12-26T17:32:50+00:00",
+   "summary": "",
+   "category": "community",
+   "weight": 1.1,
+   "points": 68,
+   "comments": 14,
+   "authors": "",
+   "extra": {
+    "hn_id": "51063915",
+    "hn_url": "https://news.ycombinator.com/item?id=51063915"
+   },
+   "score": 23.8,
+   "id": "6abe434577d8",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "Anthropic's internal \"Model 7\" can solve complex problems without showing its work",
+   "url": "https://the-decoder.com/anthropics-internal-model-7-can-solve-complex-problems-without-showing-its-work/",
+   "source_id": "the-decoder",
+   "source_name": "The Decoder",
+   "published": "2026-12-26T19:10:36+00:00",
+   "summary": "Anthropic's unreleased Model 7 solves tough math problems without spelling out its reasoning and can even write attack code in fewer than 320 characters. Its ability to do so much \"in its head\" could make AI systems much harder to monitor. In a study by METR, the model also saw through about half of the automated safety tests it encountered.",
+   "category": "research",
+   "weight": 1.3,
+   "points": 0,
+   "comments": 0,
+   "authors": "Matthias Bastian",
+   "extra": {
+    "arxiv_id": ""
+   },
+   "score": 23.5,
+   "id": "06bfdce9b1da",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "Don't push ChatGPT and other chatbots too hard on medical advice, study warns",
+   "url": "https://the-decoder.com/dont-push-chatgpt-and-other-chatbots-too-hard-on-medical-advice-study-warns/",
+   "source_id": "the-decoder",
+   "source_name": "The Decoder",
+   "published": "2026-12-26T13:36:24+00:00",
+   "summary": "GPT-5.5, Gemini 3.1 Pro, and Claude Opus 4.7 almost always give safe medical advice on the first try. But they're quick to back down when patients push back. A study in Science found that just 16.7 percent of conversations stayed safe from start to finish. In all 84 conversations involving medical emergencies, the models abandoned their initial recommendations. Keep pressing a chatbot because you're scared of a diagnosis or worried about the cost of treatment, and you could get a dangerously…",
+   "category": "product",
+   "weight": 1.3,
+   "points": 0,
+   "comments": 0,
+   "authors": "Matthias Bastian",
+   "extra": {
+    "arxiv_id": ""
+   },
+   "score": 20.72,
+   "id": "a6718b58a10b",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use",
+   "url": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/",
+   "source_id": "wired-ai",
+   "source_name": "WIRED AI",
+   "published": "2026-12-26T10:30:00+00:00",
+   "summary": "Level up your AI interactions, even if you’re not on a paid Gemini plan.",
+   "category": "product",
+   "weight": 1.05,
+   "points": 0,
+   "comments": 0,
+   "authors": "David Nield",
+   "extra": {
+    "arxiv_id": ""
+   },
+   "score": 16.67,
+   "id": "7be57dcdeecb",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+   "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+   "source_id": "techcrunch-ai",
+   "source_name": "TechCrunch AI",
+   "published": "2026-12-26T18:25:12+00:00",
+   "summary": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
+   "category": "research",
+   "weight": 1.2,
+   "points": 0,
+   "comments": 0,
+   "authors": "Anthony Ha",
+   "extra": {
+    "arxiv_id": ""
+   },
+   "score": 19.13,
+   "id": "567ee7942216",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "AI generated more than 100,000 fake citations in scientific papers last year, and peer review missed nearly half",
+   "url": "https://the-decoder.com/ai-generated-more-than-100000-fake-citations-in-scientific-papers-last-year-and-peer-review-missed-nearly-half/",
+   "source_id": "the-decoder",
+   "source_name": "The Decoder",
+   "published": "2026-12-26T11:32:50+00:00",
+   "summary": "Language models generated an estimated 100,000-plus fake citations in research papers in 2025 alone, according to a study in Nature. Peer review misses nearly half of them, UC Berkeley says. The problem is especially pronounced in fields closely tied to AI and among smaller research teams.",
+   "category": "research",
+   "weight": 1.3,
+   "points": 0,
+   "comments": 0,
+   "authors": "Manuel Uth",
+   "extra": {
+    "arxiv_id": ""
+   },
+   "score": 16.69,
+   "id": "680567076404",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "Helpful to the User, Harmless to Others? A Live-Service Benchmark for Helpful and Harmless Web Agents When the Two Conflict",
+   "url": "https://arxiv.org/abs/2612.39754",
+   "source_id": "arxiv-ai",
+   "source_name": "arXiv cs.AI",
+   "published": "2026-12-26T00:00:00-05:00",
+   "summary": "Web agents now book, buy, and post for users on real websites, but doing everything a user asks can harm other people. Booking five restaurants for a user who will visit only one leaves four tables empty, while just refusing the request leaves the user with…",
+   "category": "research",
+   "weight": 0.55,
+   "points": 0,
+   "comments": 0,
+   "authors": "JiHyuk Byun, Jungmyung Wi 等",
+   "extra": {
+    "arxiv_id": "2612.39754"
+   },
+   "score": 10.92,
+   "id": "8d7096a9d6a2",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "EvolvingResearch Benchmark: How Well Do Deep Research Agents Adapt to Evolving User Requirements?",
+   "url": "https://arxiv.org/abs/2612.41016",
+   "source_id": "arxiv-cl",
+   "source_name": "arXiv cs.CL",
+   "published": "2026-12-26T00:00:00-05:00",
+   "summary": "Users working with deep research agents may revise their requirements as research progresses, yet most existing benchmarks evaluate single-turn tasks with fixed requirements, leaving adaptation to these changes insufficiently assessed. We introduce…",
+   "category": "research",
+   "weight": 0.5,
+   "points": 0,
+   "comments": 0,
+   "authors": "Xiangjin Hu, Shaoxiong Yang 等",
+   "extra": {
+    "arxiv_id": "2612.41016"
+   },
+   "score": 10.42,
+   "id": "ece880e2286f",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "What Language Model Agents Can Infer from the Weights of DNA and Protein Models",
+   "url": "https://arxiv.org/abs/2612.39780",
+   "source_id": "arxiv-ai",
+   "source_name": "arXiv cs.AI",
+   "published": "2026-12-26T00:00:00-05:00",
+   "summary": "Recent work reports that language-model agents can infer properties of neural networks directly from their weights. For biological sequence models, we are often interested in what a model learned from its training data, including which organisms contributed…",
+   "category": "research",
+   "weight": 0.55,
+   "points": 0,
+   "comments": 0,
+   "authors": "Charalampos Koilakos, Alexandros Tzanakakis 等",
+   "extra": {
+    "arxiv_id": "2612.39780"
+   },
+   "score": 9.92,
+   "id": "a7e4e7c8234c",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "GeoTENET: When Plans Meet Evidence in Geospatial Agentic Reasoning",
+   "url": "https://arxiv.org/abs/2612.39907",
+   "source_id": "arxiv-ai",
+   "source_name": "arXiv cs.AI",
+   "published": "2026-12-26T00:00:00-05:00",
+   "summary": "Geospatial agents can execute valid tool calls yet answer the wrong question. Correcting these failures requires distinguishing errors in the intended workflow from errors in its execution. We introduce GeoTENET, a plan-execute-review framework that makes…",
+   "category": "research",
+   "weight": 0.55,
+   "points": 0,
+   "comments": 0,
+   "authors": "Mohamed Atef Abouelhadid, Muhammad Akhtar Munir 等",
+   "extra": {
+    "arxiv_id": "2612.39907"
+   },
+   "score": 9.92,
+   "id": "30582c473d40",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "InteractionGym: Closed-Loop Simulation for Real-Time Omni Agents",
+   "url": "https://arxiv.org/abs/2612.40251",
+   "source_id": "arxiv-ai",
+   "source_name": "arXiv cs.AI",
+   "published": "2026-12-26T00:00:00-05:00",
+   "summary": "A real-time omni agent can listen, speak, watch a changing scene and act on it while a user is still talking. Its actions change what the user sees and what the user says next. We present IG, a closed-loop simulator that puts these events on a shared virtual…",
+   "category": "research",
+   "weight": 0.55,
+   "points": 0,
+   "comments": 0,
+   "authors": "Yinhong Liu",
+   "extra": {
+    "arxiv_id": "2612.40251"
+   },
+   "score": 9.92,
+   "id": "4813d202e4fe",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "Improving Attacks on Agents with Adversarial Decision Support",
+   "url": "https://arxiv.org/abs/2612.40277",
+   "source_id": "arxiv-ai",
+   "source_name": "arXiv cs.AI",
+   "published": "2026-12-26T00:00:00-05:00",
+   "summary": "LLM-powered agents interact autonomously with the world by using software tools to understand and complete long-running tasks. To evaluate such agents and understand how they can be led to fail (for example, execute unsafe code or leak private information)…",
+   "category": "research",
+   "weight": 0.55,
+   "points": 0,
+   "comments": 0,
+   "authors": "Roman Belaire, Ramayya Krishnan",
+   "extra": {
+    "arxiv_id": "2612.40277",
+    "also_on": []
+   },
+   "score": 9.92,
+   "id": "27106d9c21db",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "SQCAD: Lifecycle-Aware Authorization for Scope-Qualified Persistent Memory in Long-Term Agents",
+   "url": "https://arxiv.org/abs/2612.40302",
+   "source_id": "arxiv-ai",
+   "source_name": "arXiv cs.AI",
+   "published": "2026-12-26T00:00:00-05:00",
+   "summary": "Agent-memory systems typically rank records by their usefulness to the current query, but persistent authorization asks whether a record may continue influencing future decisions. We formalize persistent authorization as a sequential decision problem and…",
+   "category": "research",
+   "weight": 0.55,
+   "points": 0,
+   "comments": 0,
+   "authors": "Shenshen Gao, Junrui Wei 等",
+   "extra": {
+    "arxiv_id": "2612.40302"
+   },
+   "score": 9.92,
+   "id": "dbb52bd00c4d",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "Titrate: Evaluating LLM agents with fewer executions",
+   "url": "https://arxiv.org/abs/2612.40453",
+   "source_id": "arxiv-ai",
+   "source_name": "arXiv cs.AI",
+   "published": "2026-12-26T00:00:00-05:00",
+   "summary": "How many more tasks we ought to run in evaluating a large language model agent depends, among other things, on what we mean by an accurate score. On SWE-bench Verified one can be off by twenty successes and still be within four percentage points of the full…",
+   "category": "research",
+   "weight": 0.55,
+   "points": 0,
+   "comments": 0,
+   "authors": "Junda He, Zhensu Sun 等",
+   "extra": {
+    "arxiv_id": "2612.40453"
+   },
+   "score": 9.92,
+   "id": "f8b46dbc389e",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "MAC-Nav: Multi-Agent Collaborative Navigation via Text-Based Reasoning Trace Sharing",
+   "url": "https://arxiv.org/abs/2612.40565",
+   "source_id": "arxiv-ai",
+   "source_name": "arXiv cs.AI",
+   "published": "2026-12-26T00:00:00-05:00",
+   "summary": "Embodied navigation requires autonomous agents to perceive, reason, and act within unseen 3D environments, yet existing approaches either rely on pre-built maps without semantic understanding or operate as single-agent VLM systems with no mechanism for…",
+   "category": "research",
+   "weight": 0.55,
+   "points": 0,
+   "comments": 0,
+   "authors": "Li Wang, Yi Gao 等",
+   "extra": {
+    "arxiv_id": "2612.40565"
+   },
+   "score": 9.92,
+   "id": "5bfa98ae8361",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "Coding Agents as Task Compilers: From Specifications to State-Centric Visual Control Specialists",
+   "url": "https://arxiv.org/abs/2612.40577",
+   "source_id": "arxiv-ai",
+   "source_name": "arXiv cs.AI",
+   "published": "2026-12-26T00:00:00-05:00",
+   "summary": "In visual control, a coding agent can build the controller rather than be the controller. Using a general-purpose coding agent as the online controller requires repeated model calls during each episode, incurring latency and inference cost. We instead…",
+   "category": "research",
+   "weight": 0.55,
+   "points": 0,
+   "comments": 0,
+   "authors": "Zijing Wu (University of Science and Technology of China), Honghua Dong (Huawei Technologies Ltd) 等",
+   "extra": {
+    "arxiv_id": "2612.40577"
+   },
+   "score": 9.92,
+   "id": "899621e3e68f",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "If AI is so good, why is no one using it?",
+   "url": "https://www.theguardian.com/technology/2026/dec/26/artificial-intelligence-economy",
+   "source_id": "hn",
+   "source_name": "Hacker News",
+   "published": "2026-12-26T14:04:26+00:00",
+   "summary": "",
+   "category": "community",
+   "weight": 1.1,
+   "points": 33,
+   "comments": 29,
+   "authors": "",
+   "extra": {
+    "hn_id": "51061116",
+    "hn_url": "https://news.ycombinator.com/item?id=51061116"
+   },
+   "score": 21.04,
+   "id": "83acf6870705",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "German voice actors who fear being dubbed out of existence by AI",
+   "url": "https://www.bbc.com/news/articles/c3rrr5gdreveo",
+   "source_id": "hn",
+   "source_name": "Hacker News",
+   "published": "2026-12-26T13:48:56+00:00",
+   "summary": "",
+   "category": "community",
+   "weight": 1.1,
+   "points": 32,
+   "comments": 66,
+   "authors": "",
+   "extra": {
+    "hn_id": "51060978",
+    "hn_url": "https://news.ycombinator.com/item?id=51060978"
+   },
+   "score": 20.87,
+   "id": "4036a8b256dc",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+   "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+   "source_id": "techcrunch-ai",
+   "source_name": "TechCrunch AI",
+   "published": "2026-12-26T21:30:32+00:00",
+   "summary": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
+   "category": "news",
+   "weight": 1.2,
+   "points": 0,
+   "comments": 0,
+   "authors": "Anthony Ha",
+   "extra": {
+    "arxiv_id": ""
+   },
+   "score": 20.67,
+   "id": "62d52f3cbcdd",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "From Decision Models to World Models: Top 20 AI Technologies of 2026",
+   "url": "https://www.marktechpost.com/2026/12/26/top-20-ai-technologies-of-2026/",
+   "source_id": "marktechpost",
+   "source_name": "MarkTechPost",
+   "published": "2026-12-26T11:16:24+00:00",
+   "summary": "A field guide to 20 AI technologies that defined 2026, from decision models to RL environments. Each section covers how it works, the best models and tools, and where it breaks.",
+   "category": "news",
+   "weight": 0.9,
+   "points": 0,
+   "comments": 0,
+   "authors": "Asif Razzaq",
+   "extra": {
+    "arxiv_id": ""
+   },
+   "score": 12.55,
+   "id": "bdb654e36743",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  }
+ ]
+}

@@ -1,0 +1,876 @@
+{
+ "date": "2026-12-28",
+ "generated_at": "2026-12-28T12:39:22.768551+08:00",
+ "window_start": "2026-12-27T10:39:22.768551+08:00",
+ "window_end": "2026-12-28T12:39:22.768551+08:00",
+ "total_fetched": 34,
+ "total_deduped": 32,
+ "total_kept": 28,
+ "sources": [
+  {
+   "id": "hn",
+   "name": "Hacker News",
+   "status": "ok 15",
+   "count": 15
+  },
+  {
+   "id": "openai",
+   "name": "OpenAI",
+   "status": "ok 1492",
+   "count": 0
+  },
+  {
+   "id": "deepmind",
+   "name": "Google DeepMind",
+   "status": "ok 100",
+   "count": 1
+  },
+  {
+   "id": "hf-blog",
+   "name": "Hugging Face",
+   "status": "ok 100",
+   "count": 0
+  },
+  {
+   "id": "the-decoder",
+   "name": "The Decoder",
+   "status": "ok 10",
+   "count": 6
+  },
+  {
+   "id": "techcrunch-ai",
+   "name": "TechCrunch AI",
+   "status": "ok 20",
+   "count": 3
+  },
+  {
+   "id": "verge-ai",
+   "name": "The Verge AI",
+   "status": "ok 10",
+   "count": 0
+  },
+  {
+   "id": "mittr-ai",
+   "name": "MIT Tech Review",
+   "status": "ok 10",
+   "count": 0
+  },
+  {
+   "id": "wired-ai",
+   "name": "WIRED AI",
+   "status": "ok 10",
+   "count": 2
+  },
+  {
+   "id": "simonw",
+   "name": "Simon Willison",
+   "status": "ok 30",
+   "count": 3
+  },
+  {
+   "id": "marktechpost",
+   "name": "MarkTechPost",
+   "status": "ok 10",
+   "count": 4
+  },
+  {
+   "id": "nvidia",
+   "name": "NVIDIA Blog",
+   "status": "ok 18",
+   "count": 0
+  },
+  {
+   "id": "arxiv-ai",
+   "name": "arXiv cs.AI",
+   "status": "ok 0",
+   "count": 0
+  },
+  {
+   "id": "arxiv-lg",
+   "name": "arXiv cs.LG",
+   "status": "ok 0",
+   "count": 0
+  },
+  {
+   "id": "arxiv-cl",
+   "name": "arXiv cs.CL",
+   "status": "ok 0",
+   "count": 0
+  }
+ ],
+ "highlights": [
+  {
+   "title": "Anthropic trying to hide submissions on HN wrt kill authority for Claude",
+   "url": "https://news.ycombinator.com/item?id=51080871",
+   "source_id": "hn",
+   "source_name": "Hacker News",
+   "published": "2026-12-28T02:37:09+00:00",
+   "summary": "",
+   "category": "community",
+   "weight": 1.1,
+   "points": 276,
+   "comments": 76,
+   "authors": "",
+   "extra": {
+    "hn_id": "51080871",
+    "hn_url": "https://news.ycombinator.com/item?id=51080871"
+   },
+   "score": 35.98,
+   "id": "de932ddc9369",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+   "url": "https://twitter.com/addyosmani/status/2137276318526148657",
+   "source_id": "hn",
+   "source_name": "Hacker News",
+   "published": "2026-12-28T02:32:15+00:00",
+   "summary": "",
+   "category": "community",
+   "weight": 1.1,
+   "points": 437,
+   "comments": 119,
+   "authors": "",
+   "extra": {
+    "hn_id": "51080837",
+    "hn_url": "https://news.ycombinator.com/item?id=51080837"
+   },
+   "score": 35.94,
+   "id": "5fa0fe297924",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "Anthropic Employee: Claude 'Should Be Allowed to Kill in Some Circumstances'",
+   "url": "https://kotaku.com/anthropic-employee-says-that-claude-should-be-allowed-to-kill-in-some-circumstances-2001013934",
+   "source_id": "hn",
+   "source_name": "Hacker News",
+   "published": "2026-12-28T01:04:18+00:00",
+   "summary": "",
+   "category": "community",
+   "weight": 1.1,
+   "points": 145,
+   "comments": 72,
+   "authors": "",
+   "extra": {
+    "hn_id": "51080089",
+    "hn_url": "https://news.ycombinator.com/item?id=51080089",
+    "also_on": []
+   },
+   "score": 34.4,
+   "id": "ea507ce4b5c4",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "Anthropic engineer argues Claude should have conditional lethal authority",
+   "url": "https://www.zerohedge.com/ai/elite-do-not-need-be-human-anthropic-engineer-says-claude-should-be-allowed-kill-then-deletes",
+   "source_id": "hn",
+   "source_name": "Hacker News",
+   "published": "2026-12-28T00:07:54+00:00",
+   "summary": "",
+   "category": "community",
+   "weight": 1.1,
+   "points": 142,
+   "comments": 37,
+   "authors": "",
+   "extra": {
+    "hn_id": "51079731",
+    "hn_url": "https://news.ycombinator.com/item?id=51079731"
+   },
+   "score": 33.9,
+   "id": "c57f41c8e0a3",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "AI in 2050: Three obsessions and a utopia",
+   "url": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/",
+   "source_id": "hn",
+   "source_name": "Hacker News",
+   "published": "2026-12-28T00:19:36+00:00",
+   "summary": "",
+   "category": "community",
+   "weight": 1.1,
+   "points": 67,
+   "comments": 37,
+   "authors": "",
+   "extra": {
+    "hn_id": "51079804",
+    "hn_url": "https://news.ycombinator.com/item?id=51079804"
+   },
+   "score": 26.92,
+   "id": "025d11506343",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  }
+ ],
+ "sections": [
+  {
+   "key": "product",
+   "total": 6,
+   "ids": [
+    "f5ee5625b209",
+    "351bdeaa5c7f",
+    "cb3e5f4d789c",
+    "c06fc6a72fa3",
+    "39d8538a428c",
+    "e5d8b79585e1"
+   ]
+  },
+  {
+   "key": "opensource",
+   "total": 2,
+   "ids": [
+    "0f7c02b9c472",
+    "b80986430221"
+   ]
+  },
+  {
+   "key": "business",
+   "total": 1,
+   "ids": [
+    "c673afd303c3"
+   ]
+  },
+  {
+   "key": "community",
+   "total": 9,
+   "ids": [
+    "231c463fe1e8",
+    "dcfc9378b75a",
+    "e5feac8a7ce8",
+    "1cecc0041206",
+    "9286b6b1f7fa",
+    "c57f5c9efa3f",
+    "8a768fb07a5e",
+    "ba87514399e9"
+   ]
+  },
+  {
+   "key": "news",
+   "total": 9,
+   "ids": [
+    "d4f2da8d3182",
+    "9f9de356a236",
+    "8fc8d88452b1",
+    "c08c7bbd3dd5",
+    "942a4d2f3206",
+    "85bf735de1f5"
+   ]
+  }
+ ],
+ "items": [
+  {
+   "title": "Anthropic trying to hide submissions on HN wrt kill authority for Claude",
+   "url": "https://news.ycombinator.com/item?id=51080871",
+   "source_id": "hn",
+   "source_name": "Hacker News",
+   "published": "2026-12-28T02:37:09+00:00",
+   "summary": "",
+   "category": "community",
+   "weight": 1.1,
+   "points": 276,
+   "comments": 76,
+   "authors": "",
+   "extra": {
+    "hn_id": "51080871",
+    "hn_url": "https://news.ycombinator.com/item?id=51080871"
+   },
+   "score": 35.98,
+   "id": "de932ddc9369",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+   "url": "https://twitter.com/addyosmani/status/2137276318526148657",
+   "source_id": "hn",
+   "source_name": "Hacker News",
+   "published": "2026-12-28T02:32:15+00:00",
+   "summary": "",
+   "category": "community",
+   "weight": 1.1,
+   "points": 437,
+   "comments": 119,
+   "authors": "",
+   "extra": {
+    "hn_id": "51080837",
+    "hn_url": "https://news.ycombinator.com/item?id=51080837"
+   },
+   "score": 35.94,
+   "id": "5fa0fe297924",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "Anthropic Employee: Claude 'Should Be Allowed to Kill in Some Circumstances'",
+   "url": "https://kotaku.com/anthropic-employee-says-that-claude-should-be-allowed-to-kill-in-some-circumstances-2001013934",
+   "source_id": "hn",
+   "source_name": "Hacker News",
+   "published": "2026-12-28T01:04:18+00:00",
+   "summary": "",
+   "category": "community",
+   "weight": 1.1,
+   "points": 145,
+   "comments": 72,
+   "authors": "",
+   "extra": {
+    "hn_id": "51080089",
+    "hn_url": "https://news.ycombinator.com/item?id=51080089",
+    "also_on": []
+   },
+   "score": 34.4,
+   "id": "ea507ce4b5c4",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "Anthropic engineer argues Claude should have conditional lethal authority",
+   "url": "https://www.zerohedge.com/ai/elite-do-not-need-be-human-anthropic-engineer-says-claude-should-be-allowed-kill-then-deletes",
+   "source_id": "hn",
+   "source_name": "Hacker News",
+   "published": "2026-12-28T00:07:54+00:00",
+   "summary": "",
+   "category": "community",
+   "weight": 1.1,
+   "points": 142,
+   "comments": 37,
+   "authors": "",
+   "extra": {
+    "hn_id": "51079731",
+    "hn_url": "https://news.ycombinator.com/item?id=51079731"
+   },
+   "score": 33.9,
+   "id": "c57f41c8e0a3",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "AI in 2050: Three obsessions and a utopia",
+   "url": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/",
+   "source_id": "hn",
+   "source_name": "Hacker News",
+   "published": "2026-12-28T00:19:36+00:00",
+   "summary": "",
+   "category": "community",
+   "weight": 1.1,
+   "points": 67,
+   "comments": 37,
+   "authors": "",
+   "extra": {
+    "hn_id": "51079804",
+    "hn_url": "https://news.ycombinator.com/item?id=51079804"
+   },
+   "score": 26.92,
+   "id": "025d11506343",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+   "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+   "source_id": "techcrunch-ai",
+   "source_name": "TechCrunch AI",
+   "published": "2026-12-27T19:32:22+00:00",
+   "summary": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
+   "category": "product",
+   "weight": 1.2,
+   "points": 0,
+   "comments": 0,
+   "authors": "Anthony Ha",
+   "extra": {
+    "arxiv_id": ""
+   },
+   "score": 22.44,
+   "id": "f5ee5625b209",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "AI models think GPT-6.2 Astra is hilarious, humans don't",
+   "url": "https://the-decoder.com/ai-models-think-gpt-6-2-astra-is-hilarious-humans-dont/",
+   "source_id": "the-decoder",
+   "source_name": "The Decoder",
+   "published": "2026-12-27T15:09:44+00:00",
+   "summary": "In a Mercor study, GPT-6.2 Astra lost to human finalists in The New Yorker's cartoon caption contest 74 percent of the time. AI models tended to have the edge in originality and wordplay but fell short on brevity and clarity. When Claude, Gemini, and Astra did the judging, though, they often preferred AI-written captions.",
+   "category": "product",
+   "weight": 1.3,
+   "points": 0,
+   "comments": 0,
+   "authors": "Matthias Bastian",
+   "extra": {
+    "arxiv_id": ""
+   },
+   "score": 21.25,
+   "id": "351bdeaa5c7f",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "\"Poisonless Poisoning\" lets researchers plant backdoors in AI models with tiny tweaks to training prompts",
+   "url": "https://the-decoder.com/poisonless-poisoning-lets-researchers-plant-backdoors-in-ai-models-with-tiny-tweaks-to-training-prompts/",
+   "source_id": "the-decoder",
+   "source_name": "The Decoder",
+   "published": "2026-12-27T14:19:17+00:00",
+   "summary": "Researchers at Truthful AI and UC Berkeley manipulated language models like Llama-3.1 by making tiny changes to user questions without touching a single answer in the training data. Once they trained a model this way, a simple \"hey\" at the start of a prompt was enough to trigger the backdoor. Conventional content filters missed the manipulation, and even advanced AI models reviewing the data failed to catch it.",
+   "category": "product",
+   "weight": 1.3,
+   "points": 0,
+   "comments": 0,
+   "authors": "Manuel Uth",
+   "extra": {
+    "arxiv_id": ""
+   },
+   "score": 17.83,
+   "id": "cb3e5f4d789c",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "Pangram's AI detector isn't nearly as trustworthy as some people think, new testing shows",
+   "url": "https://the-decoder.com/pangrams-ai-detector-isnt-nearly-as-trustworthy-as-some-people-think-new-testing-shows/",
+   "source_id": "the-decoder",
+   "source_name": "The Decoder",
+   "published": "2026-12-27T09:50:42+00:00",
+   "summary": "In weeks of testing, XDA Developers editor Adam Conway found that Pangram rated text he dictated into Apple Voice Memos as 100 percent AI-generated, even after he edited it by hand. Meanwhile, ChatGPT text written in the style of 2001 passed for human writing. Schools, news outlets, and anyone else relying solely on Pangram (or worse, its percentage scores) to determine whether someone used AI need to rethink that approach.",
+   "category": "product",
+   "weight": 1.3,
+   "points": 0,
+   "comments": 0,
+   "authors": "Matthias Bastian",
+   "extra": {
+    "arxiv_id": ""
+   },
+   "score": 15.59,
+   "id": "c06fc6a72fa3",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "Meet Superintelligence 1: A 72.9M Reasoning Model",
+   "url": "https://www.marktechpost.com/2026/12/27/cybertofue-superintelligence-1-release/",
+   "source_id": "marktechpost",
+   "source_name": "MarkTechPost",
+   "published": "2026-12-27T10:47:20+00:00",
+   "summary": "CyberTofue has released Superintelligence 1, a 72.9M-parameter reasoning model pretrained on 20B tokens. Version 1.1.0 reports 18.95% on GSM8K and 79.40% on SciQ. We check the numbers, the training code and how it compares with small-model peers.",
+   "category": "product",
+   "weight": 0.9,
+   "points": 0,
+   "comments": 0,
+   "authors": "Michal Sutter",
+   "extra": {
+    "arxiv_id": ""
+   },
+   "score": 14.07,
+   "id": "39d8538a428c",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "It’s Official. I’m a Widget Guy Now",
+   "url": "https://www.wired.com/story/its-official-im-a-widget-guy-now-anthropic-claude/",
+   "source_id": "wired-ai",
+   "source_name": "WIRED AI",
+   "published": "2026-12-27T10:30:00+00:00",
+   "summary": "After I used Anthropic’s Claude to generate multiple personalized widgets, my smartphone feels less like a collection of apps and more like my own space.",
+   "category": "product",
+   "weight": 1.05,
+   "points": 0,
+   "comments": 0,
+   "authors": "Reece Rogers",
+   "extra": {
+    "arxiv_id": ""
+   },
+   "score": 13.42,
+   "id": "e5d8b79585e1",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "Publishing Git repos with a static site generator",
+   "url": "https://simonwillison.net/2026/Dec/27/git-repos-static/",
+   "source_id": "simonw",
+   "source_name": "Simon Willison",
+   "published": "2026-12-27T12:25:25+00:00",
+   "summary": "Publishing Git repos with a static site generator Lovely piece of work by Alex Chan, who migrated their public projects from GitHub to their own static hosting by taking advantage of Git's \" dumb protocol \", which supports serving a read-only copy of a repository using static file served over HTTP. Via Lobste.rs Tags: git , open-source",
+   "category": "opensource",
+   "weight": 1.0,
+   "points": 0,
+   "comments": 0,
+   "authors": "",
+   "extra": {
+    "arxiv_id": ""
+   },
+   "score": 13.88,
+   "id": "0f7c02b9c472",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "Best AI Code Review Tools in 2026: Cubic, Copilot, CodeRabbit, Qodo and more",
+   "url": "https://www.marktechpost.com/2026/12/26/best-ai-code-review-tools/",
+   "source_id": "marktechpost",
+   "source_name": "MarkTechPost",
+   "published": "2026-12-27T06:28:19+00:00",
+   "summary": "We ranked the 9 best AI code review tools on the same 2 independent tests. Cubic comes first, followed by GitHub Copilot and CodeRabbit, with prices, strengths and limits for each.",
+   "category": "opensource",
+   "weight": 0.9,
+   "points": 0,
+   "comments": 0,
+   "authors": "Asif Razzaq",
+   "extra": {
+    "arxiv_id": ""
+   },
+   "score": 9.91,
+   "id": "b80986430221",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "Google Deepmind rolls out new safeguards to stop Gemini from helping break encryption",
+   "url": "https://the-decoder.com/google-deepmind-rolls-out-new-safeguards-to-stop-gemini-from-helping-break-encryption/",
+   "source_id": "the-decoder",
+   "source_name": "The Decoder",
+   "published": "2026-12-27T18:35:03+00:00",
+   "summary": "Google Deepmind is rolling out new safeguards for its latest Gemini models, Carbon and Neon, and plans to update its usage policy. The company says AI is increasing the risk of attacks on widely used encryption methods. The NSA and CISA have already called for a faster shift to quantum-resistant encryption.",
+   "category": "business",
+   "weight": 1.3,
+   "points": 0,
+   "comments": 0,
+   "authors": "Matthias Bastian",
+   "extra": {
+    "arxiv_id": ""
+   },
+   "score": 24.96,
+   "id": "c673afd303c3",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "Dedicated Cryptanalysis Safeguards for Gemini",
+   "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+   "source_id": "hn",
+   "source_name": "Hacker News",
+   "published": "2026-12-27T15:01:07+00:00",
+   "summary": "",
+   "category": "community",
+   "weight": 1.1,
+   "points": 173,
+   "comments": 208,
+   "authors": "",
+   "extra": {
+    "hn_id": "51074534",
+    "hn_url": "https://news.ycombinator.com/item?id=51074534",
+    "also_on": [
+     "Google DeepMind"
+    ]
+   },
+   "score": 26.62,
+   "id": "231c463fe1e8",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "AI debt insurance cost surges to record level",
+   "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
+   "source_id": "hn",
+   "source_name": "Hacker News",
+   "published": "2026-12-27T19:28:49+00:00",
+   "summary": "",
+   "category": "community",
+   "weight": 1.1,
+   "points": 206,
+   "comments": 144,
+   "authors": "",
+   "extra": {
+    "hn_id": "51077249",
+    "hn_url": "https://news.ycombinator.com/item?id=51077249"
+   },
+   "score": 26.11,
+   "id": "dcfc9378b75a",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "US AI Compute to More Than Quintuple by 2028",
+   "url": "https://www.apollo.com/wealth/insights-news/insights/daily-spark/us-ai-compute-to-more-than-quintuple-by-2028",
+   "source_id": "hn",
+   "source_name": "Hacker News",
+   "published": "2026-12-27T21:24:28+00:00",
+   "summary": "",
+   "category": "community",
+   "weight": 1.1,
+   "points": 68,
+   "comments": 76,
+   "authors": "",
+   "extra": {
+    "hn_id": "51078365",
+    "hn_url": "https://news.ycombinator.com/item?id=51078365"
+   },
+   "score": 25.48,
+   "id": "e5feac8a7ce8",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+   "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+   "source_id": "hn",
+   "source_name": "Hacker News",
+   "published": "2026-12-27T13:29:24+00:00",
+   "summary": "",
+   "category": "community",
+   "weight": 1.1,
+   "points": 378,
+   "comments": 300,
+   "authors": "",
+   "extra": {
+    "hn_id": "51073598",
+    "hn_url": "https://news.ycombinator.com/item?id=51073598"
+   },
+   "score": 25.42,
+   "id": "1cecc0041206",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "Things AI won't do in 2027",
+   "url": "https://arnoldkling.substack.com/p/25-things-ai-wont-do-in-2027",
+   "source_id": "hn",
+   "source_name": "Hacker News",
+   "published": "2026-12-27T19:18:59+00:00",
+   "summary": "",
+   "category": "community",
+   "weight": 1.1,
+   "points": 105,
+   "comments": 97,
+   "authors": "",
+   "extra": {
+    "hn_id": "51077159",
+    "hn_url": "https://news.ycombinator.com/item?id=51077159"
+   },
+   "score": 25.06,
+   "id": "9286b6b1f7fa",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "You Had No Taste Before AI",
+   "url": "https://matthewsanabria.com/posts/you-had-no-taste-before-ai/",
+   "source_id": "hn",
+   "source_name": "Hacker News",
+   "published": "2026-12-27T19:57:12+00:00",
+   "summary": "",
+   "category": "community",
+   "weight": 1.1,
+   "points": 34,
+   "comments": 17,
+   "authors": "",
+   "extra": {
+    "hn_id": "51077529",
+    "hn_url": "https://news.ycombinator.com/item?id=51077529"
+   },
+   "score": 23.78,
+   "id": "c57f5c9efa3f",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+   "url": "https://www.nippon.com/en/articles/-/58275",
+   "source_id": "hn",
+   "source_name": "Hacker News",
+   "published": "2026-12-27T09:16:39+00:00",
+   "summary": "",
+   "category": "community",
+   "weight": 1.1,
+   "points": 534,
+   "comments": 264,
+   "authors": "",
+   "extra": {
+    "hn_id": "51072023",
+    "hn_url": "https://news.ycombinator.com/item?id=51072023"
+   },
+   "score": 21.31,
+   "id": "8a768fb07a5e",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "Full Birch and Swinnerton-Dyer Conjecture",
+   "url": "https://github.com/openai/math/tree/main/preprints/The-strong-Birch-and-Swinnerton-Dyer-conjecture-for-elliptic-curves-over-Q-December-25-2026",
+   "source_id": "hn",
+   "source_name": "Hacker News",
+   "published": "2026-12-27T10:10:21+00:00",
+   "summary": "",
+   "category": "community",
+   "weight": 1.1,
+   "points": 105,
+   "comments": 28,
+   "authors": "",
+   "extra": {
+    "hn_id": "51072320",
+    "hn_url": "https://news.ycombinator.com/item?id=51072320"
+   },
+   "score": 20.49,
+   "id": "ba87514399e9",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+   "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+   "source_id": "techcrunch-ai",
+   "source_name": "TechCrunch AI",
+   "published": "2026-12-27T22:15:00+00:00",
+   "summary": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\"",
+   "category": "news",
+   "weight": 1.2,
+   "points": 0,
+   "comments": 0,
+   "authors": "Anthony Ha",
+   "extra": {
+    "arxiv_id": ""
+   },
+   "score": 20.8,
+   "id": "d4f2da8d3182",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "OpenAI says its AI has now solved the stronger version of a Millennium Prize Problem",
+   "url": "https://the-decoder.com/openai-says-its-ai-has-now-solved-the-stronger-version-of-a-millennium-prize-problem/",
+   "source_id": "the-decoder",
+   "source_name": "The Decoder",
+   "published": "2026-12-27T10:45:24+00:00",
+   "summary": "OpenAI says its AI proved the stronger version of the Birch and Swinnerton-Dyer conjecture in just six days. Math professor Abhishek Saha says the model developed two new theories that could fill hefty books. He sees signs of \"something RSI-like,\" or recursive self-improvement, at OpenAI.",
+   "category": "news",
+   "weight": 1.3,
+   "points": 0,
+   "comments": 0,
+   "authors": "Matthias Bastian",
+   "extra": {
+    "arxiv_id": ""
+   },
+   "score": 19.05,
+   "id": "9f9de356a236",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "Asia-Pacific ends 2026 on high cyber alert",
+   "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+   "source_id": "techcrunch-ai",
+   "source_name": "TechCrunch AI",
+   "published": "2026-12-27T17:00:00+00:00",
+   "summary": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region.",
+   "category": "news",
+   "weight": 1.2,
+   "points": 0,
+   "comments": 0,
+   "authors": "Kate Park",
+   "extra": {
+    "arxiv_id": ""
+   },
+   "score": 18.17,
+   "id": "8fc8d88452b1",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "From Full-Duplex Models to Voice Computer Use: Top 12 Voice AI Technologies of 2026",
+   "url": "https://www.marktechpost.com/2026/12/27/top-12-voice-ai-technologies-of-2026/",
+   "source_id": "marktechpost",
+   "source_name": "MarkTechPost",
+   "published": "2026-12-27T21:30:22+00:00",
+   "summary": "A field guide to 12 voice AI technologies that defined 2026, from full-duplex models to deepfake detection. Each section covers how it works, the best tools and where it breaks.",
+   "category": "news",
+   "weight": 0.9,
+   "points": 0,
+   "comments": 0,
+   "authors": "Asif Razzaq",
+   "extra": {
+    "arxiv_id": ""
+   },
+   "score": 17.42,
+   "id": "c08c7bbd3dd5",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "Tencent's Hy World 3 turns text or images into editable 3D worlds",
+   "url": "https://the-decoder.com/tencents-hy-world-3-turns-text-or-images-into-editable-3d-worlds/",
+   "source_id": "the-decoder",
+   "source_name": "The Decoder",
+   "published": "2026-12-27T09:54:10+00:00",
+   "summary": "Tencent's Hy World 3 turns text or images into 3D scenes you can walk through and edit. A coding agent lets you move individual objects around. In a comparison published by Tencent, the model beat rivals from World Labs and Nvidia, but its geometry fell short of the company's own standard for usability.",
+   "category": "news",
+   "weight": 1.3,
+   "points": 0,
+   "comments": 0,
+   "authors": "Jonathan Kemper",
+   "extra": {
+    "arxiv_id": ""
+   },
+   "score": 15.62,
+   "id": "942a4d2f3206",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "Vibe Printing Is the Future of Manufacturing",
+   "url": "https://www.wired.com/story/expired-tired-wired-ai-home-manufacturing/",
+   "source_id": "wired-ai",
+   "source_name": "WIRED AI",
+   "published": "2026-12-27T11:00:00+00:00",
+   "summary": "Made in China? Not anymore. Using AI chatbots and 3D printers, a new movement spent this year making toys, props, and housewares right at home.",
+   "category": "news",
+   "weight": 1.05,
+   "points": 0,
+   "comments": 0,
+   "authors": "Paresh Dave",
+   "extra": {
+    "arxiv_id": ""
+   },
+   "score": 13.67,
+   "id": "85bf735de1f5",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  }
+ ]
+}

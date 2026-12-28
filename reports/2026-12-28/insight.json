@@ -1,0 +1,146 @@
+{
+ "model": "deepseek-chat",
+ "generated_at": "2026-12-28T04:39:30",
+ "items": {
+  "de932ddc9369": {
+   "importance": 4,
+   "outlook": "negative",
+   "note": "若属实，说明头部实验室在安全议题上选择压制社区讨论而非公开回应，会削弱其透明度信誉，并加剧开发者对平台审查的警惕。"
+  },
+  "5fa0fe297924": {
+   "importance": 4,
+   "outlook": "negative",
+   "note": "工程师自认在桌面端植入木马，无论动机如何都会重创用户信任；企业客户将更严格审查客户端权限与遥测行为。"
+  },
+  "ea507ce4b5c4": {
+   "importance": 4,
+   "outlook": "mixed",
+   "note": "把致命权限摆上台面讨论，等于承认自主代理的边界问题已无法回避；监管会借机收紧，行业需尽快给出可审计的授权框架。"
+  },
+  "c57f41c8e0a3": {
+   "importance": 3,
+   "outlook": "negative",
+   "note": "同一议题反复发酵，反映公众对AI代理获得物理行动权的深层不安；此类言论会拖累整个代理赛道的舆论环境。"
+  },
+  "025d11506343": {
+   "importance": 2,
+   "outlook": "neutral",
+   "note": "2050年远景文章属观点输出，缺少可验证依据，对当下决策参考有限，但可作为行业叙事风向的样本。"
+  },
+  "f5ee5625b209": {
+   "importance": 4,
+   "outlook": "positive",
+   "note": "主动限制模型削弱密码学的能力，是把安全边界写进产品而非事后补救；这会推动同行跟进，也让企业客户更敢部署。"
+  },
+  "351bdeaa5c7f": {
+   "importance": 3,
+   "outlook": "mixed",
+   "note": "模型在原创与双关上占优却输在简洁清晰，且模型互评存在偏好偏差；说明幽默类任务仍是短板，也暴露自动评测的盲区。"
+  },
+  "cb3e5f4d789c": {
+   "importance": 4,
+   "outlook": "negative",
+   "note": "不改答案只改提问即可植入后门，意味着常规数据清洗与答案审核失效；开源模型供应链需要新的训练数据溯源机制。"
+  },
+  "c06fc6a72fa3": {
+   "importance": 3,
+   "outlook": "negative",
+   "note": "检测器把口述文本判为100% AI生成，误判率足以摧毁其在教育、媒体场景的可信度；AI检测作为裁决工具的商业前景承压。"
+  },
+  "39d8538a428c": {
+   "importance": 2,
+   "outlook": "neutral",
+   "note": "72.9M参数模型GSM8K仅18.95%，属小模型探索性发布；价值在于公开训练代码，对主流格局影响有限。"
+  },
+  "e5d8b79585e1": {
+   "importance": 2,
+   "outlook": "positive",
+   "note": "个人化小组件是消费端落地的轻量切口，说明生成式能力正从聊天框转向系统级界面，但尚难判断留存与商业化。"
+  },
+  "0f7c02b9c472": {
+   "importance": 2,
+   "outlook": "positive",
+   "note": "用Git哑协议做静态托管，为自建代码托管提供低成本路径；对依赖GitHub的团队是去平台化思路的实用参考。"
+  },
+  "b80986430221": {
+   "importance": 3,
+   "outlook": "positive",
+   "note": "AI代码审查已进入同题横评阶段，Cubic领先Copilot与CodeRabbit，说明该赛道从功能堆叠转向实测效果竞争，中小工具仍有突围窗口。"
+  },
+  "c673afd303c3": {
+   "importance": 4,
+   "outlook": "positive",
+   "note": "头部实验室首次为密码分析设专门护栏，等于承认模型具备实质攻击能力，将推动行业把安全策略从内容合规扩展到能力滥用治理。"
+  },
+  "231c463fe1e8": {
+   "importance": 3,
+   "outlook": "neutral",
+   "note": "社区对Gemini密码分析护栏的讨论，焦点在于限制是否可被绕过，以及开源模型是否会被迫跟进同类约束，形成事实上的能力分级。"
+  },
+  "dcfc9378b75a": {
+   "importance": 4,
+   "outlook": "negative",
+   "note": "AI债务保险成本创纪录，反映资本市场开始为算力扩张的违约风险定价，融资成本上升将压缩二线厂商的扩张空间。"
+  },
+  "e5feac8a7ce8": {
+   "importance": 4,
+   "outlook": "positive",
+   "note": "美国AI算力五年增五倍以上，意味着电力、先进封装与光互连的瓶颈将比芯片本身更早显现，供应链议价权向配套环节转移。"
+  },
+  "1cecc0041206": {
+   "importance": 4,
+   "outlook": "mixed",
+   "note": "英伟达AI芯片占用全球EUV产能从1%升至6-9%，既凸显其制造依赖，也挤压其他先进制程客户，晶圆代工产能分配矛盾加剧。"
+  },
+  "9286b6b1f7fa": {
+   "importance": 2,
+   "outlook": "neutral",
+   "note": "对AI能力边界的反向预测，价值在于给过度乐观的路线图降温，提醒企业按能力上限而非演示效果规划自动化投入。"
+  },
+  "c57f5c9efa3f": {
+   "importance": 2,
+   "outlook": "mixed",
+   "note": "关于AI之前没有审美的争论，实质是内容供给过剩后人类判断力与品味成为稀缺资产，对创意行业是分化而非替代。"
+  },
+  "8a768fb07a5e": {
+   "importance": 3,
+   "outlook": "negative",
+   "note": "日本年度词指向AI导致的失业焦虑，说明就业冲击已从预测变为公共语言，将加速各国在再培训与用工政策上的政治压力。"
+  },
+  "ba87514399e9": {
+   "importance": 3,
+   "outlook": "neutral",
+   "note": "BSD猜想完整证明若成立是数论里程碑，但社区讨论仍集中在验证与形式化，AI辅助数学的可信度评估机制尚未跟上。"
+  },
+  "d4f2da8d3182": {
+   "importance": 4,
+   "outlook": "mixed",
+   "note": "特朗普以台海风险反对芯片出口法案，把出口管制与地缘安全直接绑定，短期利好本土芯片股，但政策不确定性上升。"
+  },
+  "9f9de356a236": {
+   "importance": 5,
+   "outlook": "mixed",
+   "note": "OpenAI称六天证明BSD更强版本并出现RSI迹象，若经同行验证将改写AI科研叙事，但验证缺位与安全护栏滞后是最大隐忧。"
+  },
+  "8fc8d88452b1": {
+   "importance": 4,
+   "outlook": "negative",
+   "note": "AI 辅助攻击已落到支付等关键基础设施，亚太数据泄露规模扩大，安全合规支出将被迫前置，AI 安全能力成为采购硬门槛。"
+  },
+  "c08c7bbd3dd5": {
+   "importance": 3,
+   "outlook": "positive",
+   "note": "全双工与语音操作电脑标志语音交互从问答走向执行，2027 年语音 Agent 将进入客服、车载与终端入口的正面竞争。"
+  },
+  "942a4d2f3206": {
+   "importance": 4,
+   "outlook": "positive",
+   "note": "腾讯把文本图像直接转成可编辑 3D 场景，几何质量仍不足但已压过 World Labs 与英伟达，游戏与空间内容生产链面临重写。"
+  },
+  "85bf735de1f5": {
+   "importance": 3,
+   "outlook": "mixed",
+   "note": "聊天机器人加桌面 3D 打印让家庭小批量制造可行，长尾消费品供应链被切碎；但质量与安全责任仍无标准，规模化受限。"
+  }
+ }
+}

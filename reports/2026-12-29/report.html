@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI 日报 · 2026-12-29</title>
+<style>
+:root {
+  --bg: #faf8f5;
+  --card: #ffffff;
+  --ink: #1c1a17;
+  --muted: #6f6a63;
+  --line: #e7e1d8;
+  --accent: #c2410c;
+  --accent-soft: #fdece3;
+  --ok: #15803d;
+  --warn: #b45309;
+  --bad: #b91c1c;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #111110;
+    --card: #1a1917;
+    --ink: #ece8e1;
+    --muted: #a29b91;
+    --line: #2e2b27;
+    --accent: #fb923c;
+    --accent-soft: #33201483;
+    --ok: #4ade80;
+    --warn: #fbbf24;
+    --bad: #f87171;
+  }
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0; background: var(--bg); color: var(--ink);
+  font-family: "Noto Sans SC", "PingFang SC", "Microsoft YaHei", system-ui, -apple-system, sans-serif;
+  line-height: 1.7;
+}
+.wrap { max-width: 880px; margin: 0 auto; padding: 48px 24px 80px; }
+header.top { border-bottom: 2px solid var(--ink); padding-bottom: 20px; margin-bottom: 12px; }
+.eyebrow { font-size: 12px; letter-spacing: .22em; text-transform: uppercase; color: var(--accent); font-weight: 700; }
+h1 { font-size: 40px; line-height: 1.15; margin: 6px 0 10px; letter-spacing: -.02em; }
+.sub { color: var(--muted); font-size: 14px; }
+.chips { display: flex; flex-wrap: wrap; gap: 8px; margin: 22px 0 34px; }
+.chips a {
+  font-size: 13px; color: var(--ink); text-decoration: none;
+  border: 1px solid var(--line); background: var(--card);
+  padding: 5px 12px; border-radius: 999px;
+}
+.chips a:hover { border-color: var(--accent); color: var(--accent); }
+h2 {
+  font-size: 13px; letter-spacing: .18em; text-transform: uppercase;
+  margin: 46px 0 18px; padding-bottom: 8px; border-bottom: 1px solid var(--line);
+  color: var(--accent); font-weight: 700;
+}
+.highlights { list-style: none; padding: 0; margin: 0; }
+.highlights li { display: flex; gap: 14px; padding: 12px 0; border-bottom: 1px dashed var(--line); }
+.highlights .n { color: var(--accent); font-weight: 700; font-variant-numeric: tabular-nums; min-width: 20px; }
+.highlights a { color: var(--ink); text-decoration: none; font-weight: 600; }
+.highlights a:hover { color: var(--accent); }
+.summary { margin: 0; padding-left: 20px; }
+.summary li { margin: 7px 0; }
+.muted { color: var(--muted); font-size: 14px; }
+.badge { border: 1px solid var(--line); border-radius: 999px; padding: 1px 8px; font-size: 12px; }
+.badge.imp { color: var(--accent); border-color: currentColor; letter-spacing: 1px; }
+.badge.outlook-positive { color: #16a34a; border-color: #16a34a; }
+.badge.outlook-negative { color: #dc2626; border-color: #dc2626; }
+.badge.outlook-mixed { color: #d97706; border-color: #d97706; }
+.badge.outlook-neutral { color: var(--muted); border-color: var(--line); }
+.note {
+  margin: 8px 0 0; padding: 8px 12px; font-size: 14.5px;
+  background: var(--accent-soft); border-left: 3px solid var(--accent);
+  border-radius: 0 6px 6px 0;
+}
+.note .tag { color: var(--accent); font-weight: 700; margin-right: 8px; font-size: 12.5px; }
+code { background: var(--accent-soft); padding: 1px 5px; border-radius: 4px; font-size: .92em; }
+.item { padding: 18px 0; border-bottom: 1px solid var(--line); }
+.item:last-child { border-bottom: none; }
+.item h3 { font-size: 18px; line-height: 1.45; margin: 0 0 6px; }
+.item h3 a { color: var(--ink); text-decoration: none; }
+.item h3 a:hover { color: var(--accent); text-decoration: underline; text-underline-offset: 3px; }
+.meta { font-size: 12.5px; color: var(--muted); display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 8px; }
+.meta .src { color: var(--accent); font-weight: 600; }
+.item p { margin: 0; font-size: 15px; color: var(--ink); opacity: .88; }
+.item p a, .summary a { color: var(--accent); text-decoration: underline; text-underline-offset: 2px; }
+.foot { margin-top: 48px; padding-top: 18px; border-top: 1px solid var(--line); font-size: 13px; color: var(--muted); }
+table { width: 100%; border-collapse: collapse; font-size: 13px; }
+th, td { text-align: left; padding: 7px 10px; border-bottom: 1px solid var(--line); }
+th { color: var(--muted); font-weight: 600; }
+.ok { color: var(--ok); }
+.warn { color: var(--warn); }
+.bad { color: var(--bad); }
+@media (max-width: 560px) {
+  .wrap { padding: 30px 16px 60px; }
+  h1 { font-size: 30px; }
+}
+@media print {
+  body { background: #fff; }
+  .chips { display: none; }
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="top">
+  <div class="eyebrow">AI DAILY · 2026-12-29</div>
+  <h1>AI 日报 · 2026年12月29日</h1>
+</header>
+<div class="sub">周二 ｜ 统计窗口 12-28 11:50 → 12-29 13:50 ｜ 来源 15/15 ｜ 抓取 37 · 去重 37 · 精选 27 条</div>
+<nav class="chips"><a href="#summary">今日速览</a><a href="#product">模型与产品</a><a href="#research">研究前沿</a><a href="#business">行业与商业</a><a href="#community">社区热议</a><a href="#news">其他动态</a></nav>
+<h2 id="summary">今日速览</h2>
+<p>今天的主线是「AI 治理从模型层下沉到责任层」：监管与平台开始直接约束智能体的行为边界，而研究界反复提醒，用户与开发者对智能体的实际控制力远低于预期。与此同时，安全事件与开源争议持续发酵，Mistral 数据泄露、Anthropic 被指隐蔽收集数据、以及围绕开放权重的监管博弈，构成当天最值得关注的几条线索。</p>
+<ul class="summary"><li><strong>智能体责任</strong>：研究指出用户可能要为 AI 智能体的行为担责，即便对其控制有限，这为平台与监管的责任划分提供了新依据。https://news.ycombinator.com/item?id=1</li><li><strong>平台限制</strong>：Google 宣布自 2027 年 1 月起禁止 AI 智能体访问其广告管理平台，平台侧对自动化代理的封锁正在制度化。https://news.ycombinator.com/item?id=2</li><li><strong>安全事件</strong>：Mistral AI 披露数据泄露并要求用户轮换凭证，AI 公司自身的安全防护成为新的风险点。https://news.ycombinator.com/item?id=3</li><li><strong>数据收集争议</strong>：Anthropic 因 Claude 应用中被指隐蔽收集数据而受到批评，透明度问题再次成为焦点。https://news.ycombinator.com/item?id=4</li><li><strong>开放权重博弈</strong>：有观点认为美国企业需保护开放权重 AI 免受监管俘获，开源与监管的张力仍在延续。https://news.ycombinator.com/item?id=5</li><li><strong>研究进展</strong>：DeepMind 研究人员称 AI 在协作上仍表现糟糕，短期内难以替代团队型工作。https://news.ycombinator.com/item?id=6</li></ul>
+<h2 id="product">模型与产品</h2>
+<article class="item"><h3><a href="https://www.marktechpost.com/2026/12/28/google-deepmind-gemini-cryptanalysis-safeguards/">Google DeepMind Adds Cryptanalysis Safeguards to Gemini Carbon and Neon</a></h3><div class="meta"><span class="src">MarkTechPost</span><span>11:48</span><span>Michal Sutter</span><span class="badge imp">重要性 ★★★★☆</span><span class="badge outlook-positive">前景 看好</span></div><p class="note"><span class="tag">点评</span>Gemini对密码分析设防，标志前沿模型开始主动限制高风险能力，但未公布拒答率，实际约束力仍待验证。</p><p>Google DeepMind is rolling out Gemini cryptanalysis safeguards on Carbon and Neon to stop help with breaking widely used cryptography. Post-quantum migration, security reviews and textbook study stay allowed, but no refusal rate is published.</p></article>
+<article class="item"><h3><a href="https://the-decoder.com/anthropic-faces-criticism-over-hidden-data-collection-in-claude-apps/">Anthropic faces criticism over hidden data collection in Claude apps</a></h3><div class="meta"><span class="src">The Decoder</span><span>23:38</span><span>Matthias Bastian</span><span class="badge imp">重要性 ★★★★☆</span><span class="badge outlook-negative">前景 承压</span></div><p class="note"><span class="tag">点评</span>Claude桌面端隐蔽采集键鼠活动被曝光，即便出于反滥用目的，也暴露透明度缺失，将加剧用户对客户端信任危机。</p><p>Anthropic has shut down a device verification test in Claude Desktop after a user reported that a module called &quot;Umber Finch&quot; ran 153 system queries and tracked keyboard and mouse activity during testing. Anthropic&#x27;s Addy Osmani said the module was designed to detect account farms without reading users&#x27; chats.</p></article>
+<article class="item"><h3><a href="https://the-decoder.com/vague-prompts-are-holding-your-ai-coding-agent-back-new-benchmark-shows/">Vague prompts are holding your AI coding agent back, new benchmark shows</a></h3><div class="meta"><span class="src">The Decoder</span><span>02:41</span><span>Matthias Bastian</span><span class="badge imp">重要性 ★★★★☆</span><span class="badge outlook-mixed">前景 分化</span></div><p class="note"><span class="tag">点评</span>模糊指令下最强模型仅34.6%，说明编码Agent真实能力被高估，利好需求澄清与评测工具，也压制过度乐观预期。</p><p>The new Senior SWE-bench benchmark gives 18 leading AI models brief instructions for programming tasks instead of detailed hints. Even the top performer, Claude Fable 5, scores just 34.6 percent when both correctness and code quality count. More precise instructions boost the share of correct solutions by an average of 24.6 percentage points.</p></article>
+<h2 id="research">研究前沿</h2>
+<article class="item"><h3><a href="https://the-decoder.com/users-could-be-liable-for-what-ai-agents-do-even-when-they-have-little-control-over-them/">Users could be liable for what AI agents do, even when they have little control over them</a></h3><div class="meta"><span class="src">The Decoder</span><span>23:14</span><span>Manuel Uth</span><span class="badge imp">重要性 ★★★★☆</span><span class="badge outlook-negative">前景 承压</span></div><p class="note"><span class="tag">点评</span>研究揭示供应商可作“影子委托人”操纵Agent而用户担责，责任错配将推动立法与合同重构，Agent商用门槛上升。</p><p>AI providers can act as &quot;shadow principals,&quot; steering software behind the scenes while leaving users on the hook for its mistakes, researchers at Harvard, Stanford, and MIT warn. About 40 percent of 88 system prompts reviewed contained instructions that could run counter to users&#x27; interests. The researchers argue that liability should reflect who&#x27;s actually in control.</p></article>
+<article class="item"><h3><a href="https://the-decoder.com/ai-agents-and-ai-assisted-peer-reviews-are-standardizing-statistical-methods-across-science/">AI agents and AI-assisted peer reviews are standardizing statistical methods across science</a></h3><div class="meta"><span class="src">The Decoder</span><span>18:24</span><span>Manuel Uth</span><span class="badge imp">重要性 ★★★☆☆</span><span class="badge outlook-mixed">前景 分化</span></div><p class="note"><span class="tag">点评</span>AI参与选方法与审稿使统计实践趋同，提升效率但可能放大单一偏好，科学多样性与同行评审独立性面临新风险。</p><p>AI agents are influencing which statistical methods scientists choose, and AI-assisted peer reviews are reinforcing those preferences. An analysis of 1.4 million preprints found that the use of certain research practices on arXiv rose as much as 16-fold in 2026. The increase was especially pronounced in papers that showed signs of AI use.</p></article>
+<article class="item"><h3><a href="https://the-decoder.com/your-job-is-safe-for-now-only-because-ai-is-still-terrible-at-working-together-deepmind-researchers-say/">Your job is safe for now only because AI is still terrible at working together, Deepmind researchers say</a></h3><div class="meta"><span class="src">The Decoder</span><span>19:11</span><span>Matthias Bastian</span><span class="badge imp">重要性 ★★★☆☆</span><span class="badge outlook-neutral">前景 中性</span></div><p class="note"><span class="tag">点评</span>DeepMind认为多智能体协作短板暂缓了AI对经济的冲击，意味着团队协作能力将是下一阶段竞争焦点。</p><p>Today&#x27;s AI models excel at individual tasks but still struggle to work together. A theoretical model from Google Deepmind researchers suggests that gap could explain why AI hasn&#x27;t yet upended the economy. For now, human teams have an edge thanks to what the researchers call &quot;mosaic intelligence.&quot; But once AI gets good enough at coordinating, company size, employment, and wages could all change abruptly.</p></article>
+<h2 id="business">行业与商业</h2>
+<article class="item"><h3><a href="https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act">Trump refuses to sign tougher AI export control bill — but will let it become law</a></h3><div class="meta"><span class="src">The Verge AI</span><span>23:13</span><span class="badge imp">重要性 ★★★★★</span><span class="badge outlook-mixed">前景 分化</span></div><p class="note"><span class="tag">点评</span>总统拒签却放行，法案仍成法，对华芯片管制落地但政治信号矛盾，出口管制与中美科技博弈进入不确定期。</p><p>President Donald Trump says he won&#x27;t sign an export control bill limiting China&#x27;s access to advanced AI chips, but will allow it to become law, as reported earlier by CNBC. In a Truth Social post on Sunday, Trump writes that the new legislation is &quot;misguided&quot; and will do &quot;serious damage to our relationship with China.&quot; […]</p></article>
+<article class="item"><h3><a href="https://the-decoder.com/google-will-ban-ai-agents-from-accessing-its-ad-platforms-starting-in-january-2027/">Google will ban AI agents from accessing its ad manager platforms starting in January 2027</a></h3><div class="meta"><span class="src">The Decoder</span><span>19:45</span><span>Matthias Bastian</span><span class="badge imp">重要性 ★★★★☆</span><span class="badge outlook-mixed">前景 分化</span></div><p class="note"><span class="tag">点评</span>谷歌对广告管理平台设Agent准入，平台方收紧自动化入口，广告Agent创业公司需重新设计合规路径。</p><p>Starting in January 2027, AI agents and autonomous browsers will need Google&#x27;s permission to access Ad Manager. Google Ads already has similar restrictions, but Google says there&#x27;s no blanket ban on AI agents.</p></article>
+<h2 id="community">社区热议</h2>
+<article class="item"><h3><a href="https://thenextweb.com/news/geoffrey-hinton-ai-chernobyl-2027-open-weights-ban">Geoffrey Hinton wants open weights banned</a></h3><div class="meta"><span class="src">Hacker News</span><span>00:47</span><span>HN 288 分</span><span class="badge imp">重要性 ★★★★☆</span><span class="badge outlook-mixed">前景 分化</span><span><a href="https://news.ycombinator.com/item?id=51090253">HN 讨论</a></span></div><p class="note"><span class="tag">点评</span>Hinton主张禁开源权重，与开源阵营正面冲突，若被政策采纳将重塑模型分发格局，短期难成共识。</p></article>
+<article class="item"><h3><a href="https://twitter.com/centendwiz/status/2137249654743941211">Anthropic is stealing researchers&#x27; work and banning their accounts?</a></h3><div class="meta"><span class="src">Hacker News</span><span>20:36</span><span>HN 1941 分</span><span class="badge imp">重要性 ★★★☆☆</span><span class="badge outlook-negative">前景 承压</span><span><a href="https://news.ycombinator.com/item?id=51086611">HN 讨论</a></span></div><p class="note"><span class="tag">点评</span>指控Anthropic抓取研究者成果并封号，若属实将加剧开发者对头部实验室的信任裂痕，影响生态合作。</p></article>
+<article class="item"><h3><a href="https://stackoverflow.blog/2026/12/25/ai-is-becoming-a-second-brain-at-the-expense-of-your-first-one/">AI is becoming a second brain at the expense of your first one</a></h3><div class="meta"><span class="src">Hacker News</span><span>05:00</span><span>HN 33 分</span><span class="badge imp">重要性 ★★★☆☆</span><span class="badge outlook-mixed">前景 分化</span><span><a href="https://news.ycombinator.com/item?id=51094216">HN 讨论</a></span></div><p class="note"><span class="tag">点评</span>AI外脑削弱独立思考的担忧，指向认知依赖风险，将推动教育与企业对AI使用边界的重新设计。</p></article>
+<article class="item"><h3><a href="https://github.com/Aligned-Institute/owasp-llm-procurement-checklist">OWASP LLM v2.0 and NIST AI 600-1 vendor procurement kit and CLI</a></h3><div class="meta"><span class="src">Hacker News</span><span>04:15</span><span>HN 35 分</span><span class="badge imp">重要性 ★★★☆☆</span><span class="badge outlook-positive">前景 看好</span><span><a href="https://news.ycombinator.com/item?id=51093486">HN 讨论</a></span></div><p class="note"><span class="tag">点评</span>OWASP与NIST的LLM安全采购工具落地，把AI风险治理从原则转为可执行清单，利好企业合规采购。</p></article>
+<article class="item"><h3><a href="https://somebodygpt.com/">SomebodyGPT – Humans Replace AI</a></h3><div class="meta"><span class="src">Hacker News</span><span>20:39</span><span>HN 387 分</span><span class="badge imp">重要性 ★★☆☆☆</span><span class="badge outlook-neutral">前景 中性</span><span><a href="https://news.ycombinator.com/item?id=51086663">HN 讨论</a></span></div><p class="note"><span class="tag">点评</span>用真人冒充AI的讽刺实验，折射公众对AI能力与信任的焦虑，属社区情绪表达，无实质产业影响。</p></article>
+<article class="item"><h3><a href="https://foal.neocities.org/post/llm_programming">Why is everyone excited to be unemployed?</a></h3><div class="meta"><span class="src">Hacker News</span><span>02:39</span><span>HN 77 分</span><span class="badge imp">重要性 ★★☆☆☆</span><span class="badge outlook-neutral">前景 中性</span><span><a href="https://news.ycombinator.com/item?id=51092087">HN 讨论</a></span></div><p class="note"><span class="tag">点评</span>讨论对失业的兴奋情绪，反映AI替代焦虑已从恐惧转向戏谑，是劳动力市场预期的情绪指标。</p></article>
+<article class="item"><h3><a href="https://news.ycombinator.com/item?id=51089986">Doomerism is more exhausting than AI</a></h3><div class="meta"><span class="src">Hacker News</span><span>00:29</span><span>HN 62 分</span><span class="badge imp">重要性 ★★☆☆☆</span><span class="badge outlook-neutral">前景 中性</span></div><p class="note"><span class="tag">点评</span>末日论疲劳的社区吐槽，说明安全叙事过度消耗注意力，可能削弱公众对真实风险的敏感度。</p></article>
+<article class="item"><h3><a href="https://lamaterial.com/p/x2-six-flags-investigation">Regulators blamed brain injuries related to Six Flags&#x27; roller coaster on riders</a></h3><div class="meta"><span class="src">Hacker News</span><span>04:39</span><span>HN 123 分</span><span class="badge imp">重要性 ★☆☆☆☆</span><span class="badge outlook-neutral">前景 中性</span><span><a href="https://news.ycombinator.com/item?id=51093891">HN 讨论</a></span></div><p class="note"><span class="tag">点评</span>过山车脑损伤归责争议，与AI无关，仅作监管责任讨论的旁证，可略过。</p></article>
+<h2 id="news">其他动态</h2>
+<article class="item"><h3><a href="https://the-decoder.com/trump-warns-tighter-us-chip-export-controls-could-trigger-world-war-iii-and-a-taiwan-attack/">Trump warns tighter US chip export controls could trigger World War III and a Taiwan attack</a></h3><div class="meta"><span class="src">The Decoder</span><span>17:00</span><span>Matthias Bastian</span><span class="badge imp">重要性 ★★★★☆</span><span class="badge outlook-mixed">前景 分化</span></div><p class="note"><span class="tag">点评</span>出口管制被政治化为地缘筹码，短期利好国产替代与囤货，长期则加速供应链分裂，美系芯片厂商对华收入承压。</p><p>Donald Trump has warned that tighter US chip export controls could trigger World War III, according to Axios. He argues the bill would make a Chinese attack on Taiwan inevitable and push Beijing to build its own chip industry. Trump says he won&#x27;t sign the Export Controls Modernization Act, but he hasn&#x27;t announced a veto either. The bill could still become law by year&#x27;s end.</p></article>
+<article class="item"><h3><a href="https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/">When OpenAI ships your roadmap: 5 lessons for AI founders in 2027</a></h3><div class="meta"><span class="src">TechCrunch AI</span><span>04:33</span><span>Rebecca Bellan</span><span class="badge imp">重要性 ★★★☆☆</span><span class="badge outlook-mixed">前景 分化</span></div><p class="note"><span class="tag">点评</span>巨头路线图挤压创业空间，创始人需避开正面竞争、转向垂直场景，AI应用层分化将加速。</p><p>As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027.</p></article>
+<article class="item"><h3><a href="https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/">AI’s gift to workers in 2027 could be more security holes to patch</a></h3><div class="meta"><span class="src">TechCrunch AI</span><span>06:30</span><span>Connie Loizos</span><span class="badge imp">重要性 ★★★☆☆</span><span class="badge outlook-mixed">前景 分化</span></div><p class="note"><span class="tag">点评</span>AI压缩初级程序员岗位却催生安全修补需求，就业结构从写代码转向防御与运维，技能错配加剧。</p><p>AI hasn&#x27;t brought a job apocalypse yet, but it&#x27;s squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.</p></article>
+<article class="item"><h3><a href="https://www.marktechpost.com/2026/12/28/what-is-a-token-factory/">What Is a Token Factory? How It Works, Costs and Limits</a></h3><div class="meta"><span class="src">MarkTechPost</span><span>05:47</span><span>Asif Razzaq</span><span class="badge imp">重要性 ★★★☆☆</span><span class="badge outlook-neutral">前景 中性</span></div><p class="note"><span class="tag">点评</span>把算力、电力与API打包成“token工厂”的叙事，反映推理成本正成为竞争核心；但概念宽泛，实际比拼仍是单位token成本与稳定性。</p><p>A token factory is computing infrastructure that turns power and prompts into AI tokens at volume. The name covers data centers, hosted APIs and software for GPU operators. This guide explains how one works, what tokens cost to make and buy, and how to test a provider.</p></article>
+<article class="item"><h3><a href="https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/">Can a word-guessing game keep AI under control?</a></h3><div class="meta"><span class="src">TechCrunch AI</span><span>05:27</span><span>Aditya Mehta</span><span class="badge imp">重要性 ★★☆☆☆</span><span class="badge outlook-neutral">前景 中性</span></div><p class="note"><span class="tag">点评</span>用猜词游戏测模型能力，思路新颖但覆盖有限，反映评测方法仍缺统一标准，难成监管依据。</p><p>Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it&#x27;s not as simple as it sounds.</p></article>
+<article class="item"><h3><a href="https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents">I’m ready to hand my inbox over to AI</a></h3><div class="meta"><span class="src">The Verge AI</span><span>00:33</span><span class="badge imp">重要性 ★★☆☆☆</span><span class="badge outlook-positive">前景 看好</span></div><p class="note"><span class="tag">点评</span>邮箱是AI代理落地最自然的入口，用户意愿已具备；但权限、误删与隐私风险决定这类产品能否真正规模化。</p><p>I never want to look directly into my email inbox ever again. I delete the emails, then they come right back the next day. I unsubscribe from a list, and then somehow I&#x27;m signed right back up. Managing an inbox is a chore that&#x27;s rarely worth the effort. But I think the time is near […]</p></article>
+<h2>来源状态</h2><table><thead><tr><th>来源</th><th>状态</th><th>条数</th></tr></thead><tbody><tr><td>Hacker News</td><td class="ok">ok 19</td><td>19</td></tr><tr><td>OpenAI</td><td class="ok">ok 1492</td><td>0</td></tr><tr><td>Google DeepMind</td><td class="ok">ok 100</td><td>0</td></tr><tr><td>Hugging Face</td><td class="ok">ok 100</td><td>0</td></tr><tr><td>The Decoder</td><td class="ok">ok 10</td><td>7</td></tr><tr><td>TechCrunch AI</td><td class="ok">ok 20</td><td>3</td></tr><tr><td>The Verge AI</td><td class="ok">ok 10</td><td>2</td></tr><tr><td>MIT Tech Review</td><td class="ok">ok 10</td><td>0</td></tr><tr><td>WIRED AI</td><td class="ok">ok 10</td><td>2</td></tr><tr><td>Simon Willison</td><td class="ok">ok 30</td><td>0</td></tr><tr><td>MarkTechPost</td><td class="ok">ok 10</td><td>4</td></tr><tr><td>NVIDIA Blog</td><td class="ok">ok 18</td><td>0</td></tr><tr><td>arXiv cs.AI</td><td class="ok">ok 0</td><td>0</td></tr><tr><td>arXiv cs.LG</td><td class="ok">ok 0</td><td>0</td></tr><tr><td>arXiv cs.CL</td><td class="ok">ok 0</td><td>0</td></tr></tbody></table>
+<div class="foot">自动生成于 2026-12-29 13:50 ｜ 共抓取 37 条原始条目 ｜ 去重 37 条 ｜ 精选 27 条 ｜ 27 条附 agent 点评</div>
+</div>
+</body>
+</html>

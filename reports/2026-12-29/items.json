@@ -1,0 +1,849 @@
+{
+ "date": "2026-12-29",
+ "generated_at": "2026-12-29T13:50:25.441235+08:00",
+ "window_start": "2026-12-28T11:50:25.441235+08:00",
+ "window_end": "2026-12-29T13:50:25.441235+08:00",
+ "total_fetched": 37,
+ "total_deduped": 37,
+ "total_kept": 27,
+ "sources": [
+  {
+   "id": "hn",
+   "name": "Hacker News",
+   "status": "ok 19",
+   "count": 19
+  },
+  {
+   "id": "openai",
+   "name": "OpenAI",
+   "status": "ok 1492",
+   "count": 0
+  },
+  {
+   "id": "deepmind",
+   "name": "Google DeepMind",
+   "status": "ok 100",
+   "count": 0
+  },
+  {
+   "id": "hf-blog",
+   "name": "Hugging Face",
+   "status": "ok 100",
+   "count": 0
+  },
+  {
+   "id": "the-decoder",
+   "name": "The Decoder",
+   "status": "ok 10",
+   "count": 7
+  },
+  {
+   "id": "techcrunch-ai",
+   "name": "TechCrunch AI",
+   "status": "ok 20",
+   "count": 3
+  },
+  {
+   "id": "verge-ai",
+   "name": "The Verge AI",
+   "status": "ok 10",
+   "count": 2
+  },
+  {
+   "id": "mittr-ai",
+   "name": "MIT Tech Review",
+   "status": "ok 10",
+   "count": 0
+  },
+  {
+   "id": "wired-ai",
+   "name": "WIRED AI",
+   "status": "ok 10",
+   "count": 2
+  },
+  {
+   "id": "simonw",
+   "name": "Simon Willison",
+   "status": "ok 30",
+   "count": 0
+  },
+  {
+   "id": "marktechpost",
+   "name": "MarkTechPost",
+   "status": "ok 10",
+   "count": 4
+  },
+  {
+   "id": "nvidia",
+   "name": "NVIDIA Blog",
+   "status": "ok 18",
+   "count": 0
+  },
+  {
+   "id": "arxiv-ai",
+   "name": "arXiv cs.AI",
+   "status": "ok 0",
+   "count": 0
+  },
+  {
+   "id": "arxiv-lg",
+   "name": "arXiv cs.LG",
+   "status": "ok 0",
+   "count": 0
+  },
+  {
+   "id": "arxiv-cl",
+   "name": "arXiv cs.CL",
+   "status": "ok 0",
+   "count": 0
+  }
+ ],
+ "highlights": [
+  {
+   "title": "Not One Case: How Every Single \"Rogue AI\" Incident Was Prompted to Go Rogue",
+   "url": "https://emeraldbook.org/news/dec-2526-2/",
+   "source_id": "hn",
+   "source_name": "Hacker News",
+   "published": "2026-12-29T04:13:21+00:00",
+   "summary": "",
+   "category": "community",
+   "weight": 1.1,
+   "points": 148,
+   "comments": 73,
+   "authors": "",
+   "extra": {
+    "hn_id": "51098769",
+    "hn_url": "https://news.ycombinator.com/item?id=51098769"
+   },
+   "score": 29.41,
+   "id": "c42ac70f9152",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "Fraude – Anthropic Wall of Shame",
+   "url": "https://edison-land.github.io/fraude/?lang=en",
+   "source_id": "hn",
+   "source_name": "Hacker News",
+   "published": "2026-12-28T20:39:57+00:00",
+   "summary": "",
+   "category": "community",
+   "weight": 1.1,
+   "points": 472,
+   "comments": 93,
+   "authors": "",
+   "extra": {
+    "hn_id": "51093899",
+    "hn_url": "https://news.ycombinator.com/item?id=51093899"
+   },
+   "score": 29.41,
+   "id": "fa915afbcf4a",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "The Mind of a DeepSeek Engineer",
+   "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
+   "source_id": "hn",
+   "source_name": "Hacker News",
+   "published": "2026-12-28T19:51:59+00:00",
+   "summary": "",
+   "category": "community",
+   "weight": 1.1,
+   "points": 429,
+   "comments": 227,
+   "authors": "",
+   "extra": {
+    "hn_id": "51093131",
+    "hn_url": "https://news.ycombinator.com/item?id=51093131"
+   },
+   "score": 29.01,
+   "id": "8c6859fd78ba",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "Mistral AI discloses breach, asks users to rotate credentials",
+   "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
+   "source_id": "hn",
+   "source_name": "Hacker News",
+   "published": "2026-12-28T18:06:20+00:00",
+   "summary": "",
+   "category": "community",
+   "weight": 1.1,
+   "points": 155,
+   "comments": 26,
+   "authors": "",
+   "extra": {
+    "hn_id": "51091536",
+    "hn_url": "https://news.ycombinator.com/item?id=51091536"
+   },
+   "score": 26.42,
+   "id": "3490f3b88b2d",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "American companies must protect 'open-weight' AI from regulatory capture",
+   "url": "https://fortune.com/2026/12/26/open-weight-ai-regulatory-capture-trace-act-safe-ai-act/",
+   "source_id": "hn",
+   "source_name": "Hacker News",
+   "published": "2026-12-28T23:38:45+00:00",
+   "summary": "",
+   "category": "community",
+   "weight": 1.1,
+   "points": 57,
+   "comments": 2,
+   "authors": "",
+   "extra": {
+    "hn_id": "51096430",
+    "hn_url": "https://news.ycombinator.com/item?id=51096430"
+   },
+   "score": 25.76,
+   "id": "57e2a9bdb9ce",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  }
+ ],
+ "sections": [
+  {
+   "key": "product",
+   "total": 3,
+   "ids": [
+    "ef133bad8b4c",
+    "6e62ada50017",
+    "e3bcdd15a44d"
+   ]
+  },
+  {
+   "key": "research",
+   "total": 3,
+   "ids": [
+    "f115e2911907",
+    "f95b47aaad70",
+    "95f777064e57"
+   ]
+  },
+  {
+   "key": "business",
+   "total": 2,
+   "ids": [
+    "9935ff557556",
+    "57d572d1a204"
+   ]
+  },
+  {
+   "key": "community",
+   "total": 14,
+   "ids": [
+    "c2d01fbed2de",
+    "d44ab8717334",
+    "151da8670956",
+    "f295f398da61",
+    "b87e2c6cfe7d",
+    "3fc7ffb3ee13",
+    "dbee49590f6b",
+    "65ebe8d3bf86"
+   ]
+  },
+  {
+   "key": "news",
+   "total": 10,
+   "ids": [
+    "4356c098cd3a",
+    "75bf4c651c68",
+    "bcf3239c76b1",
+    "e5fb3a1f49c6",
+    "091e4bbb745e",
+    "bcbb2d293b6e"
+   ]
+  }
+ ],
+ "items": [
+  {
+   "title": "Not One Case: How Every Single \"Rogue AI\" Incident Was Prompted to Go Rogue",
+   "url": "https://emeraldbook.org/news/dec-2526-2/",
+   "source_id": "hn",
+   "source_name": "Hacker News",
+   "published": "2026-12-29T04:13:21+00:00",
+   "summary": "",
+   "category": "community",
+   "weight": 1.1,
+   "points": 148,
+   "comments": 73,
+   "authors": "",
+   "extra": {
+    "hn_id": "51098769",
+    "hn_url": "https://news.ycombinator.com/item?id=51098769"
+   },
+   "score": 29.41,
+   "id": "c42ac70f9152",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "Fraude – Anthropic Wall of Shame",
+   "url": "https://edison-land.github.io/fraude/?lang=en",
+   "source_id": "hn",
+   "source_name": "Hacker News",
+   "published": "2026-12-28T20:39:57+00:00",
+   "summary": "",
+   "category": "community",
+   "weight": 1.1,
+   "points": 472,
+   "comments": 93,
+   "authors": "",
+   "extra": {
+    "hn_id": "51093899",
+    "hn_url": "https://news.ycombinator.com/item?id=51093899"
+   },
+   "score": 29.41,
+   "id": "fa915afbcf4a",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "The Mind of a DeepSeek Engineer",
+   "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
+   "source_id": "hn",
+   "source_name": "Hacker News",
+   "published": "2026-12-28T19:51:59+00:00",
+   "summary": "",
+   "category": "community",
+   "weight": 1.1,
+   "points": 429,
+   "comments": 227,
+   "authors": "",
+   "extra": {
+    "hn_id": "51093131",
+    "hn_url": "https://news.ycombinator.com/item?id=51093131"
+   },
+   "score": 29.01,
+   "id": "8c6859fd78ba",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "Mistral AI discloses breach, asks users to rotate credentials",
+   "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
+   "source_id": "hn",
+   "source_name": "Hacker News",
+   "published": "2026-12-28T18:06:20+00:00",
+   "summary": "",
+   "category": "community",
+   "weight": 1.1,
+   "points": 155,
+   "comments": 26,
+   "authors": "",
+   "extra": {
+    "hn_id": "51091536",
+    "hn_url": "https://news.ycombinator.com/item?id=51091536"
+   },
+   "score": 26.42,
+   "id": "3490f3b88b2d",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "American companies must protect 'open-weight' AI from regulatory capture",
+   "url": "https://fortune.com/2026/12/26/open-weight-ai-regulatory-capture-trace-act-safe-ai-act/",
+   "source_id": "hn",
+   "source_name": "Hacker News",
+   "published": "2026-12-28T23:38:45+00:00",
+   "summary": "",
+   "category": "community",
+   "weight": 1.1,
+   "points": 57,
+   "comments": 2,
+   "authors": "",
+   "extra": {
+    "hn_id": "51096430",
+    "hn_url": "https://news.ycombinator.com/item?id=51096430"
+   },
+   "score": 25.76,
+   "id": "57e2a9bdb9ce",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "Google DeepMind Adds Cryptanalysis Safeguards to Gemini Carbon and Neon",
+   "url": "https://www.marktechpost.com/2026/12/28/google-deepmind-gemini-cryptanalysis-safeguards/",
+   "source_id": "marktechpost",
+   "source_name": "MarkTechPost",
+   "published": "2026-12-29T03:48:13+00:00",
+   "summary": "Google DeepMind is rolling out Gemini cryptanalysis safeguards on Carbon and Neon to stop help with breaking widely used cryptography. Post-quantum migration, security reviews and textbook study stay allowed, but no refusal rate is published.",
+   "category": "product",
+   "weight": 0.9,
+   "points": 0,
+   "comments": 0,
+   "authors": "Michal Sutter",
+   "extra": {
+    "arxiv_id": ""
+   },
+   "score": 24.98,
+   "id": "ef133bad8b4c",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "Anthropic faces criticism over hidden data collection in Claude apps",
+   "url": "https://the-decoder.com/anthropic-faces-criticism-over-hidden-data-collection-in-claude-apps/",
+   "source_id": "the-decoder",
+   "source_name": "The Decoder",
+   "published": "2026-12-28T15:38:17+00:00",
+   "summary": "Anthropic has shut down a device verification test in Claude Desktop after a user reported that a module called \"Umber Finch\" ran 153 system queries and tracked keyboard and mouse activity during testing. Anthropic's Addy Osmani said the module was designed to detect account farms without reading users' chats.",
+   "category": "product",
+   "weight": 1.3,
+   "points": 0,
+   "comments": 0,
+   "authors": "Matthias Bastian",
+   "extra": {
+    "arxiv_id": ""
+   },
+   "score": 23.9,
+   "id": "6e62ada50017",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "Vague prompts are holding your AI coding agent back, new benchmark shows",
+   "url": "https://the-decoder.com/vague-prompts-are-holding-your-ai-coding-agent-back-new-benchmark-shows/",
+   "source_id": "the-decoder",
+   "source_name": "The Decoder",
+   "published": "2026-12-28T18:41:12+00:00",
+   "summary": "The new Senior SWE-bench benchmark gives 18 leading AI models brief instructions for programming tasks instead of detailed hints. Even the top performer, Claude Fable 5, scores just 34.6 percent when both correctness and code quality count. More precise instructions boost the share of correct solutions by an average of 24.6 percentage points.",
+   "category": "product",
+   "weight": 1.3,
+   "points": 0,
+   "comments": 0,
+   "authors": "Matthias Bastian",
+   "extra": {
+    "arxiv_id": ""
+   },
+   "score": 22.42,
+   "id": "e3bcdd15a44d",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "Users could be liable for what AI agents do, even when they have little control over them",
+   "url": "https://the-decoder.com/users-could-be-liable-for-what-ai-agents-do-even-when-they-have-little-control-over-them/",
+   "source_id": "the-decoder",
+   "source_name": "The Decoder",
+   "published": "2026-12-28T15:14:57+00:00",
+   "summary": "AI providers can act as \"shadow principals,\" steering software behind the scenes while leaving users on the hook for its mistakes, researchers at Harvard, Stanford, and MIT warn. About 40 percent of 88 system prompts reviewed contained instructions that could run counter to users' interests. The researchers argue that liability should reflect who's actually in control.",
+   "category": "research",
+   "weight": 1.3,
+   "points": 0,
+   "comments": 0,
+   "authors": "Manuel Uth",
+   "extra": {
+    "arxiv_id": ""
+   },
+   "score": 21.7,
+   "id": "f115e2911907",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "AI agents and AI-assisted peer reviews are standardizing statistical methods across science",
+   "url": "https://the-decoder.com/ai-agents-and-ai-assisted-peer-reviews-are-standardizing-statistical-methods-across-science/",
+   "source_id": "the-decoder",
+   "source_name": "The Decoder",
+   "published": "2026-12-28T10:24:36+00:00",
+   "summary": "AI agents are influencing which statistical methods scientists choose, and AI-assisted peer reviews are reinforcing those preferences. An analysis of 1.4 million preprints found that the use of certain research practices on arXiv rose as much as 16-fold in 2026. The increase was especially pronounced in papers that showed signs of AI use.",
+   "category": "research",
+   "weight": 1.3,
+   "points": 0,
+   "comments": 0,
+   "authors": "Manuel Uth",
+   "extra": {
+    "arxiv_id": ""
+   },
+   "score": 19.28,
+   "id": "f95b47aaad70",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "Your job is safe for now only because AI is still terrible at working together, Deepmind researchers say",
+   "url": "https://the-decoder.com/your-job-is-safe-for-now-only-because-ai-is-still-terrible-at-working-together-deepmind-researchers-say/",
+   "source_id": "the-decoder",
+   "source_name": "The Decoder",
+   "published": "2026-12-28T11:11:06+00:00",
+   "summary": "Today's AI models excel at individual tasks but still struggle to work together. A theoretical model from Google Deepmind researchers suggests that gap could explain why AI hasn't yet upended the economy. For now, human teams have an edge thanks to what the researchers call \"mosaic intelligence.\" But once AI gets good enough at coordinating, company size, employment, and wages could all change abruptly.",
+   "category": "research",
+   "weight": 1.3,
+   "points": 0,
+   "comments": 0,
+   "authors": "Matthias Bastian",
+   "extra": {
+    "arxiv_id": ""
+   },
+   "score": 17.67,
+   "id": "95f777064e57",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "Google will ban AI agents from accessing its ad manager platforms starting in January 2027",
+   "url": "https://the-decoder.com/google-will-ban-ai-agents-from-accessing-its-ad-platforms-starting-in-january-2027/",
+   "source_id": "the-decoder",
+   "source_name": "The Decoder",
+   "published": "2026-12-28T11:45:23+00:00",
+   "summary": "Starting in January 2027, AI agents and autonomous browsers will need Google's permission to access Ad Manager. Google Ads already has similar restrictions, but Google says there's no blanket ban on AI agents.",
+   "category": "business",
+   "weight": 1.3,
+   "points": 0,
+   "comments": 0,
+   "authors": "Matthias Bastian",
+   "extra": {
+    "arxiv_id": ""
+   },
+   "score": 19.96,
+   "id": "9935ff557556",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+   "source_id": "verge-ai",
+   "source_name": "The Verge AI",
+   "published": "2026-12-28T10:13:10-05:00",
+   "summary": "President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will allow it to become law, as reported earlier by CNBC. In a Truth Social post on Sunday, Trump writes that the new legislation is \"misguided\" and will do \"serious damage to our relationship with China.\" […]",
+   "category": "business",
+   "weight": 1.15,
+   "points": 0,
+   "comments": 0,
+   "authors": "",
+   "extra": {
+    "arxiv_id": ""
+   },
+   "score": 16.19,
+   "id": "57d572d1a204",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "SomebodyGPT – Humans Replace AI",
+   "url": "https://somebodygpt.com/",
+   "source_id": "hn",
+   "source_name": "Hacker News",
+   "published": "2026-12-28T12:39:41+00:00",
+   "summary": "",
+   "category": "community",
+   "weight": 1.1,
+   "points": 387,
+   "comments": 176,
+   "authors": "",
+   "extra": {
+    "hn_id": "51086663",
+    "hn_url": "https://news.ycombinator.com/item?id=51086663"
+   },
+   "score": 25.41,
+   "id": "c2d01fbed2de",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "Anthropic is stealing researchers' work and banning their accounts?",
+   "url": "https://twitter.com/centendwiz/status/2137249654743941211",
+   "source_id": "hn",
+   "source_name": "Hacker News",
+   "published": "2026-12-28T12:36:17+00:00",
+   "summary": "",
+   "category": "community",
+   "weight": 1.1,
+   "points": 1941,
+   "comments": 564,
+   "authors": "",
+   "extra": {
+    "hn_id": "51086611",
+    "hn_url": "https://news.ycombinator.com/item?id=51086611"
+   },
+   "score": 25.38,
+   "id": "d44ab8717334",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "Regulators blamed brain injuries related to Six Flags' roller coaster on riders",
+   "url": "https://lamaterial.com/p/x2-six-flags-investigation",
+   "source_id": "hn",
+   "source_name": "Hacker News",
+   "published": "2026-12-28T20:39:24+00:00",
+   "summary": "",
+   "category": "community",
+   "weight": 1.1,
+   "points": 123,
+   "comments": 32,
+   "authors": "",
+   "extra": {
+    "hn_id": "51093891",
+    "hn_url": "https://news.ycombinator.com/item?id=51093891"
+   },
+   "score": 25.36,
+   "id": "151da8670956",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "Geoffrey Hinton wants open weights banned",
+   "url": "https://thenextweb.com/news/geoffrey-hinton-ai-chernobyl-2027-open-weights-ban",
+   "source_id": "hn",
+   "source_name": "Hacker News",
+   "published": "2026-12-28T16:47:41+00:00",
+   "summary": "",
+   "category": "community",
+   "weight": 1.1,
+   "points": 288,
+   "comments": 368,
+   "authors": "",
+   "extra": {
+    "hn_id": "51090253",
+    "hn_url": "https://news.ycombinator.com/item?id=51090253"
+   },
+   "score": 24.48,
+   "id": "f295f398da61",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "Why is everyone excited to be unemployed?",
+   "url": "https://foal.neocities.org/post/llm_programming",
+   "source_id": "hn",
+   "source_name": "Hacker News",
+   "published": "2026-12-28T18:39:27+00:00",
+   "summary": "",
+   "category": "community",
+   "weight": 1.1,
+   "points": 77,
+   "comments": 99,
+   "authors": "",
+   "extra": {
+    "hn_id": "51092087",
+    "hn_url": "https://news.ycombinator.com/item?id=51092087"
+   },
+   "score": 23.69,
+   "id": "b87e2c6cfe7d",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "AI is becoming a second brain at the expense of your first one",
+   "url": "https://stackoverflow.blog/2026/12/25/ai-is-becoming-a-second-brain-at-the-expense-of-your-first-one/",
+   "source_id": "hn",
+   "source_name": "Hacker News",
+   "published": "2026-12-28T21:00:54+00:00",
+   "summary": "",
+   "category": "community",
+   "weight": 1.1,
+   "points": 33,
+   "comments": 12,
+   "authors": "",
+   "extra": {
+    "hn_id": "51094216",
+    "hn_url": "https://news.ycombinator.com/item?id=51094216"
+   },
+   "score": 23.67,
+   "id": "3fc7ffb3ee13",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "OWASP LLM v2.0 and NIST AI 600-1 vendor procurement kit and CLI",
+   "url": "https://github.com/Aligned-Institute/owasp-llm-procurement-checklist",
+   "source_id": "hn",
+   "source_name": "Hacker News",
+   "published": "2026-12-28T20:15:36+00:00",
+   "summary": "",
+   "category": "community",
+   "weight": 1.1,
+   "points": 35,
+   "comments": 1,
+   "authors": "",
+   "extra": {
+    "hn_id": "51093486",
+    "hn_url": "https://news.ycombinator.com/item?id=51093486"
+   },
+   "score": 23.38,
+   "id": "dbee49590f6b",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "Doomerism is more exhausting than AI",
+   "url": "https://news.ycombinator.com/item?id=51089986",
+   "source_id": "hn",
+   "source_name": "Hacker News",
+   "published": "2026-12-28T16:29:37+00:00",
+   "summary": "",
+   "category": "community",
+   "weight": 1.1,
+   "points": 62,
+   "comments": 43,
+   "authors": "",
+   "extra": {
+    "hn_id": "51089986",
+    "hn_url": "https://news.ycombinator.com/item?id=51089986"
+   },
+   "score": 22.3,
+   "id": "65ebe8d3bf86",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+   "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+   "source_id": "techcrunch-ai",
+   "source_name": "TechCrunch AI",
+   "published": "2026-12-28T20:33:01+00:00",
+   "summary": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027.",
+   "category": "news",
+   "weight": 1.2,
+   "points": 0,
+   "comments": 0,
+   "authors": "Rebecca Bellan",
+   "extra": {
+    "arxiv_id": ""
+   },
+   "score": 22.35,
+   "id": "4356c098cd3a",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "AI’s gift to workers in 2027 could be more security holes to patch",
+   "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+   "source_id": "techcrunch-ai",
+   "source_name": "TechCrunch AI",
+   "published": "2026-12-28T22:30:28+00:00",
+   "summary": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
+   "category": "news",
+   "weight": 1.2,
+   "points": 0,
+   "comments": 0,
+   "authors": "Connie Loizos",
+   "extra": {
+    "arxiv_id": ""
+   },
+   "score": 20.33,
+   "id": "75bf4c651c68",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "Can a word-guessing game keep AI under control?",
+   "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+   "source_id": "techcrunch-ai",
+   "source_name": "TechCrunch AI",
+   "published": "2026-12-28T21:27:00+00:00",
+   "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
+   "category": "news",
+   "weight": 1.2,
+   "points": 0,
+   "comments": 0,
+   "authors": "Aditya Mehta",
+   "extra": {
+    "arxiv_id": ""
+   },
+   "score": 19.8,
+   "id": "bcf3239c76b1",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "What Is a Token Factory? How It Works, Costs and Limits",
+   "url": "https://www.marktechpost.com/2026/12/28/what-is-a-token-factory/",
+   "source_id": "marktechpost",
+   "source_name": "MarkTechPost",
+   "published": "2026-12-28T21:47:17+00:00",
+   "summary": "A token factory is computing infrastructure that turns power and prompts into AI tokens at volume. The name covers data centers, hosted APIs and software for GPU operators. This guide explains how one works, what tokens cost to make and buy, and how to test a provider.",
+   "category": "news",
+   "weight": 0.9,
+   "points": 0,
+   "comments": 0,
+   "authors": "Asif Razzaq",
+   "extra": {
+    "arxiv_id": ""
+   },
+   "score": 16.97,
+   "id": "e5fb3a1f49c6",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "I’m ready to hand my inbox over to AI",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
+   "source_id": "verge-ai",
+   "source_name": "The Verge AI",
+   "published": "2026-12-28T11:33:04-05:00",
+   "summary": "I never want to look directly into my email inbox ever again. I delete the emails, then they come right back the next day. I unsubscribe from a list, and then somehow I'm signed right back up. Managing an inbox is a chore that's rarely worth the effort. But I think the time is near […]",
+   "category": "news",
+   "weight": 1.15,
+   "points": 0,
+   "comments": 0,
+   "authors": "",
+   "extra": {
+    "arxiv_id": ""
+   },
+   "score": 16.86,
+   "id": "091e4bbb745e",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "Trump warns tighter US chip export controls could trigger World War III and a Taiwan attack",
+   "url": "https://the-decoder.com/trump-warns-tighter-us-chip-export-controls-could-trigger-world-war-iii-and-a-taiwan-attack/",
+   "source_id": "the-decoder",
+   "source_name": "The Decoder",
+   "published": "2026-12-28T09:00:37+00:00",
+   "summary": "Donald Trump has warned that tighter US chip export controls could trigger World War III, according to Axios. He argues the bill would make a Chinese attack on Taiwan inevitable and push Beijing to build its own chip industry. Trump says he won't sign the Export Controls Modernization Act, but he hasn't announced a veto either. The bill could still become law by year's end.",
+   "category": "news",
+   "weight": 1.3,
+   "points": 0,
+   "comments": 0,
+   "authors": "Matthias Bastian",
+   "extra": {
+    "arxiv_id": ""
+   },
+   "score": 14.58,
+   "id": "bcbb2d293b6e",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  }
+ ]
+}

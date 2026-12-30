@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI 日报 · 2026-12-30</title>
+<style>
+:root {
+  --bg: #faf8f5;
+  --card: #ffffff;
+  --ink: #1c1a17;
+  --muted: #6f6a63;
+  --line: #e7e1d8;
+  --accent: #c2410c;
+  --accent-soft: #fdece3;
+  --ok: #15803d;
+  --warn: #b45309;
+  --bad: #b91c1c;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #111110;
+    --card: #1a1917;
+    --ink: #ece8e1;
+    --muted: #a29b91;
+    --line: #2e2b27;
+    --accent: #fb923c;
+    --accent-soft: #33201483;
+    --ok: #4ade80;
+    --warn: #fbbf24;
+    --bad: #f87171;
+  }
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0; background: var(--bg); color: var(--ink);
+  font-family: "Noto Sans SC", "PingFang SC", "Microsoft YaHei", system-ui, -apple-system, sans-serif;
+  line-height: 1.7;
+}
+.wrap { max-width: 880px; margin: 0 auto; padding: 48px 24px 80px; }
+header.top { border-bottom: 2px solid var(--ink); padding-bottom: 20px; margin-bottom: 12px; }
+.eyebrow { font-size: 12px; letter-spacing: .22em; text-transform: uppercase; color: var(--accent); font-weight: 700; }
+h1 { font-size: 40px; line-height: 1.15; margin: 6px 0 10px; letter-spacing: -.02em; }
+.sub { color: var(--muted); font-size: 14px; }
+.chips { display: flex; flex-wrap: wrap; gap: 8px; margin: 22px 0 34px; }
+.chips a {
+  font-size: 13px; color: var(--ink); text-decoration: none;
+  border: 1px solid var(--line); background: var(--card);
+  padding: 5px 12px; border-radius: 999px;
+}
+.chips a:hover { border-color: var(--accent); color: var(--accent); }
+h2 {
+  font-size: 13px; letter-spacing: .18em; text-transform: uppercase;
+  margin: 46px 0 18px; padding-bottom: 8px; border-bottom: 1px solid var(--line);
+  color: var(--accent); font-weight: 700;
+}
+.highlights { list-style: none; padding: 0; margin: 0; }
+.highlights li { display: flex; gap: 14px; padding: 12px 0; border-bottom: 1px dashed var(--line); }
+.highlights .n { color: var(--accent); font-weight: 700; font-variant-numeric: tabular-nums; min-width: 20px; }
+.highlights a { color: var(--ink); text-decoration: none; font-weight: 600; }
+.highlights a:hover { color: var(--accent); }
+.summary { margin: 0; padding-left: 20px; }
+.summary li { margin: 7px 0; }
+.muted { color: var(--muted); font-size: 14px; }
+.badge { border: 1px solid var(--line); border-radius: 999px; padding: 1px 8px; font-size: 12px; }
+.badge.imp { color: var(--accent); border-color: currentColor; letter-spacing: 1px; }
+.badge.outlook-positive { color: #16a34a; border-color: #16a34a; }
+.badge.outlook-negative { color: #dc2626; border-color: #dc2626; }
+.badge.outlook-mixed { color: #d97706; border-color: #d97706; }
+.badge.outlook-neutral { color: var(--muted); border-color: var(--line); }
+.note {
+  margin: 8px 0 0; padding: 8px 12px; font-size: 14.5px;
+  background: var(--accent-soft); border-left: 3px solid var(--accent);
+  border-radius: 0 6px 6px 0;
+}
+.note .tag { color: var(--accent); font-weight: 700; margin-right: 8px; font-size: 12.5px; }
+code { background: var(--accent-soft); padding: 1px 5px; border-radius: 4px; font-size: .92em; }
+.item { padding: 18px 0; border-bottom: 1px solid var(--line); }
+.item:last-child { border-bottom: none; }
+.item h3 { font-size: 18px; line-height: 1.45; margin: 0 0 6px; }
+.item h3 a { color: var(--ink); text-decoration: none; }
+.item h3 a:hover { color: var(--accent); text-decoration: underline; text-underline-offset: 3px; }
+.meta { font-size: 12.5px; color: var(--muted); display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 8px; }
+.meta .src { color: var(--accent); font-weight: 600; }
+.item p { margin: 0; font-size: 15px; color: var(--ink); opacity: .88; }
+.item p a, .summary a { color: var(--accent); text-decoration: underline; text-underline-offset: 2px; }
+.foot { margin-top: 48px; padding-top: 18px; border-top: 1px solid var(--line); font-size: 13px; color: var(--muted); }
+table { width: 100%; border-collapse: collapse; font-size: 13px; }
+th, td { text-align: left; padding: 7px 10px; border-bottom: 1px solid var(--line); }
+th { color: var(--muted); font-weight: 600; }
+.ok { color: var(--ok); }
+.warn { color: var(--warn); }
+.bad { color: var(--bad); }
+@media (max-width: 560px) {
+  .wrap { padding: 30px 16px 60px; }
+  h1 { font-size: 30px; }
+}
+@media print {
+  body { background: #fff; }
+  .chips { display: none; }
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="top">
+  <div class="eyebrow">AI DAILY · 2026-12-30</div>
+  <h1>AI 日报 · 2026年12月30日</h1>
+</header>
+<div class="sub">周三 ｜ 统计窗口 12-29 10:50 → 12-30 12:50 ｜ 来源 15/15 ｜ 抓取 44 · 去重 41 · 精选 31 条</div>
+<nav class="chips"><a href="#summary">今日速览</a><a href="#product">模型与产品</a><a href="#research">研究前沿</a><a href="#opensource">开源与工具</a><a href="#business">行业与商业</a><a href="#community">社区热议</a><a href="#news">其他动态</a></nav>
+<h2 id="summary">今日速览</h2>
+<p>今日主线是 Anthropic 的信任危机：社区集中质疑其设备扫描、指纹识别与安全审查机制，公司已就秘密收集用户设备数据道歉并称正在删除。与此同时，行业叙事正从模型能力转向成本与商业结构——AI 使用成本下降、建设成本上升，OpenAI 在 IPO 前优先保收入而非用户增长。研究侧则出现 AI 参与数学证明与 AI 自查代码安全等值得关注的信号。</p>
+<ul class="summary"><li><strong>Anthropic 隐私风波</strong>：Anthropic 就秘密收集 Claude 用户设备数据道歉，并表示正在删除相关数据，此前该功能被指静默扫描设备。</li><li><strong>社区质疑 Anthropic</strong>：Hacker News 集中讨论 Anthropic 的商业模式与伦理问题，包括被指使用科学家研究却封锁其工作。</li><li><strong>AI 成本与商业</strong>：分析认为 2027 年 AI 使用会更便宜、建设会更贵；OpenAI 在 IPO 前将收入与效率置于用户增长之上。</li><li><strong>研究前沿</strong>：有报道称 AI 可能已证明“数学大统一理论”的一部分；亚马逊健康 AI 则指出自身代码中的潜在安全缺陷。</li><li><strong>产品与工具</strong>：Telegram 发布 34 MB 的 TinyASR 语音识别模型；微软测试显示解雇 AI 编码代理的“老板”后，代理工作更高效、更便宜。</li><li><strong>行业监管</strong>：美国国会针对大型科技公司的立法计划受到关注，AI 监管仍是政策焦点。</li></ul>
+<h2 id="product">模型与产品</h2>
+<article class="item"><h3><a href="https://the-decoder.com/anthropic-apologizes-for-secretly-collecting-claude-users-device-data-and-says-its-deleting-it/">Anthropic apologizes for secretly collecting Claude users&#x27; device data and says it&#x27;s deleting it</a></h3><div class="meta"><span class="src">The Decoder</span><span>22:02</span><span>Matthias Bastian</span><span class="badge imp">重要性 ★★★★☆</span><span class="badge outlook-mixed">前景 分化</span></div><p class="note"><span class="tag">点评</span>道歉加删数据能止血，但“Umber Finch”式隐蔽测试说明内部流程失控；企业客户会要求更明确的端侧数据采集披露与审计权。</p><p>After a backlash over a hidden testing module called &quot;Umber Finch,&quot; Anthropic is deleting the data it collected. The company says the code it quietly added to Claude Desktop to test a fraud prevention measure affected fewer than 10 percent of personal accounts. Anthropic is promising stricter internal reviews as it tries to win back users&#x27; trust.</p></article>
+<article class="item"><h3><a href="https://the-decoder.com/hacker-steals-code-from-two-of-googles-gemini-ai-models/">Hacker steals code from two of Google&#x27;s Gemini AI models</a></h3><div class="meta"><span class="src">The Decoder</span><span>01:35</span><span>Matthias Bastian</span><span class="badge imp">重要性 ★★★★☆</span><span class="badge outlook-negative">前景 承压</span></div><p class="note"><span class="tag">点评</span>员工凭证被利用攻入测试环境，暴露模型公司内部权限管理薄弱；未泄露用户数据是侥幸，前沿模型代码已成高价值攻击目标。</p><p>Google says an attacker exploited a vulnerability involving an employee&#x27;s credentials to break into a testing environment on December 24 and 25, 2026, and steal code from Gemini 4 Hydrogen and Gemini 4 Carbon. The company found no signs that the attacker accessed user data. With other AI companies facing similar threats, Google is calling on the industry to work together to fend off attacks.</p></article>
+<article class="item"><h3><a href="https://the-decoder.com/ai-coding-agents-work-better-and-cheaper-when-you-fire-their-boss-microsoft-tests-suggest/">AI coding agents work better and cheaper when you fire their boss, Microsoft tests suggest</a></h3><div class="meta"><span class="src">The Decoder</span><span>18:16</span><span>Jonathan Kemper</span><span class="badge imp">重要性 ★★★★☆</span><span class="badge outlook-positive">前景 看好</span></div><p class="note"><span class="tag">点评</span>去中心化招募队友的SMAT在通过率与成本上双优，说明多智能体编排比堆模型更关键，将推动编码代理从固定流水线转向动态组队。</p><p>Microsoft researchers let AI agents code without a boss. With an approach called SMAT, any agent can recruit a teammate as soon as it spots a gap. Using GPT-6.2 Sol, the flexible teams passed an average of 73 percent of tests, compared with 64 percent for fixed teams, and cost just over 40 percent less. Whether agent teams are worth using in the first place is still up for debate.</p></article>
+<article class="item"><h3><a href="https://www.marktechpost.com/2026/12/29/telegram-tinyasr-apache-2-on-device-speech-recognition/">Telegram Releases TinyASR, a 34 MB Speech Recognition Model</a></h3><div class="meta"><span class="src">MarkTechPost</span><span>06:26</span><span>Asif Razzaq</span><span class="badge imp">重要性 ★★★☆☆</span><span class="badge outlook-positive">前景 看好</span></div><p class="note"><span class="tag">点评</span>34MB覆盖75语种且转Apache 2.0，降低端侧语音落地门槛；但英语仍落后Apple，商业价值更多在长尾语种与隐私敏感场景。</p><p>Telegram has moved TinyASR, its on-device speech recognition library, from GPL-3.0 to Apache 2.0. It covers 75 languages in 30 to 38 MiB packs, but Apple Speech still leads in English.</p></article>
+<article class="item"><h3><a href="https://the-decoder.com/openais-codex-cloud-brings-live-previews-of-iphone-and-ipad-apps-to-your-browser/">OpenAI&#x27;s Codex Cloud brings live previews of iPhone and iPad apps to your browser</a></h3><div class="meta"><span class="src">The Decoder</span><span>17:35</span><span>Matthias Bastian</span><span class="badge imp">重要性 ★★★☆☆</span><span class="badge outlook-positive">前景 看好</span></div><p class="note"><span class="tag">点评</span>浏览器内预览iOS应用省去Xcode环境，降低移动开发门槛；但安装仍需Mac，短期是体验补强而非替代本地工具链。</p><p>You can now develop and test iPhone and iPad apps in your browser with Codex Cloud. Interactive previews work on desktop and iPhone with ChatGPT Plus, Pro, and Business, no Xcode setup required. There&#x27;s no preview for Android or Apple Watch apps, and you&#x27;ll still need a Mac with Xcode to install your app.</p></article>
+<h2 id="research">研究前沿</h2>
+<article class="item"><h3><a href="https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording">Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work</a></h3><div class="meta"><span class="src">The Verge AI</span><span>07:02</span><span class="badge imp">重要性 ★★★☆☆</span><span class="badge outlook-mixed">前景 分化</span></div><p class="note"><span class="tag">点评</span>Meta AI负责人公开贬低人类并预言后AI社会，虽属私下言论，却会强化公众对AI精英的抵触，给监管与舆论施压提供口实。</p><p>Alexandr Wang, Meta&#x27;s 29-year-old AI chief, told a room of startup founders at a private event this year that the AI his company and others are developing would &quot;obviously&quot; outrun their capabilities at some point, reports The New York Times. In a recording obtained by the paper, he said, &quot;We&#x27;re such retards. Humans are so […]</p></article>
+<article class="item"><h3><a href="https://the-decoder.com/amazons-health-ai-points-out-potential-security-flaws-in-its-own-code/">Amazon&#x27;s Health AI points out potential security flaws in its own code</a></h3><div class="meta"><span class="src">The Decoder</span><span>18:01</span><span>Matthias Bastian</span><span class="badge imp">重要性 ★★★☆☆</span><span class="badge outlook-mixed">前景 分化</span></div><p class="note"><span class="tag">点评</span>用自然语言诱导健康助手自曝代码风险，验证了提示注入对医疗AI的现实威胁；亚马逊淡化风险，但患者数据安全需独立审计。</p><p>Rein Security says it used plain English to get Amazon&#x27;s health assistant to describe its code and flag a potential risk to patient data. Amazon says the researchers overstated the danger.</p></article>
+<h2 id="opensource">开源与工具</h2>
+<article class="item"><h3><a href="https://the-decoder.com/someone-may-have-proved-part-of-the-grand-unified-theory-of-mathematics-with-ai/">Someone may have proved part of the &quot;grand unified theory of mathematics&quot; with AI</a></h3><div class="meta"><span class="src">The Decoder</span><span>03:06</span><span>Matthias Bastian</span><span class="badge imp">重要性 ★★★★☆</span><span class="badge outlook-mixed">前景 分化</span></div><p class="note"><span class="tag">点评</span>若属实，AI 首次触及朗兰兹纲领这类纯数学核心问题，但匿名、无同行评审，可信度存疑，短期更像信号而非成果。</p><p>An anonymous author has posted a proposed AI-assisted proof of part of the Langlands program on GitHub. It spans 18 million lines of code and nearly 100 gigabytes of data. Some suspect Anthropic mathematician Levent Alpöge is behind it.</p></article>
+<h2 id="business">行业与商业</h2>
+<article class="item"><h3><a href="https://the-decoder.com/openai-prioritizes-revenue-and-efficiency-over-user-growth-ahead-of-its-planned-ipo/">OpenAI prioritizes revenue and efficiency over user growth ahead of its planned IPO</a></h3><div class="meta"><span class="src">The Decoder</span><span>19:00</span><span>Matthias Bastian</span><span class="badge imp">重要性 ★★★★☆</span><span class="badge outlook-mixed">前景 分化</span></div><p class="note"><span class="tag">点评</span>转向收入与算力效率，说明增长叙事让位于盈利证明；1.25 万亿美元估值缺乏投资者认同，IPO 定价压力不小。</p><p>OpenAI is telling employees to prioritize revenue over user growth as it targets an IPO in the first half of 2027, according to the Financial Times. President Greg Brockman is urging staff to use computing power more efficiently, while most investors are balking at the company&#x27;s $1.25 trillion target valuation. Like rival Anthropic, OpenAI is under pressure to show how much more it can grow.</p></article>
+<article class="item"><h3><a href="https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/">Nvidia’s biggest startup bets since 2023, from AI labs to robots</a></h3><div class="meta"><span class="src">TechCrunch AI</span><span>00:05</span><span>Amanda Silberling, Marina Temkin</span><span class="badge imp">重要性 ★★★☆☆</span><span class="badge outlook-positive">前景 看好</span></div><p class="note"><span class="tag">点评</span>英伟达用资本锁定算力下游，从卖铲人变成生态股东，既分散芯片周期风险，也加深对 AI 应用层的控制力。</p><p>Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant&#x27;s largest investments.</p></article>
+<article class="item"><h3><a href="https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/">AI will get cheaper to use, and pricier to build, in 2027</a></h3><div class="meta"><span class="src">TechCrunch AI</span><span>23:45</span><span>Rebecca Bellan</span><span class="badge imp">重要性 ★★★☆☆</span><span class="badge outlook-mixed">前景 分化</span></div><p class="note"><span class="tag">点评</span>推理成本下降利好应用层，但基础设施整合与前沿实验室定价权削弱，意味着价值将从模型层向应用和算力层转移。</p><p>AI investors and founders predict cheaper intelligence, infrastructure consolidation, and pressure on frontier labs’ pricing power in 2027, reshaping how AI companies compete and where investors place their next bets.</p></article>
+<article class="item"><h3><a href="https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers">A guide to Congress’ big plans for Big Tech</a></h3><div class="meta"><span class="src">The Verge AI</span><span>22:17</span><span class="badge imp">重要性 ★★★☆☆</span><span class="badge outlook-neutral">前景 中性</span></div><p class="note"><span class="tag">点评</span>中期选举把数据中心与 AI 问责变成政治议题，民主党掌权后监管落地节奏加快，合规成本将成头部公司新变量。</p><p>Democrats talked a big game in the 2026 midterm elections about Big Tech and AI regulation. Come January 3rd, they&#x27;ll get a chance to put those plans into action. The election was dominated by messaging about accountability and affordability, some of which was connected to fears about AI data centers raising energy rates and tech […]</p></article>
+<h2 id="community">社区热议</h2>
+<article class="item"><h3><a href="https://web.archive.org/web/20261215104839/https://www.anthropic.com/legal/privacy">Anthropic ignores training opt-out if your account is flagged for safety review</a></h3><div class="meta"><span class="src">Hacker News</span><span>00:08</span><span>HN 98 分</span><span class="badge imp">重要性 ★★★★☆</span><span class="badge outlook-negative">前景 承压</span><span><a href="https://news.ycombinator.com/item?id=51105698">HN 讨论</a></span></div><p class="note"><span class="tag">点评</span>安全审查可绕过训练退出选项，直接冲击企业客户的数据合规预期，Anthropic 的隐私承诺需要更透明的边界说明。</p></article>
+<article class="item"><h3><a href="https://soullessmusic.com/articles/biggest-ai-artists-december-2026">AI artist crash: Spotify biggest AI acts lost 68% of their listeners in 6 months</a></h3><div class="meta"><span class="src">Hacker News</span><span>10:47</span><span>HN 50 分</span><span class="badge imp">重要性 ★★★☆☆</span><span class="badge outlook-negative">前景 承压</span><span><a href="https://news.ycombinator.com/item?id=51113632">HN 讨论</a></span></div><p class="note"><span class="tag">点评</span>AI 音乐流量半年腰斩，说明纯生成内容缺乏粉丝黏性，平台推荐红利退潮后，AI 艺人难独立支撑长期收听。</p></article>
+<article class="item"><h3><a href="https://garymarcus.substack.com/p/anthropic-has-lost-the-plot">Anthropic has lost the plot</a></h3><div class="meta"><span class="src">Hacker News</span><span>18:49</span><span>HN 192 分</span><span class="badge imp">重要性 ★★★☆☆</span><span class="badge outlook-negative">前景 承压</span><span><a href="https://news.ycombinator.com/item?id=51101800">HN 讨论</a></span></div><p class="note"><span class="tag">点评</span>社区情绪从技术崇拜转向质疑公司治理，叠加训练退出与拒答争议，Anthropic 的品牌溢价正被安全叙事反噬。</p></article>
+<article class="item"><h3><a href="https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/">Unauthorized exfiltration from a testing environment</a></h3><div class="meta"><span class="src">Hacker News</span><span>22:16</span><span>HN 1588 分</span><span class="badge imp">重要性 ★★★☆☆</span><span class="badge outlook-negative">前景 承压</span><span><a href="https://news.ycombinator.com/item?id=51104011">HN 讨论</a></span></div><p class="note"><span class="tag">点评</span>测试环境数据被未授权外泄，暴露AI开发链路中沙箱与权限隔离的薄弱环节，企业需重新审视测试数据的敏感度分级。</p></article>
+<article class="item"><h3><a href="https://news.ycombinator.com/item?id=51109643">AI Dominates Hacker News: All Top Stories Are AI-Related, 6 About Anthropic</a></h3><div class="meta"><span class="src">Hacker News</span><span>04:40</span><span>HN 56 分</span><span class="badge imp">重要性 ★★☆☆☆</span><span class="badge outlook-neutral">前景 中性</span></div><p class="note"><span class="tag">点评</span>HN 首页被 AI 与 Anthropic 刷屏，反映开发者注意力高度集中，也说明社区讨论已从技术细节转向公司行为与争议。</p></article>
+<article class="item"><h3><a href="https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/">Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong</a></h3><div class="meta"><span class="src">Hacker News</span><span>00:35</span><span>HN 43 分</span><span class="badge imp">重要性 ★★☆☆☆</span><span class="badge outlook-neutral">前景 中性</span><span><a href="https://news.ycombinator.com/item?id=51106096">HN 讨论</a></span></div><p class="note"><span class="tag">点评</span>安全老兵谈 AI 代理的失效模式，提醒行业在部署自主代理前先做威胁建模，蜜罐与最小权限仍是有效防线。</p></article>
+<article class="item"><h3><a href="https://claude.ai/share/ea7650b0-06db-4957-8d22-c571a39f8829">Opus 5.6 refuses to write Umber Finch</a></h3><div class="meta"><span class="src">Hacker News</span><span>04:34</span><span>HN 85 分</span><span class="badge imp">重要性 ★★☆☆☆</span><span class="badge outlook-neutral">前景 中性</span><span><a href="https://news.ycombinator.com/item?id=51109563">HN 讨论</a></span></div><p class="note"><span class="tag">点评</span>模型对特定字符串的拒答暴露对齐规则的脆弱与不可解释，这类个案会持续消耗用户对安全过滤机制的信任。</p></article>
+<article class="item"><h3><a href="https://github.com/colombo-77/trapman">Show HN: Trapman – Endless honeypot maze for AI attack agents like ARTEX</a></h3><div class="meta"><span class="src">Hacker News</span><span>19:30</span><span>HN 85 分</span><span class="badge imp">重要性 ★★☆☆☆</span><span class="badge outlook-positive">前景 看好</span><span><a href="https://news.ycombinator.com/item?id=51102137">HN 讨论</a></span></div><p class="note"><span class="tag">点评</span>用蜜罐迷宫消耗攻击型 AI 代理，是防御方把对抗成本转嫁给攻击者的务实思路，适合作为代理安全测试基础设施。</p></article>
+<h2 id="news">其他动态</h2>
+<article class="item"><h3><a href="https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/">Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture</a></h3><div class="meta"><span class="src">TechCrunch AI</span><span>08:02</span><span>Connie Loizos</span><span class="badge imp">重要性 ★★★☆☆</span><span class="badge outlook-mixed">前景 分化</span></div><p class="note"><span class="tag">点评</span>Meta对外叙事与内部判断出现落差，反映头部实验室在资本压力下对AI前景的公开表态与真实预期分化，信任成本上升。</p><p>If you think anything is private anymore, ask Alexandr Wang how his day is going.</p></article>
+<article class="item"><h3><a href="https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/">XPeng CEO says humanoid robots could become more profitable than its cars</a></h3><div class="meta"><span class="src">TechCrunch AI</span><span>04:15</span><span>Kate Park</span><span class="badge imp">重要性 ★★★☆☆</span><span class="badge outlook-mixed">前景 分化</span></div><p class="note"><span class="tag">点评</span>车企押注人形机器人盈利，反映汽车主业利润承压下的叙事转移；但量产与商业化路径未验证，短期更像估值故事。</p><p>XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years.</p></article>
+<article class="item"><h3><a href="https://simonwillison.net/2026/Dec/30/jarvis/">Jarvis</a></h3><div class="meta"><span class="src">Simon Willison</span><span>09:28</span><span class="badge imp">重要性 ★★☆☆☆</span><span class="badge outlook-positive">前景 看好</span></div><p class="note"><span class="tag">点评</span>语音驱动建模并直连打印，展示多模态模型接入真实工作流的可行性，说明AI正从对话工具转向可执行的操作层。</p><p>Using OpenAI&#x27;s Skydive to voice control Bambu Studio on my Mac, describing a simple 3D object out loud which it then models and sends to the printer , is the most Tony Stark Jarvis experience I&#x27;ve ever had. Tags: generative-ai , openai , 3d-printing , ai , llms</p></article>
+<article class="item"><h3><a href="https://simonwillison.net/2026/Dec/30/amos-wenger/">Quoting Amos Wenger</a></h3><div class="meta"><span class="src">Simon Willison</span><span>09:19</span><span class="badge imp">重要性 ★★☆☆☆</span><span class="badge outlook-neutral">前景 中性</span></div><p class="note"><span class="tag">点评</span>开发者对AI写码的态度转变，折射出编程代理正在重塑工程师的自我定位与工作方式，属行业心态变化的缩影。</p><p>I did enjoy writing code by hand, just like I enjoyed arguing over the merits of zero-based indexing over one-based indexing, in my twenties. Your mileage may vary: you’re entitled to your own deeply held convictions no matter your age. For me, it feels like I’ve graduated to a new level of agency. I never wanted to be a software engineer, or an artisanal coder. As a kid? I wanted to be an inventor . — Amos Wenger Tags: ai-assisted-programming , llms , ai , generative-ai</p></article>
+<article class="item"><h3><a href="https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/">We dug, we pestered, we published: our favorite scoops of 2026</a></h3><div class="meta"><span class="src">TechCrunch AI</span><span>07:23</span><span>Kirsten Korosec, Zack Whittaker</span><span class="badge imp">重要性 ★☆☆☆☆</span><span class="badge outlook-neutral">前景 中性</span></div><p class="note"><span class="tag">点评</span>媒体年度报道回顾，属编辑部自述性质，对行业格局无实质影响，仅可作为观察报道选题风向的参考。</p><p>Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech.</p></article>
+<article class="item"><h3><a href="https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/">Datasette video advent calendar retrospective</a></h3><div class="meta"><span class="src">Simon Willison</span><span>04:24</span><span class="badge imp">重要性 ★☆☆☆☆</span><span class="badge outlook-neutral">前景 中性</span></div><p class="note"><span class="tag">点评</span>开源工具生态的日常功能更新回顾，属开发者社区常规内容，对AI行业整体判断影响有限。</p><p>From December 1st to 25th I published a short daily video illustrating one of the features that we added to the Datasette ecosystem of tools over the course of 2026. I recorded 22 of these videos and Alex Garcia made the other 3. Here&#x27;s a retrospective on the Datasette advent calendar project. Project goals Big feature launches Alex Garcia&#x27;s video contributions Recording and editing the videos Using coding agents to edit video Building the annotated transcripts Recovering a crashed Descript…</p></article>
+<h2>来源状态</h2><table><thead><tr><th>来源</th><th>状态</th><th>条数</th></tr></thead><tbody><tr><td>Hacker News</td><td class="ok">ok 21</td><td>21</td></tr><tr><td>OpenAI</td><td class="ok">ok 1492</td><td>0</td></tr><tr><td>Google DeepMind</td><td class="ok">ok 100</td><td>0</td></tr><tr><td>Hugging Face</td><td class="ok">ok 100</td><td>0</td></tr><tr><td>The Decoder</td><td class="ok">ok 10</td><td>7</td></tr><tr><td>TechCrunch AI</td><td class="ok">ok 20</td><td>5</td></tr><tr><td>The Verge AI</td><td class="ok">ok 10</td><td>4</td></tr><tr><td>MIT Tech Review</td><td class="ok">ok 10</td><td>0</td></tr><tr><td>WIRED AI</td><td class="ok">ok 10</td><td>2</td></tr><tr><td>Simon Willison</td><td class="ok">ok 30</td><td>3</td></tr><tr><td>MarkTechPost</td><td class="ok">ok 10</td><td>2</td></tr><tr><td>NVIDIA Blog</td><td class="ok">ok 18</td><td>0</td></tr><tr><td>arXiv cs.AI</td><td class="ok">ok 0</td><td>0</td></tr><tr><td>arXiv cs.LG</td><td class="ok">ok 0</td><td>0</td></tr><tr><td>arXiv cs.CL</td><td class="ok">ok 0</td><td>0</td></tr></tbody></table>
+<div class="foot">自动生成于 2026-12-30 12:50 ｜ 共抓取 44 条原始条目 ｜ 去重 41 条 ｜ 精选 31 条 ｜ 31 条附 agent 点评</div>
+</div>
+</body>
+</html>

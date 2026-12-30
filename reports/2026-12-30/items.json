@@ -1,0 +1,949 @@
+{
+ "date": "2026-12-30",
+ "generated_at": "2026-12-30T12:50:29.846390+08:00",
+ "window_start": "2026-12-29T10:50:29.846390+08:00",
+ "window_end": "2026-12-30T12:50:29.846390+08:00",
+ "total_fetched": 44,
+ "total_deduped": 41,
+ "total_kept": 31,
+ "sources": [
+  {
+   "id": "hn",
+   "name": "Hacker News",
+   "status": "ok 21",
+   "count": 21
+  },
+  {
+   "id": "openai",
+   "name": "OpenAI",
+   "status": "ok 1492",
+   "count": 0
+  },
+  {
+   "id": "deepmind",
+   "name": "Google DeepMind",
+   "status": "ok 100",
+   "count": 0
+  },
+  {
+   "id": "hf-blog",
+   "name": "Hugging Face",
+   "status": "ok 100",
+   "count": 0
+  },
+  {
+   "id": "the-decoder",
+   "name": "The Decoder",
+   "status": "ok 10",
+   "count": 7
+  },
+  {
+   "id": "techcrunch-ai",
+   "name": "TechCrunch AI",
+   "status": "ok 20",
+   "count": 5
+  },
+  {
+   "id": "verge-ai",
+   "name": "The Verge AI",
+   "status": "ok 10",
+   "count": 4
+  },
+  {
+   "id": "mittr-ai",
+   "name": "MIT Tech Review",
+   "status": "ok 10",
+   "count": 0
+  },
+  {
+   "id": "wired-ai",
+   "name": "WIRED AI",
+   "status": "ok 10",
+   "count": 2
+  },
+  {
+   "id": "simonw",
+   "name": "Simon Willison",
+   "status": "ok 30",
+   "count": 3
+  },
+  {
+   "id": "marktechpost",
+   "name": "MarkTechPost",
+   "status": "ok 10",
+   "count": 2
+  },
+  {
+   "id": "nvidia",
+   "name": "NVIDIA Blog",
+   "status": "ok 18",
+   "count": 0
+  },
+  {
+   "id": "arxiv-ai",
+   "name": "arXiv cs.AI",
+   "status": "ok 0",
+   "count": 0
+  },
+  {
+   "id": "arxiv-lg",
+   "name": "arXiv cs.LG",
+   "status": "ok 0",
+   "count": 0
+  },
+  {
+   "id": "arxiv-cl",
+   "name": "arXiv cs.CL",
+   "status": "ok 0",
+   "count": 0
+  }
+ ],
+ "highlights": [
+  {
+   "title": "Claude Deleted the Work. Anthropic Filed the Patent. You're Holding the Bag",
+   "url": "https://darklight1.substack.com/p/claude-deleted-work-anthropic-patent-liability",
+   "source_id": "hn",
+   "source_name": "Hacker News",
+   "published": "2026-12-29T19:02:16+00:00",
+   "summary": "",
+   "category": "community",
+   "weight": 1.1,
+   "points": 86,
+   "comments": 20,
+   "authors": "",
+   "extra": {
+    "hn_id": "51108219",
+    "hn_url": "https://news.ycombinator.com/item?id=51108219"
+   },
+   "score": 30.54,
+   "id": "407682f48a5b",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "Why Anthropic is a bad company",
+   "url": "https://osano.ai/words/anthropic-is-evil",
+   "source_id": "hn",
+   "source_name": "Hacker News",
+   "published": "2026-12-29T18:35:08+00:00",
+   "summary": "",
+   "category": "community",
+   "weight": 1.1,
+   "points": 660,
+   "comments": 297,
+   "authors": "",
+   "extra": {
+    "hn_id": "51107845",
+    "hn_url": "https://news.ycombinator.com/item?id=51107845"
+   },
+   "score": 28.87,
+   "id": "cdcc0877df8d",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "Two New Anthropic Fingerprinting Software Found – Sift and Glistening Summit",
+   "url": "https://www.reddit.com/r/ClaudeCode/comments/1ywsrey/two_new_anthropic_fingerprinting_software_found/",
+   "source_id": "hn",
+   "source_name": "Hacker News",
+   "published": "2026-12-29T22:54:00+00:00",
+   "summary": "",
+   "category": "community",
+   "weight": 1.1,
+   "points": 38,
+   "comments": 6,
+   "authors": "",
+   "extra": {
+    "hn_id": "51111464",
+    "hn_url": "https://news.ycombinator.com/item?id=51111464"
+   },
+   "score": 28.31,
+   "id": "eb4f2b168b49",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "Anthropic removes Claude feature that silently scanned your devices",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+   "source_id": "hn",
+   "source_name": "Hacker News",
+   "published": "2026-12-29T11:12:53+00:00",
+   "summary": "",
+   "category": "community",
+   "weight": 1.1,
+   "points": 640,
+   "comments": 254,
+   "authors": "",
+   "extra": {
+    "hn_id": "51101985",
+    "hn_url": "https://news.ycombinator.com/item?id=51101985",
+    "also_on": [
+     "The Verge AI"
+    ]
+   },
+   "score": 28.19,
+   "id": "8460e2f27fd9",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "Anthropic Uses Scientists' Research While Blocking Their Work",
+   "url": "https://www.chosun.com/english/industry-en/2026/12/29/O5YGP2OLTZADJDC7QMEZRZ7ZBM/",
+   "source_id": "hn",
+   "source_name": "Hacker News",
+   "published": "2026-12-29T22:40:36+00:00",
+   "summary": "",
+   "category": "community",
+   "weight": 1.1,
+   "points": 36,
+   "comments": 2,
+   "authors": "",
+   "extra": {
+    "hn_id": "51111320",
+    "hn_url": "https://news.ycombinator.com/item?id=51111320"
+   },
+   "score": 28.13,
+   "id": "95ff5fdd4fb8",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  }
+ ],
+ "sections": [
+  {
+   "key": "product",
+   "total": 5,
+   "ids": [
+    "ace22d58cf72",
+    "ff1a65deb485",
+    "ffa7b520ea89",
+    "5fc176110c6e",
+    "37c86ad1d7a8"
+   ]
+  },
+  {
+   "key": "research",
+   "total": 2,
+   "ids": [
+    "058229f9eefc",
+    "b578b297a995"
+   ]
+  },
+  {
+   "key": "opensource",
+   "total": 1,
+   "ids": [
+    "c25482496733"
+   ]
+  },
+  {
+   "key": "business",
+   "total": 4,
+   "ids": [
+    "7f2fce73a4e4",
+    "0e536bd01d6f",
+    "ed224e9f3d54",
+    "a900b847d845"
+   ]
+  },
+  {
+   "key": "community",
+   "total": 15,
+   "ids": [
+    "d834e0105163",
+    "4c080fc2f2e8",
+    "1f72ff754076",
+    "129b56d5f471",
+    "5205c9381a04",
+    "3a5e6710e7e3",
+    "7c02f74300c4",
+    "7f58661aebc6"
+   ]
+  },
+  {
+   "key": "news",
+   "total": 9,
+   "ids": [
+    "744ebcf14c3c",
+    "a2fb2bafaf10",
+    "1f5743bf5699",
+    "d2fe22be6576",
+    "50519de04874",
+    "af13c4179d10"
+   ]
+  }
+ ],
+ "items": [
+  {
+   "title": "Claude Deleted the Work. Anthropic Filed the Patent. You're Holding the Bag",
+   "url": "https://darklight1.substack.com/p/claude-deleted-work-anthropic-patent-liability",
+   "source_id": "hn",
+   "source_name": "Hacker News",
+   "published": "2026-12-29T19:02:16+00:00",
+   "summary": "",
+   "category": "community",
+   "weight": 1.1,
+   "points": 86,
+   "comments": 20,
+   "authors": "",
+   "extra": {
+    "hn_id": "51108219",
+    "hn_url": "https://news.ycombinator.com/item?id=51108219"
+   },
+   "score": 30.54,
+   "id": "407682f48a5b",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "Why Anthropic is a bad company",
+   "url": "https://osano.ai/words/anthropic-is-evil",
+   "source_id": "hn",
+   "source_name": "Hacker News",
+   "published": "2026-12-29T18:35:08+00:00",
+   "summary": "",
+   "category": "community",
+   "weight": 1.1,
+   "points": 660,
+   "comments": 297,
+   "authors": "",
+   "extra": {
+    "hn_id": "51107845",
+    "hn_url": "https://news.ycombinator.com/item?id=51107845"
+   },
+   "score": 28.87,
+   "id": "cdcc0877df8d",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "Two New Anthropic Fingerprinting Software Found – Sift and Glistening Summit",
+   "url": "https://www.reddit.com/r/ClaudeCode/comments/1ywsrey/two_new_anthropic_fingerprinting_software_found/",
+   "source_id": "hn",
+   "source_name": "Hacker News",
+   "published": "2026-12-29T22:54:00+00:00",
+   "summary": "",
+   "category": "community",
+   "weight": 1.1,
+   "points": 38,
+   "comments": 6,
+   "authors": "",
+   "extra": {
+    "hn_id": "51111464",
+    "hn_url": "https://news.ycombinator.com/item?id=51111464"
+   },
+   "score": 28.31,
+   "id": "eb4f2b168b49",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "Anthropic removes Claude feature that silently scanned your devices",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+   "source_id": "hn",
+   "source_name": "Hacker News",
+   "published": "2026-12-29T11:12:53+00:00",
+   "summary": "",
+   "category": "community",
+   "weight": 1.1,
+   "points": 640,
+   "comments": 254,
+   "authors": "",
+   "extra": {
+    "hn_id": "51101985",
+    "hn_url": "https://news.ycombinator.com/item?id=51101985",
+    "also_on": [
+     "The Verge AI"
+    ]
+   },
+   "score": 28.19,
+   "id": "8460e2f27fd9",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "Anthropic Uses Scientists' Research While Blocking Their Work",
+   "url": "https://www.chosun.com/english/industry-en/2026/12/29/O5YGP2OLTZADJDC7QMEZRZ7ZBM/",
+   "source_id": "hn",
+   "source_name": "Hacker News",
+   "published": "2026-12-29T22:40:36+00:00",
+   "summary": "",
+   "category": "community",
+   "weight": 1.1,
+   "points": 36,
+   "comments": 2,
+   "authors": "",
+   "extra": {
+    "hn_id": "51111320",
+    "hn_url": "https://news.ycombinator.com/item?id=51111320"
+   },
+   "score": 28.13,
+   "id": "95ff5fdd4fb8",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "Anthropic apologizes for secretly collecting Claude users' device data and says it's deleting it",
+   "url": "https://the-decoder.com/anthropic-apologizes-for-secretly-collecting-claude-users-device-data-and-says-its-deleting-it/",
+   "source_id": "the-decoder",
+   "source_name": "The Decoder",
+   "published": "2026-12-29T14:02:07+00:00",
+   "summary": "After a backlash over a hidden testing module called \"Umber Finch,\" Anthropic is deleting the data it collected. The company says the code it quietly added to Claude Desktop to test a fraud prevention measure affected fewer than 10 percent of personal accounts. Anthropic is promising stricter internal reviews as it tries to win back users' trust.",
+   "category": "product",
+   "weight": 1.3,
+   "points": 0,
+   "comments": 0,
+   "authors": "Matthias Bastian",
+   "extra": {
+    "arxiv_id": ""
+   },
+   "score": 23.6,
+   "id": "ace22d58cf72",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "Hacker steals code from two of Google's Gemini AI models",
+   "url": "https://the-decoder.com/hacker-steals-code-from-two-of-googles-gemini-ai-models/",
+   "source_id": "the-decoder",
+   "source_name": "The Decoder",
+   "published": "2026-12-29T17:35:23+00:00",
+   "summary": "Google says an attacker exploited a vulnerability involving an employee's credentials to break into a testing environment on December 24 and 25, 2026, and steal code from Gemini 4 Hydrogen and Gemini 4 Carbon. The company found no signs that the attacker accessed user data. With other AI companies facing similar threats, Google is calling on the industry to work together to fend off attacks.",
+   "category": "product",
+   "weight": 1.3,
+   "points": 0,
+   "comments": 0,
+   "authors": "Matthias Bastian",
+   "extra": {
+    "arxiv_id": ""
+   },
+   "score": 22.37,
+   "id": "ff1a65deb485",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "AI coding agents work better and cheaper when you fire their boss, Microsoft tests suggest",
+   "url": "https://the-decoder.com/ai-coding-agents-work-better-and-cheaper-when-you-fire-their-boss-microsoft-tests-suggest/",
+   "source_id": "the-decoder",
+   "source_name": "The Decoder",
+   "published": "2026-12-29T10:16:13+00:00",
+   "summary": "Microsoft researchers let AI agents code without a boss. With an approach called SMAT, any agent can recruit a teammate as soon as it spots a gap. Using GPT-6.2 Sol, the flexible teams passed an average of 73 percent of tests, compared with 64 percent for fixed teams, and cost just over 40 percent less. Whether agent teams are worth using in the first place is still up for debate.",
+   "category": "product",
+   "weight": 1.3,
+   "points": 0,
+   "comments": 0,
+   "authors": "Jonathan Kemper",
+   "extra": {
+    "arxiv_id": ""
+   },
+   "score": 19.71,
+   "id": "ffa7b520ea89",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "Telegram Releases TinyASR, a 34 MB Speech Recognition Model",
+   "url": "https://www.marktechpost.com/2026/12/29/telegram-tinyasr-apache-2-on-device-speech-recognition/",
+   "source_id": "marktechpost",
+   "source_name": "MarkTechPost",
+   "published": "2026-12-29T22:26:25+00:00",
+   "summary": "Telegram has moved TinyASR, its on-device speech recognition library, from GPL-3.0 to Apache 2.0. It covers 75 languages in 30 to 38 MiB packs, but Apple Speech still leads in English.",
+   "category": "product",
+   "weight": 0.9,
+   "points": 0,
+   "comments": 0,
+   "authors": "Asif Razzaq",
+   "extra": {
+    "arxiv_id": ""
+   },
+   "score": 18.8,
+   "id": "5fc176110c6e",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "OpenAI's Codex Cloud brings live previews of iPhone and iPad apps to your browser",
+   "url": "https://the-decoder.com/openais-codex-cloud-brings-live-previews-of-iphone-and-ipad-apps-to-your-browser/",
+   "source_id": "the-decoder",
+   "source_name": "The Decoder",
+   "published": "2026-12-29T09:35:14+00:00",
+   "summary": "You can now develop and test iPhone and iPad apps in your browser with Codex Cloud. Interactive previews work on desktop and iPhone with ChatGPT Plus, Pro, and Business, no Xcode setup required. There's no preview for Android or Apple Watch apps, and you'll still need a Mac with Xcode to install your app.",
+   "category": "product",
+   "weight": 1.3,
+   "points": 0,
+   "comments": 0,
+   "authors": "Matthias Bastian",
+   "extra": {
+    "arxiv_id": ""
+   },
+   "score": 18.37,
+   "id": "37c86ad1d7a8",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+   "source_id": "verge-ai",
+   "source_name": "The Verge AI",
+   "published": "2026-12-29T18:02:50-05:00",
+   "summary": "Alexandr Wang, Meta's 29-year-old AI chief, told a room of startup founders at a private event this year that the AI his company and others are developing would \"obviously\" outrun their capabilities at some point, reports The New York Times. In a recording obtained by the paper, he said, \"We're such retards. Humans are so […]",
+   "category": "research",
+   "weight": 1.15,
+   "points": 0,
+   "comments": 0,
+   "authors": "",
+   "extra": {
+    "arxiv_id": ""
+   },
+   "score": 20.6,
+   "id": "058229f9eefc",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "Amazon's Health AI points out potential security flaws in its own code",
+   "url": "https://the-decoder.com/amazons-health-ai-points-out-potential-security-flaws-in-its-own-code/",
+   "source_id": "the-decoder",
+   "source_name": "The Decoder",
+   "published": "2026-12-29T10:01:39+00:00",
+   "summary": "Rein Security says it used plain English to get Amazon's health assistant to describe its code and flag a potential risk to patient data. Amazon says the researchers overstated the danger.",
+   "category": "research",
+   "weight": 1.3,
+   "points": 0,
+   "comments": 0,
+   "authors": "Matthias Bastian",
+   "extra": {
+    "arxiv_id": ""
+   },
+   "score": 15.59,
+   "id": "b578b297a995",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "Someone may have proved part of the \"grand unified theory of mathematics\" with AI",
+   "url": "https://the-decoder.com/someone-may-have-proved-part-of-the-grand-unified-theory-of-mathematics-with-ai/",
+   "source_id": "the-decoder",
+   "source_name": "The Decoder",
+   "published": "2026-12-29T19:06:07+00:00",
+   "summary": "An anonymous author has posted a proposed AI-assisted proof of part of the Langlands program on GitHub. It spans 18 million lines of code and nearly 100 gigabytes of data. Some suspect Anthropic mathematician Levent Alpöge is behind it.",
+   "category": "opensource",
+   "weight": 1.3,
+   "points": 0,
+   "comments": 0,
+   "authors": "Matthias Bastian",
+   "extra": {
+    "arxiv_id": ""
+   },
+   "score": 20.13,
+   "id": "c25482496733",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+   "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+   "source_id": "techcrunch-ai",
+   "source_name": "TechCrunch AI",
+   "published": "2026-12-29T16:05:00+00:00",
+   "summary": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments.",
+   "category": "business",
+   "weight": 1.2,
+   "points": 0,
+   "comments": 0,
+   "authors": "Amanda Silberling, Marina Temkin",
+   "extra": {
+    "arxiv_id": ""
+   },
+   "score": 19.62,
+   "id": "7f2fce73a4e4",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "OpenAI prioritizes revenue and efficiency over user growth ahead of its planned IPO",
+   "url": "https://the-decoder.com/openai-prioritizes-revenue-and-efficiency-over-user-growth-ahead-of-its-planned-ipo/",
+   "source_id": "the-decoder",
+   "source_name": "The Decoder",
+   "published": "2026-12-29T11:00:10+00:00",
+   "summary": "OpenAI is telling employees to prioritize revenue over user growth as it targets an IPO in the first half of 2027, according to the Financial Times. President Greg Brockman is urging staff to use computing power more efficiently, while most investors are balking at the company's $1.25 trillion target valuation. Like rival Anthropic, OpenAI is under pressure to show how much more it can grow.",
+   "category": "business",
+   "weight": 1.3,
+   "points": 0,
+   "comments": 0,
+   "authors": "Matthias Bastian",
+   "extra": {
+    "arxiv_id": ""
+   },
+   "score": 19.08,
+   "id": "0e536bd01d6f",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "AI will get cheaper to use, and pricier to build, in 2027",
+   "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+   "source_id": "techcrunch-ai",
+   "source_name": "TechCrunch AI",
+   "published": "2026-12-29T15:45:00+00:00",
+   "summary": "AI investors and founders predict cheaper intelligence, infrastructure consolidation, and pressure on frontier labs’ pricing power in 2027, reshaping how AI companies compete and where investors place their next bets.",
+   "category": "business",
+   "weight": 1.2,
+   "points": 0,
+   "comments": 0,
+   "authors": "Rebecca Bellan",
+   "extra": {
+    "arxiv_id": ""
+   },
+   "score": 17.45,
+   "id": "ed224e9f3d54",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "A guide to Congress’ big plans for Big Tech",
+   "url": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
+   "source_id": "verge-ai",
+   "source_name": "The Verge AI",
+   "published": "2026-12-29T09:17:59-05:00",
+   "summary": "Democrats talked a big game in the 2026 midterm elections about Big Tech and AI regulation. Come January 3rd, they'll get a chance to put those plans into action. The election was dominated by messaging about accountability and affordability, some of which was connected to fears about AI data centers raising energy rates and tech […]",
+   "category": "business",
+   "weight": 1.15,
+   "points": 0,
+   "comments": 0,
+   "authors": "",
+   "extra": {
+    "arxiv_id": ""
+   },
+   "score": 16.23,
+   "id": "a900b847d845",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "AI Dominates Hacker News: All Top Stories Are AI-Related, 6 About Anthropic",
+   "url": "https://news.ycombinator.com/item?id=51109643",
+   "source_id": "hn",
+   "source_name": "Hacker News",
+   "published": "2026-12-29T20:40:52+00:00",
+   "summary": "",
+   "category": "community",
+   "weight": 1.1,
+   "points": 56,
+   "comments": 36,
+   "authors": "",
+   "extra": {
+    "hn_id": "51109643",
+    "hn_url": "https://news.ycombinator.com/item?id=51109643"
+   },
+   "score": 27.75,
+   "id": "d834e0105163",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "AI artist crash: Spotify biggest AI acts lost 68% of their listeners in 6 months",
+   "url": "https://soullessmusic.com/articles/biggest-ai-artists-december-2026",
+   "source_id": "hn",
+   "source_name": "Hacker News",
+   "published": "2026-12-30T02:47:06+00:00",
+   "summary": "",
+   "category": "community",
+   "weight": 1.1,
+   "points": 50,
+   "comments": 50,
+   "authors": "",
+   "extra": {
+    "hn_id": "51113632",
+    "hn_url": "https://news.ycombinator.com/item?id=51113632"
+   },
+   "score": 27.64,
+   "id": "4c080fc2f2e8",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
+   "url": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/",
+   "source_id": "hn",
+   "source_name": "Hacker News",
+   "published": "2026-12-29T16:35:56+00:00",
+   "summary": "",
+   "category": "community",
+   "weight": 1.1,
+   "points": 43,
+   "comments": 0,
+   "authors": "",
+   "extra": {
+    "hn_id": "51106096",
+    "hn_url": "https://news.ycombinator.com/item?id=51106096"
+   },
+   "score": 26.34,
+   "id": "1f72ff754076",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "Anthropic ignores training opt-out if your account is flagged for safety review",
+   "url": "https://web.archive.org/web/20261215104839/https://www.anthropic.com/legal/privacy",
+   "source_id": "hn",
+   "source_name": "Hacker News",
+   "published": "2026-12-29T16:08:33+00:00",
+   "summary": "",
+   "category": "community",
+   "weight": 1.1,
+   "points": 98,
+   "comments": 17,
+   "authors": "",
+   "extra": {
+    "hn_id": "51105698",
+    "hn_url": "https://news.ycombinator.com/item?id=51105698"
+   },
+   "score": 26.28,
+   "id": "129b56d5f471",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "Opus 5.6 refuses to write Umber Finch",
+   "url": "https://claude.ai/share/ea7650b0-06db-4957-8d22-c571a39f8829",
+   "source_id": "hn",
+   "source_name": "Hacker News",
+   "published": "2026-12-29T20:34:54+00:00",
+   "summary": "",
+   "category": "community",
+   "weight": 1.1,
+   "points": 85,
+   "comments": 22,
+   "authors": "",
+   "extra": {
+    "hn_id": "51109563",
+    "hn_url": "https://news.ycombinator.com/item?id=51109563"
+   },
+   "score": 25.3,
+   "id": "5205c9381a04",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "Show HN: Trapman – Endless honeypot maze for AI attack agents like ARTEX",
+   "url": "https://github.com/colombo-77/trapman",
+   "source_id": "hn",
+   "source_name": "Hacker News",
+   "published": "2026-12-29T11:30:35+00:00",
+   "summary": "",
+   "category": "community",
+   "weight": 1.1,
+   "points": 85,
+   "comments": 11,
+   "authors": "",
+   "extra": {
+    "hn_id": "51102137",
+    "hn_url": "https://news.ycombinator.com/item?id=51102137"
+   },
+   "score": 24.76,
+   "id": "3a5e6710e7e3",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "Anthropic has lost the plot",
+   "url": "https://garymarcus.substack.com/p/anthropic-has-lost-the-plot",
+   "source_id": "hn",
+   "source_name": "Hacker News",
+   "published": "2026-12-29T10:49:54+00:00",
+   "summary": "",
+   "category": "community",
+   "weight": 1.1,
+   "points": 192,
+   "comments": 49,
+   "authors": "",
+   "extra": {
+    "hn_id": "51101800",
+    "hn_url": "https://news.ycombinator.com/item?id=51101800"
+   },
+   "score": 24.59,
+   "id": "7c02f74300c4",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "Unauthorized exfiltration from a testing environment",
+   "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+   "source_id": "hn",
+   "source_name": "Hacker News",
+   "published": "2026-12-29T14:16:35+00:00",
+   "summary": "",
+   "category": "community",
+   "weight": 1.1,
+   "points": 1588,
+   "comments": 798,
+   "authors": "",
+   "extra": {
+    "hn_id": "51104011",
+    "hn_url": "https://news.ycombinator.com/item?id=51104011"
+   },
+   "score": 23.72,
+   "id": "7f58661aebc6",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+   "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+   "source_id": "techcrunch-ai",
+   "source_name": "TechCrunch AI",
+   "published": "2026-12-30T00:02:26+00:00",
+   "summary": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
+   "category": "news",
+   "weight": 1.2,
+   "points": 0,
+   "comments": 0,
+   "authors": "Connie Loizos",
+   "extra": {
+    "arxiv_id": ""
+   },
+   "score": 21.6,
+   "id": "744ebcf14c3c",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "We dug, we pestered, we published: our favorite scoops of 2026",
+   "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
+   "source_id": "techcrunch-ai",
+   "source_name": "TechCrunch AI",
+   "published": "2026-12-29T23:23:56+00:00",
+   "summary": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech.",
+   "category": "news",
+   "weight": 1.2,
+   "points": 0,
+   "comments": 0,
+   "authors": "Kirsten Korosec, Zack Whittaker",
+   "extra": {
+    "arxiv_id": ""
+   },
+   "score": 21.28,
+   "id": "a2fb2bafaf10",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "Jarvis",
+   "url": "https://simonwillison.net/2026/Dec/30/jarvis/",
+   "source_id": "simonw",
+   "source_name": "Simon Willison",
+   "published": "2026-12-30T01:28:11+00:00",
+   "summary": "Using OpenAI's Skydive to voice control Bambu Studio on my Mac, describing a simple 3D object out loud which it then models and sends to the printer , is the most Tony Stark Jarvis experience I've ever had. Tags: generative-ai , openai , 3d-printing , ai , llms",
+   "category": "news",
+   "weight": 1.0,
+   "points": 0,
+   "comments": 0,
+   "authors": "",
+   "extra": {
+    "arxiv_id": ""
+   },
+   "score": 20.31,
+   "id": "1f5743bf5699",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "Quoting Amos Wenger",
+   "url": "https://simonwillison.net/2026/Dec/30/amos-wenger/",
+   "source_id": "simonw",
+   "source_name": "Simon Willison",
+   "published": "2026-12-30T01:19:23+00:00",
+   "summary": "I did enjoy writing code by hand, just like I enjoyed arguing over the merits of zero-based indexing over one-based indexing, in my twenties. Your mileage may vary: you’re entitled to your own deeply held convictions no matter your age. For me, it feels like I’ve graduated to a new level of agency. I never wanted to be a software engineer, or an artisanal coder. As a kid? I wanted to be an inventor . — Amos Wenger Tags: ai-assisted-programming , llms , ai , generative-ai",
+   "category": "news",
+   "weight": 1.0,
+   "points": 0,
+   "comments": 0,
+   "authors": "",
+   "extra": {
+    "arxiv_id": ""
+   },
+   "score": 20.24,
+   "id": "d2fe22be6576",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
+   "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+   "source_id": "techcrunch-ai",
+   "source_name": "TechCrunch AI",
+   "published": "2026-12-29T20:15:00+00:00",
+   "summary": "XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years.",
+   "category": "news",
+   "weight": 1.2,
+   "points": 0,
+   "comments": 0,
+   "authors": "Kate Park",
+   "extra": {
+    "arxiv_id": ""
+   },
+   "score": 19.7,
+   "id": "50519de04874",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "Datasette video advent calendar retrospective",
+   "url": "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/",
+   "source_id": "simonw",
+   "source_name": "Simon Willison",
+   "published": "2026-12-29T20:24:35+00:00",
+   "summary": "From December 1st to 25th I published a short daily video illustrating one of the features that we added to the Datasette ecosystem of tools over the course of 2026. I recorded 22 of these videos and Alex Garcia made the other 3. Here's a retrospective on the Datasette advent calendar project. Project goals Big feature launches Alex Garcia's video contributions Recording and editing the videos Using coding agents to edit video Building the annotated transcripts Recovering a crashed Descript…",
+   "category": "news",
+   "weight": 1.0,
+   "points": 0,
+   "comments": 0,
+   "authors": "",
+   "extra": {
+    "arxiv_id": ""
+   },
+   "score": 17.78,
+   "id": "af13c4179d10",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  }
+ ]
+}

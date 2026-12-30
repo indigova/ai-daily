@@ -1,0 +1,161 @@
+{
+ "model": "deepseek-chat",
+ "generated_at": "2026-12-30T04:50:35",
+ "items": {
+  "407682f48a5b": {
+   "importance": 3,
+   "outlook": "negative",
+   "note": "社区把Claude误删工作与Anthropic专利并置，指向责任归属模糊：用户承担损失、厂商拿走知识产权，会削弱企业客户对AI代理的信任。"
+  },
+  "cdcc0877df8d": {
+   "importance": 2,
+   "outlook": "negative",
+   "note": "情绪化批评帖本身信息量有限，但反映Anthropic近期隐私与授权争议已形成舆论惯性，品牌信任修复成本在上升。"
+  },
+  "eb4f2b168b49": {
+   "importance": 3,
+   "outlook": "negative",
+   "note": "又两款指纹识别软件被挖出，说明隐蔽追踪并非单点失误；若监管介入，AI助手端的设备指纹采集将面临更严合规审查。"
+  },
+  "8460e2f27fd9": {
+   "importance": 4,
+   "outlook": "mixed",
+   "note": "功能被撤下是舆论倒逼的结果，短期止损但暴露产品治理缺位；对行业而言，端侧静默扫描将成为监管与用户审计的重点。"
+  },
+  "95ff5fdd4fb8": {
+   "importance": 3,
+   "outlook": "negative",
+   "note": "一边使用科研数据一边限制研究者访问，触及数据授权与学术公平；这类指控会加剧科研机构对闭源模型的抵触。"
+  },
+  "ace22d58cf72": {
+   "importance": 4,
+   "outlook": "mixed",
+   "note": "道歉加删数据能止血，但“Umber Finch”式隐蔽测试说明内部流程失控；企业客户会要求更明确的端侧数据采集披露与审计权。"
+  },
+  "ff1a65deb485": {
+   "importance": 4,
+   "outlook": "negative",
+   "note": "员工凭证被利用攻入测试环境，暴露模型公司内部权限管理薄弱；未泄露用户数据是侥幸，前沿模型代码已成高价值攻击目标。"
+  },
+  "ffa7b520ea89": {
+   "importance": 4,
+   "outlook": "positive",
+   "note": "去中心化招募队友的SMAT在通过率与成本上双优，说明多智能体编排比堆模型更关键，将推动编码代理从固定流水线转向动态组队。"
+  },
+  "5fc176110c6e": {
+   "importance": 3,
+   "outlook": "positive",
+   "note": "34MB覆盖75语种且转Apache 2.0，降低端侧语音落地门槛；但英语仍落后Apple，商业价值更多在长尾语种与隐私敏感场景。"
+  },
+  "37c86ad1d7a8": {
+   "importance": 3,
+   "outlook": "positive",
+   "note": "浏览器内预览iOS应用省去Xcode环境，降低移动开发门槛；但安装仍需Mac，短期是体验补强而非替代本地工具链。"
+  },
+  "058229f9eefc": {
+   "importance": 3,
+   "outlook": "mixed",
+   "note": "Meta AI负责人公开贬低人类并预言后AI社会，虽属私下言论，却会强化公众对AI精英的抵触，给监管与舆论施压提供口实。"
+  },
+  "b578b297a995": {
+   "importance": 3,
+   "outlook": "mixed",
+   "note": "用自然语言诱导健康助手自曝代码风险，验证了提示注入对医疗AI的现实威胁；亚马逊淡化风险，但患者数据安全需独立审计。"
+  },
+  "c25482496733": {
+   "importance": 4,
+   "outlook": "mixed",
+   "note": "若属实，AI 首次触及朗兰兹纲领这类纯数学核心问题，但匿名、无同行评审，可信度存疑，短期更像信号而非成果。"
+  },
+  "7f2fce73a4e4": {
+   "importance": 3,
+   "outlook": "positive",
+   "note": "英伟达用资本锁定算力下游，从卖铲人变成生态股东，既分散芯片周期风险，也加深对 AI 应用层的控制力。"
+  },
+  "0e536bd01d6f": {
+   "importance": 4,
+   "outlook": "mixed",
+   "note": "转向收入与算力效率，说明增长叙事让位于盈利证明；1.25 万亿美元估值缺乏投资者认同，IPO 定价压力不小。"
+  },
+  "ed224e9f3d54": {
+   "importance": 3,
+   "outlook": "mixed",
+   "note": "推理成本下降利好应用层，但基础设施整合与前沿实验室定价权削弱，意味着价值将从模型层向应用和算力层转移。"
+  },
+  "a900b847d845": {
+   "importance": 3,
+   "outlook": "neutral",
+   "note": "中期选举把数据中心与 AI 问责变成政治议题，民主党掌权后监管落地节奏加快，合规成本将成头部公司新变量。"
+  },
+  "d834e0105163": {
+   "importance": 2,
+   "outlook": "neutral",
+   "note": "HN 首页被 AI 与 Anthropic 刷屏，反映开发者注意力高度集中，也说明社区讨论已从技术细节转向公司行为与争议。"
+  },
+  "4c080fc2f2e8": {
+   "importance": 3,
+   "outlook": "negative",
+   "note": "AI 音乐流量半年腰斩，说明纯生成内容缺乏粉丝黏性，平台推荐红利退潮后，AI 艺人难独立支撑长期收听。"
+  },
+  "1f72ff754076": {
+   "importance": 2,
+   "outlook": "neutral",
+   "note": "安全老兵谈 AI 代理的失效模式，提醒行业在部署自主代理前先做威胁建模，蜜罐与最小权限仍是有效防线。"
+  },
+  "129b56d5f471": {
+   "importance": 4,
+   "outlook": "negative",
+   "note": "安全审查可绕过训练退出选项，直接冲击企业客户的数据合规预期，Anthropic 的隐私承诺需要更透明的边界说明。"
+  },
+  "5205c9381a04": {
+   "importance": 2,
+   "outlook": "neutral",
+   "note": "模型对特定字符串的拒答暴露对齐规则的脆弱与不可解释，这类个案会持续消耗用户对安全过滤机制的信任。"
+  },
+  "3a5e6710e7e3": {
+   "importance": 2,
+   "outlook": "positive",
+   "note": "用蜜罐迷宫消耗攻击型 AI 代理，是防御方把对抗成本转嫁给攻击者的务实思路，适合作为代理安全测试基础设施。"
+  },
+  "7c02f74300c4": {
+   "importance": 3,
+   "outlook": "negative",
+   "note": "社区情绪从技术崇拜转向质疑公司治理，叠加训练退出与拒答争议，Anthropic 的品牌溢价正被安全叙事反噬。"
+  },
+  "7f58661aebc6": {
+   "importance": 3,
+   "outlook": "negative",
+   "note": "测试环境数据被未授权外泄，暴露AI开发链路中沙箱与权限隔离的薄弱环节，企业需重新审视测试数据的敏感度分级。"
+  },
+  "744ebcf14c3c": {
+   "importance": 3,
+   "outlook": "mixed",
+   "note": "Meta对外叙事与内部判断出现落差，反映头部实验室在资本压力下对AI前景的公开表态与真实预期分化，信任成本上升。"
+  },
+  "a2fb2bafaf10": {
+   "importance": 1,
+   "outlook": "neutral",
+   "note": "媒体年度报道回顾，属编辑部自述性质，对行业格局无实质影响，仅可作为观察报道选题风向的参考。"
+  },
+  "1f5743bf5699": {
+   "importance": 2,
+   "outlook": "positive",
+   "note": "语音驱动建模并直连打印，展示多模态模型接入真实工作流的可行性，说明AI正从对话工具转向可执行的操作层。"
+  },
+  "d2fe22be6576": {
+   "importance": 2,
+   "outlook": "neutral",
+   "note": "开发者对AI写码的态度转变，折射出编程代理正在重塑工程师的自我定位与工作方式，属行业心态变化的缩影。"
+  },
+  "50519de04874": {
+   "importance": 3,
+   "outlook": "mixed",
+   "note": "车企押注人形机器人盈利，反映汽车主业利润承压下的叙事转移；但量产与商业化路径未验证，短期更像估值故事。"
+  },
+  "af13c4179d10": {
+   "importance": 1,
+   "outlook": "neutral",
+   "note": "开源工具生态的日常功能更新回顾，属开发者社区常规内容，对AI行业整体判断影响有限。"
+  }
+ }
+}

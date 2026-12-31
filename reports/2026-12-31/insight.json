@@ -1,0 +1,221 @@
+{
+ "model": "deepseek-chat",
+ "generated_at": "2026-12-31T04:55:24",
+ "items": {
+  "5d51451b314e": {
+   "importance": 3,
+   "outlook": "negative",
+   "note": "社区指控 Anthropic 以新监控组件替换旧组件，若属实将直接冲击其隐私承诺，也反映用户对闭源模型信任度持续走低。"
+  },
+  "e2cdcb546625": {
+   "importance": 3,
+   "outlook": "mixed",
+   "note": "用竞品模型蒸馏训练自家模型，暴露 xAI 数据来源合规隐患；对 Anthropic 是收入，对 Grok 是能力与信任的双重风险。"
+  },
+  "01f9f5a9c6af": {
+   "importance": 2,
+   "outlook": "negative",
+   "note": "家谱研究被误判封禁，说明安全策略过宽会误伤正常用途，用户对模型可用性的不满正在累积。"
+  },
+  "987b18c2313b": {
+   "importance": 2,
+   "outlook": "neutral",
+   "note": "反 AI 叙事在 HN 持续发酵，反映开发者群体对强推 AI 的抵触，短期难转化为监管压力但影响招聘与采购情绪。"
+  },
+  "7cc6d161ea9b": {
+   "importance": 2,
+   "outlook": "neutral",
+   "note": "泛论式讨论热度高但缺乏具体抓手，更多是情绪出口，对行业决策参考价值有限。"
+  },
+  "8301a31965a5": {
+   "importance": 4,
+   "outlook": "negative",
+   "note": "被切断后转用个人账号和第三方渠道，暴露模型蒸馏的合规灰区；Anthropic 收紧访问将成行业惯例，训练数据成本上升。"
+  },
+  "af2af61388eb": {
+   "importance": 4,
+   "outlook": "mixed",
+   "note": "以安全为由突破 ZDR 承诺，企业客户的数据主权预期被打破；短期利好安全，长期可能推动客户转向可自托管方案。"
+  },
+  "8ea6ba24a65a": {
+   "importance": 3,
+   "outlook": "positive",
+   "note": "数百次编辑保细节、多参考图融合，直击图像编辑一致性痛点，阿里在开源图像生态的竞争力进一步增强。"
+  },
+  "2777b57155e5": {
+   "importance": 3,
+   "outlook": "mixed",
+   "note": "Claude 办公套件把对话式生成嵌入文档流，提升粘性但也放大低质内容泛滥，企业内容治理成本将上升。"
+  },
+  "9fa416b9098d": {
+   "importance": 4,
+   "outlook": "negative",
+   "note": "FBI 介入说明模型代码已成国家级攻击目标，AI 实验室安全边界从模型对齐扩展到基础设施防护，行业合规成本抬升。"
+  },
+  "d00d9f5a7b1a": {
+   "importance": 4,
+   "outlook": "positive",
+   "note": "可编程 4D 世界模型带物理与长期记忆，若真能用于训练智能体，将打开具身与仿真数据的新供给路径。"
+  },
+  "f3d0b919001e": {
+   "importance": 5,
+   "outlook": "negative",
+   "note": "官方承认代码失窃属重大事件，权重是否泄露含糊其辞，将迫使全行业重新评估模型资产与凭证管理的安全基线。"
+  },
+  "18bd5bc07b96": {
+   "importance": 2,
+   "outlook": "negative",
+   "note": "用户主动寻找关闭 Gemini 弹窗的方法，说明强制式 AI 入口已引发反感，产品侧需重新权衡打扰与留存。"
+  },
+  "15128eb2ef60": {
+   "importance": 4,
+   "outlook": "positive",
+   "note": "百轮图像编辑加十张参考图、千 token 仅 0.012 美元，Qwen 以低价托管抢占图像编辑市场，但不开源削弱生态号召力。"
+  },
+  "db1d6fd63a80": {
+   "importance": 3,
+   "outlook": "negative",
+   "note": "发布时高调宣传的 AI 功能一年内下线，反映 Pixel 的 AI 卖点缺乏真实使用率，也削弱用户对后续 AI 承诺的信任。"
+  },
+  "3bd8a003b52f": {
+   "importance": 3,
+   "outlook": "mixed",
+   "note": "用机械评分检验电动车行程规划，暴露通用助手在约束满足上的短板，也提示消费级 AI 落地需领域化校验。"
+  },
+  "2eefef48d3a5": {
+   "importance": 3,
+   "outlook": "neutral",
+   "note": "对 Claude 与 GPT 安全分类器做对照测试，量化误拦合法研究请求的比例，为安全策略调优提供可复用的评测基线。"
+  },
+  "f0ba2cde14fb": {
+   "importance": 2,
+   "outlook": "neutral",
+   "note": "用可验证奖励强化角色推理，试图解决扮演中的出戏问题，属角色智能体细分方向的常规推进。"
+  },
+  "2a29e24f1413": {
+   "importance": 3,
+   "outlook": "positive",
+   "note": "指出仅改提示词的红队方法难以迁移，提出推理劫持与约束收紧，为智能体安全评估提供更贴近真实攻击的路径。"
+  },
+  "4234e497ab2d": {
+   "importance": 2,
+   "outlook": "neutral",
+   "note": "把 GRPO 从解题式优化改造为角色中心，与 Character-R1 同属角色智能体强化学习路线，短期难见产品化。"
+  },
+  "6d843ea56fc5": {
+   "importance": 2,
+   "outlook": "neutral",
+   "note": "将定位、判断、阅读拆给不同工具智能体，缓解检索增强问答中单模型自调度的负担，属工程化改进。"
+  },
+  "ab7efafb0b42": {
+   "importance": 3,
+   "outlook": "positive",
+   "note": "以契约约束评估多用户权限与协调，补上只看任务完成率的评测盲区，对多用户智能体落地有实际约束价值。"
+  },
+  "67d08e3172dd": {
+   "importance": 3,
+   "outlook": "mixed",
+   "note": "证明校验器通过率不等于行为保真，合成基准可能系统性高估智能体安全性，提醒评测方需做行为级审计。"
+  },
+  "3c577450194e": {
+   "importance": 2,
+   "outlook": "neutral",
+   "note": "对 GPT-4V 医疗诊断做案例评估，属早期多模态医疗能力摸底，结论受样本与模型版本限制，参考价值有限。"
+  },
+  "7aa53a3a490a": {
+   "importance": 3,
+   "outlook": "mixed",
+   "note": "人格技能把个人交互史压缩成可复用制品，隐私泄露与冒充风险被放大；基准与防御方案将成个性化Agent落地的前置门槛。"
+  },
+  "ed7eea352f4d": {
+   "importance": 3,
+   "outlook": "neutral",
+   "note": "多模态几何证明暴露推理链可靠性短板，说明数学能力提升不等于可验证；该方向决定Agent在教育与工程场景的可信度。"
+  },
+  "53962fe0e34d": {
+   "importance": 3,
+   "outlook": "positive",
+   "note": "多个程序结果一致仍可能共同误解规则，主动规则发现补上数据Agent的盲区；对账服务成为纠错信号源，企业级数据Agent更可信。"
+  },
+  "d23bcaaca4ac": {
+   "importance": 4,
+   "outlook": "positive",
+   "note": "代码图谱经MCP替代文件检索，直击编码Agent上下文成本痛点；谷歌开源意在抢占Agent工具层标准，但外部测试分化说明收益依赖仓库结构。"
+  },
+  "b13eed86789e": {
+   "importance": 4,
+   "outlook": "mixed",
+   "note": "同模型下不同harness成本差4倍，说明Agent成本大头在编排而非模型；选型将转向每任务成本，Codex CLI领先但格局未定。"
+  },
+  "0ba747ebe2ba": {
+   "importance": 3,
+   "outlook": "mixed",
+   "note": "韩国允许公务员挂断AI来电，是首个针对AI外呼的监管信号；用户量两月增50倍说明需求真实，但骚扰与信任问题将倒逼合规设计。"
+  },
+  "6a0f6edd0d1a": {
+   "importance": 4,
+   "outlook": "positive",
+   "note": "NEJM AI把AI检查纳入同行评审并减为一名外审，是顶刊对AI审稿的正式背书；审稿人短缺下AI补位，但错误标记责任归属仍待厘清。"
+  },
+  "899b1914568d": {
+   "importance": 3,
+   "outlook": "negative",
+   "note": "Meta AI负责人公开贬低人类，加剧公众对AI精英的敌意；此类言论会反噬人才招募与监管游说，对行业形象是净负面。"
+  },
+  "030093b3e71d": {
+   "importance": 3,
+   "outlook": "mixed",
+   "note": "Anthropic接触右翼媒体，反映头部实验室开始做政治光谱布局；在监管与舆论压力下争取跨阵营支持，但可能引发核心用户信任分化。"
+  },
+  "8fba9b18211e": {
+   "importance": 2,
+   "outlook": "neutral",
+   "note": "可视化LLM原理教程走红，说明公众理解需求旺盛；对行业无直接商业影响，但有助于降低认知门槛与炒作噪音。"
+  },
+  "2e88e4a4c0bd": {
+   "importance": 3,
+   "outlook": "negative",
+   "note": "Claude大量拒绝数学请求，暴露安全策略误伤正常能力；过度拒答会削弱专业用户信任，也提示安全与可用性的平衡仍是难题。"
+  },
+  "b3e7053b2ad5": {
+   "importance": 2,
+   "outlook": "neutral",
+   "note": "基于Tailscale的P2P Mac屏幕共享，属个人开发者工具；对AI行业影响有限，但体现端到端直连在隐私敏感场景的实用价值。"
+  },
+  "3955829410a2": {
+   "importance": 3,
+   "outlook": "neutral",
+   "note": "LeCun 持续唱反调，把记忆与智能切割，为世界模型路线造势；但纯文本大模型已商业化，此论调短期难改行业投入方向。"
+  },
+  "5a994298b8d8": {
+   "importance": 3,
+   "outlook": "negative",
+   "note": "Meta AI 负责人公开失言，暴露其人才与治理短板；在监管紧盯 AI 高管言论的当下，会加剧外界对 Meta 安全文化的质疑。"
+  },
+  "7198bae01abc": {
+   "importance": 4,
+   "outlook": "negative",
+   "note": "首例 AI 驱动攻击关键基础设施被刑事追责，标志 AI 犯罪从概念走向执法现实；各国将加速把 AI 滥用纳入刑法与监管框架。"
+  },
+  "2923604fe586": {
+   "importance": 3,
+   "outlook": "mixed",
+   "note": "Agent 代用户操作需交出账号、支付与行为数据，隐私边界被重写；便利与数据集中风险并存，将催生新的授权与审计产品。"
+  },
+  "5dc2044d09d8": {
+   "importance": 3,
+   "outlook": "negative",
+   "note": "Wang 以“思想实验”辩解难消公众疑虑，反而坐实 AI 实验室精英叙事；对 Meta 招人、政企合作与监管沟通都是负资产。"
+  },
+  "78a80d23d36b": {
+   "importance": 3,
+   "outlook": "positive",
+   "note": "Agent harness 正成为模型之外的新工程层，决定可靠性与成本；围绕工具调用、校验与终止条件的标准化，将催生独立赛道。"
+  },
+  "7ea04e633355": {
+   "importance": 4,
+   "outlook": "negative",
+   "note": "Toner 点出 Google 声明含糊，等于默认权重可能外泄；若坐实，将是头部实验室首次权重失窃，重创闭源安全假设与客户信任。"
+  }
+ }
+}

@@ -1,0 +1,1209 @@
+{
+ "date": "2026-12-31",
+ "generated_at": "2026-12-31T12:55:11.540798+08:00",
+ "window_start": "2026-12-30T10:55:11.540798+08:00",
+ "window_end": "2026-12-31T12:55:11.540798+08:00",
+ "total_fetched": 426,
+ "total_deduped": 425,
+ "total_kept": 43,
+ "sources": [
+  {
+   "id": "hn",
+   "name": "Hacker News",
+   "status": "ok 16",
+   "count": 16
+  },
+  {
+   "id": "openai",
+   "name": "OpenAI",
+   "status": "ok 1492",
+   "count": 0
+  },
+  {
+   "id": "deepmind",
+   "name": "Google DeepMind",
+   "status": "ok 100",
+   "count": 0
+  },
+  {
+   "id": "hf-blog",
+   "name": "Hugging Face",
+   "status": "ok 100",
+   "count": 0
+  },
+  {
+   "id": "the-decoder",
+   "name": "The Decoder",
+   "status": "ok 10",
+   "count": 8
+  },
+  {
+   "id": "techcrunch-ai",
+   "name": "TechCrunch AI",
+   "status": "ok 20",
+   "count": 1
+  },
+  {
+   "id": "verge-ai",
+   "name": "The Verge AI",
+   "status": "ok 10",
+   "count": 3
+  },
+  {
+   "id": "mittr-ai",
+   "name": "MIT Tech Review",
+   "status": "ok 10",
+   "count": 0
+  },
+  {
+   "id": "wired-ai",
+   "name": "WIRED AI",
+   "status": "ok 10",
+   "count": 1
+  },
+  {
+   "id": "simonw",
+   "name": "Simon Willison",
+   "status": "ok 30",
+   "count": 1
+  },
+  {
+   "id": "marktechpost",
+   "name": "MarkTechPost",
+   "status": "ok 10",
+   "count": 4
+  },
+  {
+   "id": "nvidia",
+   "name": "NVIDIA Blog",
+   "status": "ok 18",
+   "count": 0
+  },
+  {
+   "id": "arxiv-ai",
+   "name": "arXiv cs.AI",
+   "status": "ok 0",
+   "count": 0
+  },
+  {
+   "id": "arxiv-lg",
+   "name": "arXiv cs.LG",
+   "status": "ok 0",
+   "count": 0
+  },
+  {
+   "id": "arxiv-cl",
+   "name": "arXiv cs.CL",
+   "status": "ok 419",
+   "count": 392
+  }
+ ],
+ "highlights": [
+  {
+   "title": "Anthropic replaced the spyware Umber Finch with another: Glistening Summit",
+   "url": "https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/",
+   "source_id": "hn",
+   "source_name": "Hacker News",
+   "published": "2026-12-31T01:14:32+00:00",
+   "summary": "",
+   "category": "community",
+   "weight": 1.1,
+   "points": 262,
+   "comments": 66,
+   "authors": "",
+   "extra": {
+    "hn_id": "51127182",
+    "hn_url": "https://news.ycombinator.com/item?id=51127182"
+   },
+   "score": 32.16,
+   "id": "5d51451b314e",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "SpaceX used Anthropic AI to train Grok",
+   "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+   "source_id": "hn",
+   "source_name": "Hacker News",
+   "published": "2026-12-30T18:09:34+00:00",
+   "summary": "",
+   "category": "community",
+   "weight": 1.1,
+   "points": 488,
+   "comments": 402,
+   "authors": "",
+   "extra": {
+    "hn_id": "51121955",
+    "hn_url": "https://news.ycombinator.com/item?id=51121955",
+    "also_on": []
+   },
+   "score": 30.62,
+   "id": "e2cdcb546625",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "Claude 5.6 now bans genealogical research?",
+   "url": "https://imgur.com/a/3YQon9a",
+   "source_id": "hn",
+   "source_name": "Hacker News",
+   "published": "2026-12-30T19:13:52+00:00",
+   "summary": "",
+   "category": "community",
+   "weight": 1.1,
+   "points": 115,
+   "comments": 87,
+   "authors": "",
+   "extra": {
+    "hn_id": "51122825",
+    "hn_url": "https://news.ycombinator.com/item?id=51122825"
+   },
+   "score": 28.01,
+   "id": "01f9f5a9c6af",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "Nobody asked for this AI future",
+   "url": "https://www.natesilver.net/p/nobody-asked-for-this-ai-future",
+   "source_id": "hn",
+   "source_name": "Hacker News",
+   "published": "2026-12-30T20:14:05+00:00",
+   "summary": "",
+   "category": "community",
+   "weight": 1.1,
+   "points": 185,
+   "comments": 198,
+   "authors": "",
+   "extra": {
+    "hn_id": "51123733",
+    "hn_url": "https://news.ycombinator.com/item?id=51123733"
+   },
+   "score": 26.2,
+   "id": "987b18c2313b",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "The Most Important Question of the Post-AI Era",
+   "url": "https://www.fredgao.com/p/black-myth-wukongs-creator-just-wrote",
+   "source_id": "hn",
+   "source_name": "Hacker News",
+   "published": "2026-12-30T23:16:43+00:00",
+   "summary": "",
+   "category": "community",
+   "weight": 1.1,
+   "points": 57,
+   "comments": 61,
+   "authors": "",
+   "extra": {
+    "hn_id": "51126021",
+    "hn_url": "https://news.ycombinator.com/item?id=51126021"
+   },
+   "score": 26.04,
+   "id": "7cc6d161ea9b",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  }
+ ],
+ "sections": [
+  {
+   "key": "product",
+   "total": 10,
+   "ids": [
+    "8301a31965a5",
+    "af2af61388eb",
+    "8ea6ba24a65a",
+    "2777b57155e5",
+    "9fa416b9098d",
+    "d00d9f5a7b1a",
+    "f3d0b919001e",
+    "18bd5bc07b96",
+    "15128eb2ef60",
+    "db1d6fd63a80"
+   ]
+  },
+  {
+   "key": "research",
+   "total": 392,
+   "ids": [
+    "3bd8a003b52f",
+    "2eefef48d3a5",
+    "f0ba2cde14fb",
+    "2a29e24f1413",
+    "4234e497ab2d",
+    "6d843ea56fc5",
+    "ab7efafb0b42",
+    "67d08e3172dd",
+    "3c577450194e",
+    "7aa53a3a490a",
+    "ed7eea352f4d",
+    "53962fe0e34d"
+   ]
+  },
+  {
+   "key": "opensource",
+   "total": 2,
+   "ids": [
+    "d23bcaaca4ac",
+    "b13eed86789e"
+   ]
+  },
+  {
+   "key": "business",
+   "total": 2,
+   "ids": [
+    "0ba747ebe2ba",
+    "6a0f6edd0d1a"
+   ]
+  },
+  {
+   "key": "community",
+   "total": 10,
+   "ids": [
+    "899b1914568d",
+    "030093b3e71d",
+    "8fba9b18211e",
+    "2e88e4a4c0bd",
+    "b3e7053b2ad5",
+    "3955829410a2",
+    "5a994298b8d8",
+    "7198bae01abc"
+   ]
+  },
+  {
+   "key": "news",
+   "total": 4,
+   "ids": [
+    "2923604fe586",
+    "5dc2044d09d8",
+    "78a80d23d36b",
+    "7ea04e633355"
+   ]
+  }
+ ],
+ "items": [
+  {
+   "title": "Anthropic replaced the spyware Umber Finch with another: Glistening Summit",
+   "url": "https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/",
+   "source_id": "hn",
+   "source_name": "Hacker News",
+   "published": "2026-12-31T01:14:32+00:00",
+   "summary": "",
+   "category": "community",
+   "weight": 1.1,
+   "points": 262,
+   "comments": 66,
+   "authors": "",
+   "extra": {
+    "hn_id": "51127182",
+    "hn_url": "https://news.ycombinator.com/item?id=51127182"
+   },
+   "score": 32.16,
+   "id": "5d51451b314e",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "SpaceX used Anthropic AI to train Grok",
+   "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+   "source_id": "hn",
+   "source_name": "Hacker News",
+   "published": "2026-12-30T18:09:34+00:00",
+   "summary": "",
+   "category": "community",
+   "weight": 1.1,
+   "points": 488,
+   "comments": 402,
+   "authors": "",
+   "extra": {
+    "hn_id": "51121955",
+    "hn_url": "https://news.ycombinator.com/item?id=51121955",
+    "also_on": []
+   },
+   "score": 30.62,
+   "id": "e2cdcb546625",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "Claude 5.6 now bans genealogical research?",
+   "url": "https://imgur.com/a/3YQon9a",
+   "source_id": "hn",
+   "source_name": "Hacker News",
+   "published": "2026-12-30T19:13:52+00:00",
+   "summary": "",
+   "category": "community",
+   "weight": 1.1,
+   "points": 115,
+   "comments": 87,
+   "authors": "",
+   "extra": {
+    "hn_id": "51122825",
+    "hn_url": "https://news.ycombinator.com/item?id=51122825"
+   },
+   "score": 28.01,
+   "id": "01f9f5a9c6af",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "Nobody asked for this AI future",
+   "url": "https://www.natesilver.net/p/nobody-asked-for-this-ai-future",
+   "source_id": "hn",
+   "source_name": "Hacker News",
+   "published": "2026-12-30T20:14:05+00:00",
+   "summary": "",
+   "category": "community",
+   "weight": 1.1,
+   "points": 185,
+   "comments": 198,
+   "authors": "",
+   "extra": {
+    "hn_id": "51123733",
+    "hn_url": "https://news.ycombinator.com/item?id=51123733"
+   },
+   "score": 26.2,
+   "id": "987b18c2313b",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "The Most Important Question of the Post-AI Era",
+   "url": "https://www.fredgao.com/p/black-myth-wukongs-creator-just-wrote",
+   "source_id": "hn",
+   "source_name": "Hacker News",
+   "published": "2026-12-30T23:16:43+00:00",
+   "summary": "",
+   "category": "community",
+   "weight": 1.1,
+   "points": 57,
+   "comments": 61,
+   "authors": "",
+   "extra": {
+    "hn_id": "51126021",
+    "hn_url": "https://news.ycombinator.com/item?id=51126021"
+   },
+   "score": 26.04,
+   "id": "7cc6d161ea9b",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "Elon Musk's SpaceXSI reportedly trained Grok on Claude's answers",
+   "url": "https://the-decoder.com/elon-musks-spacexsi-reportedly-trained-grok-on-claudes-answers/",
+   "source_id": "the-decoder",
+   "source_name": "The Decoder",
+   "published": "2026-12-30T17:35:15+00:00",
+   "summary": "For more than a year, SpaceX secretly used Anthropic's models to train Grok, according to The New York Times. When Anthropic cut off access, SpaceX engineers turned to personal accounts and third-party providers. After Anthropic complained, SpaceX eventually shut down training projects involving hundreds of people.",
+   "category": "product",
+   "weight": 1.3,
+   "points": 0,
+   "comments": 0,
+   "authors": "Matthias Bastian",
+   "extra": {
+    "arxiv_id": ""
+   },
+   "score": 24.33,
+   "id": "8301a31965a5",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "Anthropic limits Zero Data Retention for businesses using Claude Opus 5.6",
+   "url": "https://the-decoder.com/anthropic-limits-zero-data-retention-for-businesses-using-claude-opus-5-6/",
+   "source_id": "the-decoder",
+   "source_name": "The Decoder",
+   "published": "2026-12-30T11:21:33+00:00",
+   "summary": "Anthropic now keeps Claude Opus 5.6 prompts and responses for 30 days by default, even for companies with Zero Data Retention (ZDR) agreements. The company says it needs that data to guard against targeted jailbreaks, state-sponsored espionage, and data extortion.",
+   "category": "product",
+   "weight": 1.3,
+   "points": 0,
+   "comments": 0,
+   "authors": "Matthias Bastian",
+   "extra": {
+    "arxiv_id": ""
+   },
+   "score": 22.22,
+   "id": "af2af61388eb",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "Alibaba says Qwen-Image-3.5 can preserve image details through hundreds of edits",
+   "url": "https://the-decoder.com/alibaba-says-qwen-image-3-5-can-preserve-image-details-through-hundreds-of-edits/",
+   "source_id": "the-decoder",
+   "source_name": "The Decoder",
+   "published": "2026-12-30T13:26:54+00:00",
+   "summary": "Alibaba ATH has released Qwen-Image-3.5, a new AI model for generating and editing images. The company says it can preserve details through hundreds of edits, combine up to 10 reference images, and generate files with transparent backgrounds right out of the box.",
+   "category": "product",
+   "weight": 1.3,
+   "points": 0,
+   "comments": 0,
+   "authors": "Matthias Bastian",
+   "extra": {
+    "arxiv_id": ""
+   },
+   "score": 20.26,
+   "id": "8ea6ba24a65a",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "Claude’s office suite is a logical step toward workplace slopification",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
+   "source_id": "verge-ai",
+   "source_name": "The Verge AI",
+   "published": "2026-12-30T11:07:27-05:00",
+   "summary": "Claude's version of Google Docs makes perfect sense. If you spend a lot of time with Claude at work, and I know people who do, then why not have a handy place to build shareable documents right alongside the chatbot? But something slippery nagged at me as I tried using Claude's office suite over the […]",
+   "category": "product",
+   "weight": 1.15,
+   "points": 0,
+   "comments": 0,
+   "authors": "",
+   "extra": {
+    "arxiv_id": ""
+   },
+   "score": 20.1,
+   "id": "2777b57155e5",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "Google’s Gemini AI code breach is being investigated by the FBI",
+   "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+   "source_id": "verge-ai",
+   "source_name": "The Verge AI",
+   "published": "2026-12-30T09:28:47-05:00",
+   "summary": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Citing \"a person familiar with the matter,\" the Financial Times reports that Google is working with the agency to resolve the incident, though the extent of what was stolen from the Gemini 4 […]",
+   "category": "product",
+   "weight": 1.15,
+   "points": 0,
+   "comments": 0,
+   "authors": "",
+   "extra": {
+    "arxiv_id": ""
+   },
+   "score": 19.28,
+   "id": "9fa416b9098d",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "Bytedance launches SeedWorld, a \"programmable world model\" for creating interactive 4D worlds",
+   "url": "https://the-decoder.com/bytedance-launches-seedworld-a-programmable-world-model-for-creating-interactive-4d-worlds/",
+   "source_id": "the-decoder",
+   "source_name": "The Decoder",
+   "published": "2026-12-30T14:46:24+00:00",
+   "summary": "ByteDance is launching SeedWorld, a \"programmable world model\" that generates 4D worlds complete with physics, long-term memory, and sound. Users can control cameras, objects, and events with a mouse, keyboard, or voice commands. In early experiments, the developers say training in SeedWorld even helped real-world robots complete tasks more often. For now, SeedWorld 1.0 Preview is available to select corporate partners by invitation only.",
+   "category": "product",
+   "weight": 1.3,
+   "points": 0,
+   "comments": 0,
+   "authors": "Matthias Bastian",
+   "extra": {
+    "arxiv_id": ""
+   },
+   "score": 18.93,
+   "id": "d00d9f5a7b1a",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "Alphabet calls the Gemini code theft \"material\" but won't say whether model weights were stolen too",
+   "url": "https://the-decoder.com/alphabet-calls-the-gemini-code-theft-material-but-wont-say-whether-model-weights-were-stolen-too/",
+   "source_id": "the-decoder",
+   "source_name": "The Decoder",
+   "published": "2026-12-30T10:08:23+00:00",
+   "summary": "Google says an attacker exploited a vulnerability involving an employee's credentials to break into a testing environment on December 24 and 25, 2026, and steal code from Gemini 4 Hydrogen and Gemini 4 Carbon. The company found no signs that the attacker accessed user data. With other AI companies facing similar threats, Google is calling on the industry to work together to fend off attacks.",
+   "category": "product",
+   "weight": 1.3,
+   "points": 0,
+   "comments": 0,
+   "authors": "Matthias Bastian",
+   "extra": {
+    "arxiv_id": ""
+   },
+   "score": 18.61,
+   "id": "f3d0b919001e",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "How to get the AI pop-ups in your Google Docs to go away",
+   "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+   "source_id": "techcrunch-ai",
+   "source_name": "TechCrunch AI",
+   "published": "2026-12-30T15:27:00+00:00",
+   "summary": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away.",
+   "category": "product",
+   "weight": 1.2,
+   "points": 0,
+   "comments": 0,
+   "authors": "Amanda Silberling",
+   "extra": {
+    "arxiv_id": ""
+   },
+   "score": 17.27,
+   "id": "18bd5bc07b96",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "Alibaba Qwen Releases Qwen-Image-3.5 for 100+ Round Image Editing",
+   "url": "https://www.marktechpost.com/2026/12/30/alibaba-qwen-image-3-5-image-editing-model/",
+   "source_id": "marktechpost",
+   "source_name": "MarkTechPost",
+   "published": "2026-12-30T10:43:15+00:00",
+   "summary": "Alibaba's Qwen team released Qwen-Image-3.5, a hosted image generation and editing model. It scores 1,481 on Arena's single image edit board, accepts 10 reference images, and charges $0.012 per 1K output. No weights are available.",
+   "category": "product",
+   "weight": 0.9,
+   "points": 0,
+   "comments": 0,
+   "authors": "Michal Sutter",
+   "extra": {
+    "arxiv_id": ""
+   },
+   "score": 15.9,
+   "id": "15128eb2ef60",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "Google pulls yet another Pixel AI feature that it hyped at launch",
+   "url": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
+   "source_id": "verge-ai",
+   "source_name": "The Verge AI",
+   "published": "2026-12-30T06:00:48-05:00",
+   "summary": "After making its debut on the Pixel 10 last year, Google is now scrapping the Camera Coach feature that's designed to help you take better photos. In an email sent to Pixel users, Google says Camera Coach will be automatically removed from the Camera app on Pixel 10 and Pixel 11 devices on January 31st, […]",
+   "category": "product",
+   "weight": 1.15,
+   "points": 0,
+   "comments": 0,
+   "authors": "",
+   "extra": {
+    "arxiv_id": ""
+   },
+   "score": 15.55,
+   "id": "db1d6fd63a80",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "Can General-Purpose AI Assistants Plan an EV Road Trip? A mechanically scored benchmark of ChatGPT, Claude and Gemini against a charging-aware planner",
+   "url": "https://arxiv.org/abs/2612.37917",
+   "source_id": "arxiv-cl",
+   "source_name": "arXiv cs.CL",
+   "published": "2026-12-30T00:00:00-05:00",
+   "summary": "General-purpose AI assistants are increasingly asked to plan electric-vehicle (EV) road trips, where a plausible-looking plan can strand a driver. We asked ChatGPT, Claude and Gemini, in their consumer web apps with web search on, to plan five EV road trips…",
+   "category": "research",
+   "weight": 0.5,
+   "points": 0,
+   "comments": 0,
+   "authors": "Bryan Dixon",
+   "extra": {
+    "arxiv_id": "2612.37917"
+   },
+   "score": 15.04,
+   "id": "3bd8a003b52f",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "Testing Safeguards in Claude and GPT",
+   "url": "https://arxiv.org/abs/2612.42575",
+   "source_id": "arxiv-cl",
+   "source_name": "arXiv cs.CL",
+   "published": "2026-12-30T00:00:00-05:00",
+   "summary": "We measured Claude API classifier stops and Codex visible refusals on a shared bank of 200 English questions selected around documented safeguard topics and legitimate research, educational, clinical, defensive-security, and everyday tasks. In the common…",
+   "category": "research",
+   "weight": 0.5,
+   "points": 0,
+   "comments": 0,
+   "authors": "Genliang Zhu, Ziyuan Wang 等",
+   "extra": {
+    "arxiv_id": "2612.42575"
+   },
+   "score": 11.04,
+   "id": "2eefef48d3a5",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "Character-R1: Enhancing Role-Aware Reasoning in Role-Playing Agents via RLVR",
+   "url": "https://arxiv.org/abs/2601.04611",
+   "source_id": "arxiv-cl",
+   "source_name": "arXiv cs.CL",
+   "published": "2026-12-30T00:00:00-05:00",
+   "summary": "Current role-playing agents (RPAs) are typically constructed by imitating surface-level behaviors, but this approach lacks internal cognitive consistency, often causing out-of-character errors in complex situations. To address this, we propose Character-R1…",
+   "category": "research",
+   "weight": 0.5,
+   "points": 0,
+   "comments": 0,
+   "authors": "Yihong Tang, Kehai Chen 等",
+   "extra": {
+    "arxiv_id": "2601.04611"
+   },
+   "score": 11.04,
+   "id": "f0ba2cde14fb",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "Stop Fixating on Prompts: Reasoning Hijacking and Constraint Tightening for Red-Teaming LLM Agents",
+   "url": "https://arxiv.org/abs/2604.05549",
+   "source_id": "arxiv-cl",
+   "source_name": "arXiv cs.CL",
+   "published": "2026-12-30T00:00:00-05:00",
+   "summary": "With the widespread application of LLM-based agents across various domains, their complexity has introduced new security threats. Existing red-team methods mostly rely on modifying user prompts, which lack adaptability to new data and may impact the agent's…",
+   "category": "research",
+   "weight": 0.5,
+   "points": 0,
+   "comments": 0,
+   "authors": "Yanxu Mao, Peipei Liu 等",
+   "extra": {
+    "arxiv_id": "2604.05549"
+   },
+   "score": 11.04,
+   "id": "2a29e24f1413",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "CRPO: Character-centric Group Relative Policy Optimization for Role-aware Reasoning in Role-playing Agents",
+   "url": "https://arxiv.org/abs/2605.25511",
+   "source_id": "arxiv-cl",
+   "source_name": "arXiv cs.CL",
+   "published": "2026-12-30T00:00:00-05:00",
+   "summary": "Recent advancements in Reinforcement Learning (RL), particularly Group Relative Policy Optimization (GRPO), have significantly enhanced the reasoning capabilities of Large Language Models. However, applying these problem-centric optimization methods to…",
+   "category": "research",
+   "weight": 0.5,
+   "points": 0,
+   "comments": 0,
+   "authors": "Yihong Tang, Kehai Chen 等",
+   "extra": {
+    "arxiv_id": "2605.25511"
+   },
+   "score": 11.04,
+   "id": "4234e497ab2d",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "Locate, Judge, Read: Role-Specialized Tool Agents over a Knowledge-Point Index for Open-Domain Multimodal Document QA",
+   "url": "https://arxiv.org/abs/2610.13128",
+   "source_id": "arxiv-cl",
+   "source_name": "arXiv cs.CL",
+   "published": "2026-12-30T00:00:00-05:00",
+   "summary": "Question answering over large heterogeneous document collections requires first finding the right passages and then reading them, yet current retrieval-augmented agents give one model both kinds of tools and let it schedule itself. We present KnowForge, a…",
+   "category": "research",
+   "weight": 0.5,
+   "points": 0,
+   "comments": 0,
+   "authors": "Wenlin Lin, Fanzhe Wei",
+   "extra": {
+    "arxiv_id": "2610.13128"
+   },
+   "score": 11.04,
+   "id": "6d843ea56fc5",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "FakeWorldEval400: A Contract-Grounded Benchmark for Evaluating Multi-User Coordination in Language Agents",
+   "url": "https://arxiv.org/abs/2612.43175",
+   "source_id": "arxiv-cl",
+   "source_name": "arXiv cs.CL",
+   "published": "2026-12-30T00:00:00-05:00",
+   "summary": "Language agents increasingly operate in workflows involving multiple users, sessions, and evolving permissions, making reliable coordination essential. However, task completion and response quality alone cannot establish whether an agent addresses the…",
+   "category": "research",
+   "weight": 0.5,
+   "points": 0,
+   "comments": 0,
+   "authors": "Haoen Feng, Siyuan Yin 等",
+   "extra": {
+    "arxiv_id": "2612.43175"
+   },
+   "score": 10.04,
+   "id": "ab7efafb0b42",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "Validator Acceptance Alone Does Not Establish Behavioral Fidelity: Auditing Synthetic Benchmarks for LLM Agents",
+   "url": "https://arxiv.org/abs/2612.44534",
+   "source_id": "arxiv-cl",
+   "source_name": "arXiv cs.CL",
+   "published": "2026-12-30T00:00:00-05:00",
+   "summary": "Synthetic benchmarks for tool-using LLM agents are usually filtered by a validator, and the share of accepted items is read as a sign of quality. We test whether accepted items reproduce the agent behavior (rate of unsafe actions) of a reference benchmark…",
+   "category": "research",
+   "weight": 0.5,
+   "points": 0,
+   "comments": 0,
+   "authors": "Hamed Razavi",
+   "extra": {
+    "arxiv_id": "2612.44534"
+   },
+   "score": 10.04,
+   "id": "67d08e3172dd",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "Can GPT-4V(ision) Serve Medical Applications? Case Studies on GPT-4V for Multimodal Medical Diagnosis",
+   "url": "https://arxiv.org/abs/2310.09909",
+   "source_id": "arxiv-cl",
+   "source_name": "arXiv cs.CL",
+   "published": "2026-12-30T00:00:00-05:00",
+   "summary": "Driven by the large foundation models, the development of artificial intelligence has witnessed tremendous progress lately, leading to a surge of general interest from the public. In this study, we aim to assess the performance of OpenAI's newest model…",
+   "category": "research",
+   "weight": 0.5,
+   "points": 0,
+   "comments": 0,
+   "authors": "Chaoyi Wu, Jiayu Lei 等",
+   "extra": {
+    "arxiv_id": "2310.09909"
+   },
+   "score": 10.04,
+   "id": "3c577450194e",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "When Agents Learn to Be You: Benchmarking Privacy Leakage, Impersonation Risk, and Defenses in Persona Skills",
+   "url": "https://arxiv.org/abs/2608.03700",
+   "source_id": "arxiv-cl",
+   "source_name": "arXiv cs.CL",
+   "published": "2026-12-30T00:00:00-05:00",
+   "summary": "Persona skills distill personal interaction histories into portable and executable artifacts for downstream agents. While enabling flexible personalization, this process concentrates fragmented personal signals, amplifies their impact through reuse, and…",
+   "category": "research",
+   "weight": 0.5,
+   "points": 0,
+   "comments": 0,
+   "authors": "Yongli Xiang, Zhifang Zhang 等",
+   "extra": {
+    "arxiv_id": "2608.03700"
+   },
+   "score": 10.04,
+   "id": "7aa53a3a490a",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "Understanding and Improving LLM Reasoning Reliability in Multimodal Geometry Proofs",
+   "url": "https://arxiv.org/abs/2612.42926",
+   "source_id": "arxiv-cl",
+   "source_name": "arXiv cs.CL",
+   "published": "2026-12-30T00:00:00-05:00",
+   "summary": "Large language models (LLMs) have shown promising capabilities in mathematical reasoning, yet their reliability remains challenging due to reasoning failures in generated proofs. Geometry proof tasks further amplify this challenge as they require multimodal…",
+   "category": "research",
+   "weight": 0.5,
+   "points": 0,
+   "comments": 0,
+   "authors": "Junyi Liu, Stanley Kok",
+   "extra": {
+    "arxiv_id": "2612.42926"
+   },
+   "score": 9.04,
+   "id": "ed7eea352f4d",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "Active Rule Discovery for Data Agents via Equality Queries",
+   "url": "https://arxiv.org/abs/2612.43406",
+   "source_id": "arxiv-cl",
+   "source_name": "arXiv cs.CL",
+   "published": "2026-12-30T00:00:00-05:00",
+   "summary": "Data agents can generate several programs to compute a business metric, yet the programs may agree even when they all misinterpret the same rule. We ask how an agent can detect and learn from these errors when a reconciliation service keeps report totals…",
+   "category": "research",
+   "weight": 0.5,
+   "points": 0,
+   "comments": 0,
+   "authors": "Meimei Zhang, Wanru Shao 等",
+   "extra": {
+    "arxiv_id": "2612.43406"
+   },
+   "score": 9.04,
+   "id": "53962fe0e34d",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "Google Cloud Open-Sources SpannerCG, a Code Graph for Coding Agents",
+   "url": "https://www.marktechpost.com/2026/12/30/google-cloud-spannercg-code-graph-ai-coding-agents/",
+   "source_id": "marktechpost",
+   "source_name": "MarkTechPost",
+   "published": "2026-12-30T18:15:29+00:00",
+   "summary": "SpannerCG is an open-source code graph from Google Cloud that AI coding agents query over MCP instead of searching files. Google claims up to 50% fewer tokens, but outside tests are mixed.",
+   "category": "opensource",
+   "weight": 0.9,
+   "points": 0,
+   "comments": 0,
+   "authors": "Asif Razzaq",
+   "extra": {
+    "arxiv_id": ""
+   },
+   "score": 21.67,
+   "id": "d23bcaaca4ac",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "15 Best Agent Harnesses Compared: Same Model, Different Bill",
+   "url": "https://www.marktechpost.com/2026/12/30/best-agent-harnesses-compared/",
+   "source_id": "marktechpost",
+   "source_name": "MarkTechPost",
+   "published": "2026-12-30T22:40:23+00:00",
+   "summary": "We ranked 15 agent harnesses on cost per solved task, permissions, model choice, license and prompt size. With the same model, one harness can cost 4 times more than another. Codex CLI comes 1st.",
+   "category": "opensource",
+   "weight": 0.9,
+   "points": 0,
+   "comments": 0,
+   "authors": "Asif Razzaq",
+   "extra": {
+    "arxiv_id": ""
+   },
+   "score": 19.88,
+   "id": "b13eed86789e",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "When AI agents call, South Korea says it's OK to hang up",
+   "url": "https://the-decoder.com/when-ai-agents-call-south-korea-says-its-ok-to-hang-up/",
+   "source_id": "the-decoder",
+   "source_name": "The Decoder",
+   "published": "2026-12-30T16:38:56+00:00",
+   "summary": "South Korea has issued emergency guidelines giving government employees discretion to hang up on AI agents. In less than two months, the number of people using one such app each week has grown roughly 50-fold to about 1.17 million.",
+   "category": "business",
+   "weight": 1.3,
+   "points": 0,
+   "comments": 0,
+   "authors": "Matthias Bastian",
+   "extra": {
+    "arxiv_id": ""
+   },
+   "score": 22.86,
+   "id": "0ba747ebe2ba",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "Medical journal NEJM AI makes AI checks a standard part of peer review",
+   "url": "https://the-decoder.com/medical-journal-nejm-ai-makes-ai-checks-a-standard-part-of-peer-review/",
+   "source_id": "the-decoder",
+   "source_name": "The Decoder",
+   "published": "2026-12-30T18:17:47+00:00",
+   "summary": "Starting in 2027, NEJM AI will require just one outside review instead of two and make AI-assisted editorial checks a standard part of peer review. The change comes as the journal struggles to find enough reviewers to keep up with a surge in submissions. Under the new policy, AI tools may flag errors but not make recommendations. Human editors will still make every decision.",
+   "category": "business",
+   "weight": 1.3,
+   "points": 0,
+   "comments": 0,
+   "authors": "Manuel Uth",
+   "extra": {
+    "arxiv_id": ""
+   },
+   "score": 19.69,
+   "id": "6a0f6edd0d1a",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "Meta AI chief: Humans are 'retards' and tech will replace them",
+   "url": "https://www.thetimes.com/uk/technology-uk/article/meta-ai-chief-humans-alexandr-wang-ttnk5qg9g",
+   "source_id": "hn",
+   "source_name": "Hacker News",
+   "published": "2026-12-30T22:32:15+00:00",
+   "summary": "",
+   "category": "community",
+   "weight": 1.1,
+   "points": 40,
+   "comments": 1,
+   "authors": "",
+   "extra": {
+    "hn_id": "51125536",
+    "hn_url": "https://news.ycombinator.com/item?id=51125536"
+   },
+   "score": 25.17,
+   "id": "899b1914568d",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "Anthropic is building a program to get right wing medias on board",
+   "url": "https://www.reddit.com/r/Anthropic/comments/1yx9zvt/anthropic_is_building_a_program_to_get_rightwing/",
+   "source_id": "hn",
+   "source_name": "Hacker News",
+   "published": "2026-12-30T15:05:26+00:00",
+   "summary": "",
+   "category": "community",
+   "weight": 1.1,
+   "points": 56,
+   "comments": 27,
+   "authors": "",
+   "extra": {
+    "hn_id": "51119693",
+    "hn_url": "https://news.ycombinator.com/item?id=51119693"
+   },
+   "score": 24.92,
+   "id": "030093b3e71d",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "How LLMs work, an intuitive and visual guide",
+   "url": "https://www.jonathanlhuang.com/llms/",
+   "source_id": "hn",
+   "source_name": "Hacker News",
+   "published": "2026-12-30T16:38:29+00:00",
+   "summary": "",
+   "category": "community",
+   "weight": 1.1,
+   "points": 867,
+   "comments": 185,
+   "authors": "",
+   "extra": {
+    "hn_id": "51120884",
+    "hn_url": "https://news.ycombinator.com/item?id=51120884"
+   },
+   "score": 24.86,
+   "id": "8fba9b18211e",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "Claude is refusing to do a ton of math now",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
+   "source_id": "hn",
+   "source_name": "Hacker News",
+   "published": "2026-12-30T12:10:02+00:00",
+   "summary": "",
+   "category": "community",
+   "weight": 1.1,
+   "points": 90,
+   "comments": 35,
+   "authors": "",
+   "extra": {
+    "hn_id": "51117896",
+    "hn_url": "https://news.ycombinator.com/item?id=51117896"
+   },
+   "score": 24.13,
+   "id": "2e88e4a4c0bd",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "Show HN: Strict – Peer-to-peer Mac screen sharing powered by Tailscale",
+   "url": "https://strict.ai/blog/peer-to-peer-mac-screen-sharing",
+   "source_id": "hn",
+   "source_name": "Hacker News",
+   "published": "2026-12-30T19:16:35+00:00",
+   "summary": "",
+   "category": "community",
+   "weight": 1.1,
+   "points": 60,
+   "comments": 28,
+   "authors": "",
+   "extra": {
+    "hn_id": "51122864",
+    "hn_url": "https://news.ycombinator.com/item?id=51122864"
+   },
+   "score": 24.11,
+   "id": "b3e7053b2ad5",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "AI Memorized the Internet. That's Not Intelligence. – Yann LeCun [video]",
+   "url": "https://www.youtube.com/watch?v=HjKRaty1dU4",
+   "source_id": "hn",
+   "source_name": "Hacker News",
+   "published": "2026-12-30T20:20:51+00:00",
+   "summary": "",
+   "category": "community",
+   "weight": 1.1,
+   "points": 40,
+   "comments": 23,
+   "authors": "",
+   "extra": {
+    "hn_id": "51123829",
+    "hn_url": "https://news.ycombinator.com/item?id=51123829"
+   },
+   "score": 24.07,
+   "id": "3955829410a2",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "Meta AI boss apologises for using slur and calling humans 'stupid'",
+   "url": "https://www.bbc.com/news/articles/c6877pgrel7jo",
+   "source_id": "hn",
+   "source_name": "Hacker News",
+   "published": "2026-12-30T17:19:20+00:00",
+   "summary": "",
+   "category": "community",
+   "weight": 1.1,
+   "points": 45,
+   "comments": 25,
+   "authors": "",
+   "extra": {
+    "hn_id": "51121343",
+    "hn_url": "https://news.ycombinator.com/item?id=51121343"
+   },
+   "score": 22.72,
+   "id": "5a994298b8d8",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "Spain arrests man suspected of AI-powered cyberattack on traffic authority",
+   "url": "https://www.reuters.com/technology/spain-arrests-man-suspected-ai-powered-cyberattack-traffic-authority-2026-12-30/",
+   "source_id": "hn",
+   "source_name": "Hacker News",
+   "published": "2026-12-30T15:42:51+00:00",
+   "summary": "",
+   "category": "community",
+   "weight": 1.1,
+   "points": 64,
+   "comments": 30,
+   "authors": "",
+   "extra": {
+    "hn_id": "51120164",
+    "hn_url": "https://news.ycombinator.com/item?id=51120164"
+   },
+   "score": 22.42,
+   "id": "7198bae01abc",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "AI Agents Are Destroying Online Privacy in Entirely New Ways",
+   "url": "https://www.wired.com/story/expired-tired-wired-ai-agents-privacy/",
+   "source_id": "wired-ai",
+   "source_name": "WIRED AI",
+   "published": "2026-12-30T11:00:00+00:00",
+   "summary": "If you think targeted advertising is bad—wait until you see what happens when you ask AI agents to fix your life.",
+   "category": "news",
+   "weight": 1.05,
+   "points": 0,
+   "comments": 0,
+   "authors": "Matt Burgess",
+   "extra": {
+    "arxiv_id": ""
+   },
+   "score": 17.54,
+   "id": "2923604fe586",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "Meta AI chief Alexandr Wang says his remarks about humans being \"so stupid\" that AI will replace them were a thought experiment",
+   "url": "https://the-decoder.com/meta-ai-chief-alexandr-wang-says-his-remarks-about-humans-being-so-stupid-that-ai-will-replace-them-were-a-thought-experiment/",
+   "source_id": "the-decoder",
+   "source_name": "The Decoder",
+   "published": "2026-12-30T09:41:34+00:00",
+   "summary": "Meta AI chief Alexandr Wang told a private gathering that humans were stupid compared with AI, according to The New York Times. In the scenario he laid out, AI would replace workers and entrepreneurs, and a handful of big AI labs like Meta would soon control the global economy. Wang says the debate deliberately focused on worst-case scenarios.",
+   "category": "news",
+   "weight": 1.3,
+   "points": 0,
+   "comments": 0,
+   "authors": "Matthias Bastian",
+   "extra": {
+    "arxiv_id": ""
+   },
+   "score": 15.39,
+   "id": "5dc2044d09d8",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "What Is an Agent Harness? How It Works, What It Costs and Where It Fails",
+   "url": "https://www.marktechpost.com/2026/12/30/what-is-an-agent-harness/",
+   "source_id": "marktechpost",
+   "source_name": "MarkTechPost",
+   "published": "2026-12-30T10:56:04+00:00",
+   "summary": "An agent harness is the software around an AI model that lets it do work. It runs the loop, gives the model tools, checks each action and decides when to stop. This guide explains how one works, what it costs and where it fails.",
+   "category": "news",
+   "weight": 0.9,
+   "points": 0,
+   "comments": 0,
+   "authors": "Asif Razzaq",
+   "extra": {
+    "arxiv_id": ""
+   },
+   "score": 14.01,
+   "id": "78a80d23d36b",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "Quoting Helen Toner",
+   "url": "https://simonwillison.net/2026/Dec/30/helen-toner/",
+   "source_id": "simonw",
+   "source_name": "Simon Willison",
+   "published": "2026-12-30T12:44:22+00:00",
+   "summary": "If Google's model weights were not stolen, they should make that crystal clear immediately. The current announcement makes it sound like the weights might indeed have been taken, which would be the first known case of this happening to a leading AI company. — Helen Toner , responding to Google's frustratingly vague announcement Unauthorized exfiltration from a testing environment Tags: ai-ethics , gemini , google , generative-ai , ai , llms",
+   "category": "news",
+   "weight": 1.0,
+   "points": 0,
+   "comments": 0,
+   "authors": "",
+   "extra": {
+    "arxiv_id": ""
+   },
+   "score": 13.91,
+   "id": "7ea04e633355",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  }
+ ]
+}

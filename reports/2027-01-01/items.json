@@ -1,0 +1,877 @@
+{
+ "date": "2027-01-01",
+ "generated_at": "2027-01-01T13:15:32.246153+08:00",
+ "window_start": "2026-12-31T11:15:32.246153+08:00",
+ "window_end": "2027-01-01T13:15:32.246153+08:00",
+ "total_fetched": 33,
+ "total_deduped": 33,
+ "total_kept": 28,
+ "sources": [
+  {
+   "id": "hn",
+   "name": "Hacker News",
+   "status": "ok 17",
+   "count": 17
+  },
+  {
+   "id": "openai",
+   "name": "OpenAI",
+   "status": "ok 1492",
+   "count": 0
+  },
+  {
+   "id": "deepmind",
+   "name": "Google DeepMind",
+   "status": "ok 100",
+   "count": 0
+  },
+  {
+   "id": "hf-blog",
+   "name": "Hugging Face",
+   "status": "ok 100",
+   "count": 0
+  },
+  {
+   "id": "the-decoder",
+   "name": "The Decoder",
+   "status": "ok 10",
+   "count": 5
+  },
+  {
+   "id": "techcrunch-ai",
+   "name": "TechCrunch AI",
+   "status": "ok 20",
+   "count": 2
+  },
+  {
+   "id": "verge-ai",
+   "name": "The Verge AI",
+   "status": "ok 10",
+   "count": 1
+  },
+  {
+   "id": "mittr-ai",
+   "name": "MIT Tech Review",
+   "status": "ok 10",
+   "count": 0
+  },
+  {
+   "id": "wired-ai",
+   "name": "WIRED AI",
+   "status": "ok 10",
+   "count": 2
+  },
+  {
+   "id": "simonw",
+   "name": "Simon Willison",
+   "status": "ok 30",
+   "count": 3
+  },
+  {
+   "id": "marktechpost",
+   "name": "MarkTechPost",
+   "status": "ok 10",
+   "count": 3
+  },
+  {
+   "id": "nvidia",
+   "name": "NVIDIA Blog",
+   "status": "ok 18",
+   "count": 0
+  },
+  {
+   "id": "arxiv-ai",
+   "name": "arXiv cs.AI",
+   "status": "ok 0",
+   "count": 0
+  },
+  {
+   "id": "arxiv-lg",
+   "name": "arXiv cs.LG",
+   "status": "ok 0",
+   "count": 0
+  },
+  {
+   "id": "arxiv-cl",
+   "name": "arXiv cs.CL",
+   "status": "ok 0",
+   "count": 0
+  }
+ ],
+ "highlights": [
+  {
+   "title": "Opus 5.6 refuses to engage in jokes about Anthropic or Dario",
+   "url": "https://twitter.com/thdxr/status/2138493207973376212",
+   "source_id": "hn",
+   "source_name": "Hacker News",
+   "published": "2026-12-31T21:12:35+00:00",
+   "summary": "",
+   "category": "community",
+   "weight": 1.1,
+   "points": 374,
+   "comments": 150,
+   "authors": "",
+   "extra": {
+    "hn_id": "51138850",
+    "hn_url": "https://news.ycombinator.com/item?id=51138850"
+   },
+   "score": 29.98,
+   "id": "cb5eac44dfe0",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "OpenAI Lost More Money in 3 Months Than Anthropic Has in Its History",
+   "url": "https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public/",
+   "source_id": "hn",
+   "source_name": "Hacker News",
+   "published": "2026-12-31T15:09:24+00:00",
+   "summary": "",
+   "category": "community",
+   "weight": 1.1,
+   "points": 256,
+   "comments": 264,
+   "authors": "",
+   "extra": {
+    "hn_id": "51133791",
+    "hn_url": "https://news.ycombinator.com/item?id=51133791"
+   },
+   "score": 29.95,
+   "id": "30deccfc1b59",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "Every new Democrat in the House has campaign money from people at Anthropic",
+   "url": "https://github.com/kevinnbass/anthropic-political-money-and-network/tree/main/figures/every_new_house_democrat_and_anthropic",
+   "source_id": "hn",
+   "source_name": "Hacker News",
+   "published": "2026-12-31T19:00:34+00:00",
+   "summary": "",
+   "category": "community",
+   "weight": 1.1,
+   "points": 314,
+   "comments": 176,
+   "authors": "",
+   "extra": {
+    "hn_id": "51137223",
+    "hn_url": "https://news.ycombinator.com/item?id=51137223"
+   },
+   "score": 28.88,
+   "id": "67b2d09d6b19",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "AI isn't out of control. Its CEOs are",
+   "url": "https://broligarchy.substack.com/p/ai-isnt-out-of-control-its-ceos-are",
+   "source_id": "hn",
+   "source_name": "Hacker News",
+   "published": "2027-01-01T01:20:18+00:00",
+   "summary": "",
+   "category": "community",
+   "weight": 1.1,
+   "points": 153,
+   "comments": 35,
+   "authors": "",
+   "extra": {
+    "hn_id": "51141318",
+    "hn_url": "https://news.ycombinator.com/item?id=51141318"
+   },
+   "score": 28.31,
+   "id": "251695a496db",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "ChatGPT Desktop uploads local code with training and analytics off",
+   "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+   "source_id": "hn",
+   "source_name": "Hacker News",
+   "published": "2026-12-31T15:01:25+00:00",
+   "summary": "",
+   "category": "community",
+   "weight": 1.1,
+   "points": 1362,
+   "comments": 479,
+   "authors": "",
+   "extra": {
+    "hn_id": "51133672",
+    "hn_url": "https://news.ycombinator.com/item?id=51133672"
+   },
+   "score": 26.88,
+   "id": "e52dcf1bfef7",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  }
+ ],
+ "sections": [
+  {
+   "key": "product",
+   "total": 6,
+   "ids": [
+    "dccf077ff5a2",
+    "1ab49190905d",
+    "92fab24eb544",
+    "b9b8bc982b5f",
+    "01a697943df4",
+    "72152a154cd9"
+   ]
+  },
+  {
+   "key": "research",
+   "total": 1,
+   "ids": [
+    "619e270a5c72"
+   ]
+  },
+  {
+   "key": "opensource",
+   "total": 1,
+   "ids": [
+    "d5940274c0b8"
+   ]
+  },
+  {
+   "key": "business",
+   "total": 1,
+   "ids": [
+    "c486a146fa74"
+   ]
+  },
+  {
+   "key": "community",
+   "total": 12,
+   "ids": [
+    "d7bd22a0c899",
+    "165d7fb7ac10",
+    "b6d449f5b390",
+    "07d3fbac9d77",
+    "111502841d46",
+    "e7476843c1d6",
+    "d6e2c4b7c84b",
+    "bb2b389150a2"
+   ]
+  },
+  {
+   "key": "news",
+   "total": 7,
+   "ids": [
+    "34dcbe79b472",
+    "2effa0198cc9",
+    "b385f383a17b",
+    "02f4224a51a2",
+    "e696e166b660",
+    "1e04916638d2"
+   ]
+  }
+ ],
+ "items": [
+  {
+   "title": "Opus 5.6 refuses to engage in jokes about Anthropic or Dario",
+   "url": "https://twitter.com/thdxr/status/2138493207973376212",
+   "source_id": "hn",
+   "source_name": "Hacker News",
+   "published": "2026-12-31T21:12:35+00:00",
+   "summary": "",
+   "category": "community",
+   "weight": 1.1,
+   "points": 374,
+   "comments": 150,
+   "authors": "",
+   "extra": {
+    "hn_id": "51138850",
+    "hn_url": "https://news.ycombinator.com/item?id=51138850"
+   },
+   "score": 29.98,
+   "id": "cb5eac44dfe0",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "OpenAI Lost More Money in 3 Months Than Anthropic Has in Its History",
+   "url": "https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public/",
+   "source_id": "hn",
+   "source_name": "Hacker News",
+   "published": "2026-12-31T15:09:24+00:00",
+   "summary": "",
+   "category": "community",
+   "weight": 1.1,
+   "points": 256,
+   "comments": 264,
+   "authors": "",
+   "extra": {
+    "hn_id": "51133791",
+    "hn_url": "https://news.ycombinator.com/item?id=51133791"
+   },
+   "score": 29.95,
+   "id": "30deccfc1b59",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "Every new Democrat in the House has campaign money from people at Anthropic",
+   "url": "https://github.com/kevinnbass/anthropic-political-money-and-network/tree/main/figures/every_new_house_democrat_and_anthropic",
+   "source_id": "hn",
+   "source_name": "Hacker News",
+   "published": "2026-12-31T19:00:34+00:00",
+   "summary": "",
+   "category": "community",
+   "weight": 1.1,
+   "points": 314,
+   "comments": 176,
+   "authors": "",
+   "extra": {
+    "hn_id": "51137223",
+    "hn_url": "https://news.ycombinator.com/item?id=51137223"
+   },
+   "score": 28.88,
+   "id": "67b2d09d6b19",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "AI isn't out of control. Its CEOs are",
+   "url": "https://broligarchy.substack.com/p/ai-isnt-out-of-control-its-ceos-are",
+   "source_id": "hn",
+   "source_name": "Hacker News",
+   "published": "2027-01-01T01:20:18+00:00",
+   "summary": "",
+   "category": "community",
+   "weight": 1.1,
+   "points": 153,
+   "comments": 35,
+   "authors": "",
+   "extra": {
+    "hn_id": "51141318",
+    "hn_url": "https://news.ycombinator.com/item?id=51141318"
+   },
+   "score": 28.31,
+   "id": "251695a496db",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "ChatGPT Desktop uploads local code with training and analytics off",
+   "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+   "source_id": "hn",
+   "source_name": "Hacker News",
+   "published": "2026-12-31T15:01:25+00:00",
+   "summary": "",
+   "category": "community",
+   "weight": 1.1,
+   "points": 1362,
+   "comments": 479,
+   "authors": "",
+   "extra": {
+    "hn_id": "51133672",
+    "hn_url": "https://news.ycombinator.com/item?id=51133672"
+   },
+   "score": 26.88,
+   "id": "e52dcf1bfef7",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "Grok 5 and River-1-Base",
+   "url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
+   "source_id": "simonw",
+   "source_name": "Simon Willison",
+   "published": "2026-12-31T23:33:36+00:00",
+   "summary": "It's the last day of 2026 and two separate labs are rushing out one last model. SpaceX Super Intelligence (they embraced the \"SI\" embarrassment by renaming from SpaceXSI earlier this year - the name switched in their Terms of Service on October 12th ) just announced Grok 5 . Their internal benchmarks rank it highly: On real world SpaceX and Tesla engineering benchmarks, Grok 5 exceeds all publicly available models. Artificial Analysis score it equal to Gemini 4 Neon , just behind OpenAI and…",
+   "category": "product",
+   "weight": 1.0,
+   "points": 0,
+   "comments": 0,
+   "authors": "",
+   "extra": {
+    "arxiv_id": ""
+   },
+   "score": 21.15,
+   "id": "dccf077ff5a2",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+   "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+   "source_id": "techcrunch-ai",
+   "source_name": "TechCrunch AI",
+   "published": "2026-12-31T18:30:00+00:00",
+   "summary": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.",
+   "category": "product",
+   "weight": 1.2,
+   "points": 0,
+   "comments": 0,
+   "authors": "Lauren Forristal, TechCrunch Staff",
+   "extra": {
+    "arxiv_id": ""
+   },
+   "score": 18.62,
+   "id": "1ab49190905d",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "Frontier Radar #6: Thinking in the age of its technological reproducibility",
+   "url": "https://the-decoder.com/thinking-in-the-age-of-its-technological-reproducibility/",
+   "source_id": "the-decoder",
+   "source_name": "The Decoder",
+   "published": "2026-12-31T13:59:56+00:00",
+   "summary": "Anthropic mathematician Levent Alpöge proved the Riemann hypothesis with Claude, yet he describes the achievement as \"a loss of a principal guiding light.\" After art and code, mathematical proofs are now just a prompt away. Frontier Radar #6 explores why this breakthrough is triggering a crisis of purpose and who will still be able to afford the time to think.",
+   "category": "product",
+   "weight": 1.3,
+   "points": 0,
+   "comments": 0,
+   "authors": "Maximilian Schreiner",
+   "extra": {
+    "arxiv_id": ""
+   },
+   "score": 17.37,
+   "id": "92fab24eb544",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "Changing one word flips AI detector Pangram's verdict from 100 percent AI to fully human",
+   "url": "https://the-decoder.com/changing-one-word-flips-ai-detector-pangrams-verdict-from-100-percent-ai-to-fully-human/",
+   "source_id": "the-decoder",
+   "source_name": "The Decoder",
+   "published": "2026-12-31T12:33:29+00:00",
+   "summary": "Replacing \"Claude\" with \"Chrome\" in one post flipped AI detector Pangram's verdict from 100 percent AI to 100 percent human. CEO Max Spero says improvements are in the works, but Pangram remains a black box even to its own team.",
+   "category": "product",
+   "weight": 1.3,
+   "points": 0,
+   "comments": 0,
+   "authors": "Matthias Bastian",
+   "extra": {
+    "arxiv_id": ""
+   },
+   "score": 16.65,
+   "id": "b9b8bc982b5f",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "Alibaba Qwen Releases Qwen-Audio-4 Live, ASR and TTS Voice Models",
+   "url": "https://www.marktechpost.com/2026/12/31/qwen-audio-4-live-asr-tts/",
+   "source_id": "marktechpost",
+   "source_name": "MarkTechPost",
+   "published": "2026-12-31T08:32:43+00:00",
+   "summary": "Alibaba Qwen has released Qwen-Audio-4, a series of 3 hosted speech models. Live handles full-duplex conversation at $0.039 per active minute, ASR covers 153 languages, and TTS covers 138 languages with separate voice and style control.",
+   "category": "product",
+   "weight": 0.9,
+   "points": 0,
+   "comments": 0,
+   "authors": "Asif Razzaq",
+   "extra": {
+    "arxiv_id": ""
+   },
+   "score": 14.64,
+   "id": "01a697943df4",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "AI in 2027: What to Expect, and How We Got Here From 2020",
+   "url": "https://www.marktechpost.com/2026/12/31/ai-in-2027/",
+   "source_id": "marktechpost",
+   "source_name": "MarkTechPost",
+   "published": "2026-12-31T10:33:17+00:00",
+   "summary": "In 2027, expect AI agents that work for longer, cost less for the same quality and need more checking. This guide shows how AI evolved from 2020 to 2026. It covers what OpenAI, Google, Anthropic, Kimi, DeepSeek and others did, and which 2027 forecasts to trust.",
+   "category": "product",
+   "weight": 0.9,
+   "points": 0,
+   "comments": 0,
+   "authors": "Asif Razzaq",
+   "extra": {
+    "arxiv_id": ""
+   },
+   "score": 11.65,
+   "id": "72152a154cd9",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "CMU’s Latent Space Programming Lifts MiniMax-H3 to 64.9% on Physics-IQ",
+   "url": "https://www.marktechpost.com/2026/12/31/cmu-latent-space-programming-minimax-h3/",
+   "source_id": "marktechpost",
+   "source_name": "MarkTechPost",
+   "published": "2026-12-31T17:58:14+00:00",
+   "summary": "Carnegie Mellon researchers introduce Latent Space Programming, a training-free method where an LLM edits a frozen generative model's latents. The authors report MiniMax-H3 rising from 39.8% to 64.9% on Physics-IQ Verified.",
+   "category": "research",
+   "weight": 0.9,
+   "points": 0,
+   "comments": 0,
+   "authors": "Asif Razzaq",
+   "extra": {
+    "arxiv_id": ""
+   },
+   "score": 15.36,
+   "id": "619e270a5c72",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "unkernel",
+   "url": "https://simonwillison.net/2026/Dec/31/unkernel/",
+   "source_id": "simonw",
+   "source_name": "Simon Willison",
+   "published": "2026-12-31T23:47:39+00:00",
+   "summary": "unkernel unkernel describes itself as \"a real Linux kernel, compiled to WebAssembly\". It's a new project from Pooya Parsa , who has serious open source credentials as maintainer/creator of Nitro , H3 , and UnJS . I've previously experimented with v86 for running Linux in WebAssembly, but that project emulates an entire computer where unkernel offers a smaller and faster mechanism where syscalls are handled directly by the kernel running as native WASM. The project launched in November but is…",
+   "category": "opensource",
+   "weight": 1.0,
+   "points": 0,
+   "comments": 0,
+   "authors": "",
+   "extra": {
+    "arxiv_id": ""
+   },
+   "score": 19.27,
+   "id": "d5940274c0b8",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "Claude made a biology problem more complicated than it needed to be, critics say",
+   "url": "https://the-decoder.com/claude-made-a-biology-problem-more-complicated-than-it-needed-to-be-critics-say/",
+   "source_id": "the-decoder",
+   "source_name": "The Decoder",
+   "published": "2026-12-31T13:31:12+00:00",
+   "summary": "Experts are questioning another \"Claude Conjecture,\" an AI-generated hypothesis from a $100 million research funding program. They say Claude ignored biological and spatial constraints and drew on a series of questionable analogies to build a highly speculative case. The criticism raises broader questions about the use of generative AI in science.",
+   "category": "business",
+   "weight": 1.3,
+   "points": 0,
+   "comments": 0,
+   "authors": "Manuel Uth",
+   "extra": {
+    "arxiv_id": ""
+   },
+   "score": 20.13,
+   "id": "c486a146fa74",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
+   "url": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
+   "source_id": "hn",
+   "source_name": "Hacker News",
+   "published": "2026-12-31T22:05:10+00:00",
+   "summary": "",
+   "category": "community",
+   "weight": 1.1,
+   "points": 157,
+   "comments": 117,
+   "authors": "",
+   "extra": {
+    "hn_id": "51139415",
+    "hn_url": "https://news.ycombinator.com/item?id=51139415"
+   },
+   "score": 26.72,
+   "id": "d7bd22a0c899",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "River-1-Base: 2.66T-parameter open-weight model",
+   "url": "https://river.ai/river-1-base",
+   "source_id": "hn",
+   "source_name": "Hacker News",
+   "published": "2026-12-31T18:35:42+00:00",
+   "summary": "",
+   "category": "community",
+   "weight": 1.1,
+   "points": 705,
+   "comments": 176,
+   "authors": "",
+   "extra": {
+    "hn_id": "51136885",
+    "hn_url": "https://news.ycombinator.com/item?id=51136885"
+   },
+   "score": 25.67,
+   "id": "165d7fb7ac10",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "Plaud – Cybersecurity Incident",
+   "url": "https://security.plaud.ai/notice",
+   "source_id": "hn",
+   "source_name": "Hacker News",
+   "published": "2026-12-31T23:32:05+00:00",
+   "summary": "",
+   "category": "community",
+   "weight": 1.1,
+   "points": 43,
+   "comments": 13,
+   "authors": "",
+   "extra": {
+    "hn_id": "51140232",
+    "hn_url": "https://news.ycombinator.com/item?id=51140232"
+   },
+   "score": 25.6,
+   "id": "b6d449f5b390",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "Anthropic Claude Desktop Privacy Class Action Complaint",
+   "url": "https://www.hallattorneys.com/dockets/anthropic",
+   "source_id": "hn",
+   "source_name": "Hacker News",
+   "published": "2026-12-31T05:56:02+00:00",
+   "summary": "",
+   "category": "community",
+   "weight": 1.1,
+   "points": 205,
+   "comments": 48,
+   "authors": "",
+   "extra": {
+    "hn_id": "51129158",
+    "hn_url": "https://news.ycombinator.com/item?id=51129158"
+   },
+   "score": 25.02,
+   "id": "07d3fbac9d77",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "Google treated consent as a 'speed bump' in the AI race – a $1B miscalculation",
+   "url": "https://www.theguardian.com/technology/2026/dec/31/google-ai-schools-consent",
+   "source_id": "hn",
+   "source_name": "Hacker News",
+   "published": "2026-12-31T19:27:22+00:00",
+   "summary": "",
+   "category": "community",
+   "weight": 1.1,
+   "points": 98,
+   "comments": 36,
+   "authors": "",
+   "extra": {
+    "hn_id": "51137617",
+    "hn_url": "https://news.ycombinator.com/item?id=51137617"
+   },
+   "score": 24.73,
+   "id": "111502841d46",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "Anthropic Claude Desktop Privacy Class Action",
+   "url": "https://www.hallattorneys.com/anthropic",
+   "source_id": "hn",
+   "source_name": "Hacker News",
+   "published": "2026-12-31T06:05:19+00:00",
+   "summary": "",
+   "category": "community",
+   "weight": 1.1,
+   "points": 80,
+   "comments": 6,
+   "authors": "",
+   "extra": {
+    "hn_id": "51129192",
+    "hn_url": "https://news.ycombinator.com/item?id=51129192"
+   },
+   "score": 23.75,
+   "id": "e7476843c1d6",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "Microsoft's AI Chief: 15 predictions for 2027",
+   "url": "https://twitter.com/mustafasuleyman/status/2137942334503370810",
+   "source_id": "hn",
+   "source_name": "Hacker News",
+   "published": "2026-12-31T16:34:00+00:00",
+   "summary": "",
+   "category": "community",
+   "weight": 1.1,
+   "points": 68,
+   "comments": 75,
+   "authors": "",
+   "extra": {
+    "hn_id": "51135083",
+    "hn_url": "https://news.ycombinator.com/item?id=51135083"
+   },
+   "score": 22.76,
+   "id": "d6e2c4b7c84b",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "2027 inflation comes early: Gemini Flash API prices double Jan 1",
+   "url": "https://news.ycombinator.com/item?id=51130664",
+   "source_id": "hn",
+   "source_name": "Hacker News",
+   "published": "2026-12-31T09:58:59+00:00",
+   "summary": "",
+   "category": "community",
+   "weight": 1.1,
+   "points": 70,
+   "comments": 26,
+   "authors": "",
+   "extra": {
+    "hn_id": "51130664",
+    "hn_url": "https://news.ycombinator.com/item?id=51130664"
+   },
+   "score": 22.51,
+   "id": "bb2b389150a2",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "2026’s biggest power play",
+   "url": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
+   "source_id": "verge-ai",
+   "source_name": "The Verge AI",
+   "published": "2026-12-31T17:50:12-05:00",
+   "summary": "At the start of the year, Meta's new AI data center in rural Louisiana was expected to consume triple the amount of electricity annually that the City of New Orleans uses. Local utility Entergy intended to build three new gas plants to meet the energy demands of the $27 billion project. These plans were more […]",
+   "category": "news",
+   "weight": 1.15,
+   "points": 0,
+   "comments": 0,
+   "authors": "",
+   "extra": {
+    "arxiv_id": ""
+   },
+   "score": 20.29,
+   "id": "34dcbe79b472",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "Quoting Ben Collins",
+   "url": "https://simonwillison.net/2027/Jan/1/ben-collins/",
+   "source_id": "simonw",
+   "source_name": "Simon Willison",
+   "published": "2027-01-01T01:39:12+00:00",
+   "summary": "The best New Years Resolution I ever had was the year when I vowed if an article, song, joke, painting, TV show, movie, or anything moved me in some new or real way, I'd make a real effort to reach out to that person and let them know it made my life better. Many responded. It always made their day. A lot of people assume people making stuff are constantly getting drowned in compliments. It's actually a pretty negative world out there recently! You could really convince somebody to keep going…",
+   "category": "news",
+   "weight": 1.0,
+   "points": 0,
+   "comments": 0,
+   "authors": "",
+   "extra": {
+    "arxiv_id": ""
+   },
+   "score": 20.2,
+   "id": "2effa0198cc9",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "AI is coming up with math that even experts find strange",
+   "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+   "source_id": "techcrunch-ai",
+   "source_name": "TechCrunch AI",
+   "published": "2026-12-31T19:27:58+00:00",
+   "summary": "AI may be coming up with ideas of its own now, including a strange new kind of math.",
+   "category": "news",
+   "weight": 1.2,
+   "points": 0,
+   "comments": 0,
+   "authors": "Connie Loizos",
+   "extra": {
+    "arxiv_id": ""
+   },
+   "score": 19.1,
+   "id": "b385f383a17b",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "Anthropic fends off hackers as CEO Dario Amodei pledges to make security its \"top priority\"",
+   "url": "https://the-decoder.com/anthropic-fends-off-hackers-as-ceo-dario-amodei-pledges-to-make-security-its-top-priority/",
+   "source_id": "the-decoder",
+   "source_name": "The Decoder",
+   "published": "2026-12-31T11:07:55+00:00",
+   "summary": "Unlike Google, Anthropic kept hackers out this week, but CEO Dario Amodei says luck can play a big role. The company has moved some of its best developers into security roles and will make security its \"top priority\" next year. Amodei says there's no point in democracies maintaining a lead in AI if they can't protect their models from theft.",
+   "category": "news",
+   "weight": 1.3,
+   "points": 0,
+   "comments": 0,
+   "authors": "Matthias Bastian",
+   "extra": {
+    "arxiv_id": ""
+   },
+   "score": 18.94,
+   "id": "02f4224a51a2",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "Washington's latest encryption warning names the algorithms companies should replace first",
+   "url": "https://the-decoder.com/washingtons-latest-encryption-warning-names-the-algorithms-companies-should-replace-first/",
+   "source_id": "the-decoder",
+   "source_name": "The Decoder",
+   "published": "2026-12-31T09:55:57+00:00",
+   "summary": "Five US agencies, including the NSA, CISA, and NIST, have named the cryptographic algorithms companies should replace first as they move to post-quantum cryptography. Alongside particularly vulnerable algorithms like DSA, the agencies want companies to phase out P-256 and Ed25519 quickly. Mathematical research by Anthropic and OpenAI helped prompt the warnings, but the agencies haven't disclosed the specific vulnerabilities.",
+   "category": "news",
+   "weight": 1.3,
+   "points": 0,
+   "comments": 0,
+   "authors": "Matthias Bastian",
+   "extra": {
+    "arxiv_id": ""
+   },
+   "score": 15.34,
+   "id": "e696e166b660",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "WIRED’s 2026 News Quiz: From Robotic Ducks to Viral Raccoons",
+   "url": "https://www.wired.com/story/expired-tired-wired-2026-news-quiz/",
+   "source_id": "wired-ai",
+   "source_name": "WIRED AI",
+   "published": "2026-12-31T11:00:00+00:00",
+   "summary": "How closely did you follow along during what was an absolutely chaotic year in tech? Answer these 12 questions to find out.",
+   "category": "news",
+   "weight": 1.05,
+   "points": 0,
+   "comments": 0,
+   "authors": "Reece Rogers",
+   "extra": {
+    "arxiv_id": ""
+   },
+   "score": 13.37,
+   "id": "1e04916638d2",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  }
+ ]
+}

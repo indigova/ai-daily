@@ -1,0 +1,146 @@
+{
+ "model": "deepseek-chat",
+ "generated_at": "2027-01-01T05:15:41",
+ "items": {
+  "cb5eac44dfe0": {
+   "importance": 3,
+   "outlook": "negative",
+   "note": "模型对自家公司话题自我审查，暴露对齐策略的边界模糊，用户信任与中立性受质疑，可能招致监管与舆论追问。"
+  },
+  "30deccfc1b59": {
+   "importance": 4,
+   "outlook": "mixed",
+   "note": "OpenAI 单季亏损超 Anthropic 历史累计，说明算力与扩张烧钱远超对手，融资依赖度更高，行业估值逻辑承压。"
+  },
+  "67b2d09d6b19": {
+   "importance": 3,
+   "outlook": "negative",
+   "note": "AI 公司政治献金渗透国会新人，监管博弈将更复杂，行业游说形象受损，可能引发对 AI 立法独立性的质疑。"
+  },
+  "251695a496db": {
+   "importance": 3,
+   "outlook": "neutral",
+   "note": "把失控归因于 CEO 而非技术，反映公众对 AI 治理的焦虑转向人事与权力结构，会推动董事会与监管问责讨论。"
+  },
+  "e52dcf1bfef7": {
+   "importance": 4,
+   "outlook": "negative",
+   "note": "关闭训练与分析仍上传本地代码，属隐私承诺与实现不符，企业客户合规审查将更严，桌面端信任成本上升。"
+  },
+  "dccf077ff5a2": {
+   "importance": 4,
+   "outlook": "mixed",
+   "note": "Grok 5 与 River-1-Base 同日抢发，年末卡位战加剧，但 SpaceX 系命名混乱与内部基准可信度存疑，需第三方验证。"
+  },
+  "1ab49190905d": {
+   "importance": 3,
+   "outlook": "neutral",
+   "note": "AI 项目墓地清单化，说明试错成本高、落地周期长，资本将更集中于少数平台，长尾创业公司融资更难。"
+  },
+  "92fab24eb544": {
+   "importance": 4,
+   "outlook": "mixed",
+   "note": "Claude 证明黎曼猜想若属实，将重塑数学研究分工，但作者自述“失去指路明灯”，学界对原创性与评价体系面临重构。"
+  },
+  "b9b8bc982b5f": {
+   "importance": 3,
+   "outlook": "negative",
+   "note": "单词替换即翻转判定，暴露 AI 检测器黑箱与脆弱性，教育、出版等场景的检测结论可信度下降，误判风险上升。"
+  },
+  "01a697943df4": {
+   "importance": 3,
+   "outlook": "positive",
+   "note": "全双工语音按分钟计价且覆盖百余语种，压低实时语音交互成本，利好客服、陪伴类应用，语音赛道竞争加剧。"
+  },
+  "72152a154cd9": {
+   "importance": 2,
+   "outlook": "neutral",
+   "note": "年度预测类综述，核心判断是智能体更长时、更便宜但更需核查，属趋势复述，对具体公司决策增量有限。"
+  },
+  "619e270a5c72": {
+   "importance": 4,
+   "outlook": "positive",
+   "note": "免训练潜空间编程把物理理解分数从 39.8% 拉到 64.9%，说明冻结模型可被外部编辑增强，为能力提升开辟低成本路径。"
+  },
+  "d5940274c0b8": {
+   "importance": 3,
+   "outlook": "positive",
+   "note": "把真实 Linux 内核编译到 WebAssembly，由 Nitro 作者操刀，为浏览器内沙箱与边缘执行提供新路径，但生态成熟度仍待验证。"
+  },
+  "c486a146fa74": {
+   "importance": 4,
+   "outlook": "negative",
+   "note": "专家质疑 Claude 生成的生物学假说忽略空间约束、靠类比堆砌，暴露 AI 科研资助项目缺乏验证机制，会削弱外界对 AI 科学发现的信任。"
+  },
+  "d7bd22a0c899": {
+   "importance": 3,
+   "outlook": "mixed",
+   "note": "AI 审稿工具能抓出错误，但误报与漏报并存，学术出版界需建立人机协同的核查标准，否则容易把诚实错误误判为造假。"
+  },
+  "165d7fb7ac10": {
+   "importance": 4,
+   "outlook": "positive",
+   "note": "2.66T 参数开放权重模型把前沿规模推向开源阵营，训练与推理成本仍是门槛，但会压缩闭源厂商的定价空间。"
+  },
+  "b6d449f5b390": {
+   "importance": 2,
+   "outlook": "negative",
+   "note": "可穿戴 AI 设备厂商发生安全事件，提醒硬件加云端的 AI 产品在隐私与数据合规上风险集中，用户信任修复成本高。"
+  },
+  "07d3fbac9d77": {
+   "importance": 3,
+   "outlook": "negative",
+   "note": "Claude Desktop 隐私集体诉讼把桌面端数据采集推到法律前台，AI 助手默认读取本地内容的做法将面临更严格的披露要求。"
+  },
+  "111502841d46": {
+   "importance": 3,
+   "outlook": "negative",
+   "note": "谷歌在 AI 竞赛中把用户同意当作可绕过的减速带，十亿美元级代价说明监管与诉讼正成为 AI 产品扩张的实质约束。"
+  },
+  "e7476843c1d6": {
+   "importance": 3,
+   "outlook": "negative",
+   "note": "与上一条同源，集体诉讼聚焦桌面端隐私边界，若成立将迫使 Anthropic 调整数据留存与本地访问策略，影响企业客户采购。"
+  },
+  "d6e2c4b7c84b": {
+   "importance": 2,
+   "outlook": "neutral",
+   "note": "微软 AI 负责人给出 15 条预测，属于行业风向表态，可作观察窗口，但缺乏可验证细节，对短期格局影响有限。"
+  },
+  "bb2b389150a2": {
+   "importance": 3,
+   "outlook": "mixed",
+   "note": "Gemini Flash 价格翻倍反映推理成本压力与补贴退坡，低价 API 时代趋于结束，依赖廉价模型的应用层公司利润将受挤压。"
+  },
+  "34dcbe79b472": {
+   "importance": 4,
+   "outlook": "mixed",
+   "note": "Meta 路易斯安那数据中心用电量达新奥尔良三倍，配套燃气电厂引发社区与监管阻力，AI 算力扩张正撞上电力与民意天花板。"
+  },
+  "2effa0198cc9": {
+   "importance": 1,
+   "outlook": "neutral",
+   "note": "一条关于表达感谢的新年建议，与 AI 行业无直接关联，仅作人文点缀，可略过。"
+  },
+  "b385f383a17b": {
+   "importance": 3,
+   "outlook": "mixed",
+   "note": "AI产出人类专家难以理解的数学结构，说明模型开始具备原创性探索能力，但可解释性缺口同步扩大，验证与信任成本将上升。"
+  },
+  "02f4224a51a2": {
+   "importance": 4,
+   "outlook": "positive",
+   "note": "头部实验室把最强开发者调往安全并列为明年首要任务，等于承认AI公司已成高价值攻击目标，安全投入将从成本项变成竞争壁垒。"
+  },
+  "e696e166b660": {
+   "importance": 3,
+   "outlook": "neutral",
+   "note": "NSA等五机构点名优先淘汰P-256与Ed25519，给企业迁移后量子密码划出时间表，短期合规压力上升，长期利好密码迁移服务商。"
+  },
+  "1e04916638d2": {
+   "importance": 1,
+   "outlook": "neutral",
+   "note": "年度科技新闻测验属媒体互动内容，不涉及产业变量，对行业判断无参考价值。"
+  }
+ }
+}

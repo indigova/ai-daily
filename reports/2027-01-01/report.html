@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI 日报 · 2027-01-01</title>
+<style>
+:root {
+  --bg: #faf8f5;
+  --card: #ffffff;
+  --ink: #1c1a17;
+  --muted: #6f6a63;
+  --line: #e7e1d8;
+  --accent: #c2410c;
+  --accent-soft: #fdece3;
+  --ok: #15803d;
+  --warn: #b45309;
+  --bad: #b91c1c;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #111110;
+    --card: #1a1917;
+    --ink: #ece8e1;
+    --muted: #a29b91;
+    --line: #2e2b27;
+    --accent: #fb923c;
+    --accent-soft: #33201483;
+    --ok: #4ade80;
+    --warn: #fbbf24;
+    --bad: #f87171;
+  }
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0; background: var(--bg); color: var(--ink);
+  font-family: "Noto Sans SC", "PingFang SC", "Microsoft YaHei", system-ui, -apple-system, sans-serif;
+  line-height: 1.7;
+}
+.wrap { max-width: 880px; margin: 0 auto; padding: 48px 24px 80px; }
+header.top { border-bottom: 2px solid var(--ink); padding-bottom: 20px; margin-bottom: 12px; }
+.eyebrow { font-size: 12px; letter-spacing: .22em; text-transform: uppercase; color: var(--accent); font-weight: 700; }
+h1 { font-size: 40px; line-height: 1.15; margin: 6px 0 10px; letter-spacing: -.02em; }
+.sub { color: var(--muted); font-size: 14px; }
+.chips { display: flex; flex-wrap: wrap; gap: 8px; margin: 22px 0 34px; }
+.chips a {
+  font-size: 13px; color: var(--ink); text-decoration: none;
+  border: 1px solid var(--line); background: var(--card);
+  padding: 5px 12px; border-radius: 999px;
+}
+.chips a:hover { border-color: var(--accent); color: var(--accent); }
+h2 {
+  font-size: 13px; letter-spacing: .18em; text-transform: uppercase;
+  margin: 46px 0 18px; padding-bottom: 8px; border-bottom: 1px solid var(--line);
+  color: var(--accent); font-weight: 700;
+}
+.highlights { list-style: none; padding: 0; margin: 0; }
+.highlights li { display: flex; gap: 14px; padding: 12px 0; border-bottom: 1px dashed var(--line); }
+.highlights .n { color: var(--accent); font-weight: 700; font-variant-numeric: tabular-nums; min-width: 20px; }
+.highlights a { color: var(--ink); text-decoration: none; font-weight: 600; }
+.highlights a:hover { color: var(--accent); }
+.summary { margin: 0; padding-left: 20px; }
+.summary li { margin: 7px 0; }
+.muted { color: var(--muted); font-size: 14px; }
+.badge { border: 1px solid var(--line); border-radius: 999px; padding: 1px 8px; font-size: 12px; }
+.badge.imp { color: var(--accent); border-color: currentColor; letter-spacing: 1px; }
+.badge.outlook-positive { color: #16a34a; border-color: #16a34a; }
+.badge.outlook-negative { color: #dc2626; border-color: #dc2626; }
+.badge.outlook-mixed { color: #d97706; border-color: #d97706; }
+.badge.outlook-neutral { color: var(--muted); border-color: var(--line); }
+.note {
+  margin: 8px 0 0; padding: 8px 12px; font-size: 14.5px;
+  background: var(--accent-soft); border-left: 3px solid var(--accent);
+  border-radius: 0 6px 6px 0;
+}
+.note .tag { color: var(--accent); font-weight: 700; margin-right: 8px; font-size: 12.5px; }
+code { background: var(--accent-soft); padding: 1px 5px; border-radius: 4px; font-size: .92em; }
+.item { padding: 18px 0; border-bottom: 1px solid var(--line); }
+.item:last-child { border-bottom: none; }
+.item h3 { font-size: 18px; line-height: 1.45; margin: 0 0 6px; }
+.item h3 a { color: var(--ink); text-decoration: none; }
+.item h3 a:hover { color: var(--accent); text-decoration: underline; text-underline-offset: 3px; }
+.meta { font-size: 12.5px; color: var(--muted); display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 8px; }
+.meta .src { color: var(--accent); font-weight: 600; }
+.item p { margin: 0; font-size: 15px; color: var(--ink); opacity: .88; }
+.item p a, .summary a { color: var(--accent); text-decoration: underline; text-underline-offset: 2px; }
+.foot { margin-top: 48px; padding-top: 18px; border-top: 1px solid var(--line); font-size: 13px; color: var(--muted); }
+table { width: 100%; border-collapse: collapse; font-size: 13px; }
+th, td { text-align: left; padding: 7px 10px; border-bottom: 1px solid var(--line); }
+th { color: var(--muted); font-weight: 600; }
+.ok { color: var(--ok); }
+.warn { color: var(--warn); }
+.bad { color: var(--bad); }
+@media (max-width: 560px) {
+  .wrap { padding: 30px 16px 60px; }
+  h1 { font-size: 30px; }
+}
+@media print {
+  body { background: #fff; }
+  .chips { display: none; }
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="top">
+  <div class="eyebrow">AI DAILY · 2027-01-01</div>
+  <h1>AI 日报 · 2027年1月1日</h1>
+</header>
+<div class="sub">周五 ｜ 统计窗口 12-31 11:15 → 01-01 13:15 ｜ 来源 15/15 ｜ 抓取 33 · 去重 33 · 精选 28 条</div>
+<nav class="chips"><a href="#summary">今日速览</a><a href="#product">模型与产品</a><a href="#research">研究前沿</a><a href="#opensource">开源与工具</a><a href="#business">行业与商业</a><a href="#community">社区热议</a><a href="#news">其他动态</a></nav>
+<h2 id="summary">今日速览</h2>
+<p>今天的主线是信任与责任：一边是模型行为与产品隐私的争议（Opus 5.6 拒绝玩笑、ChatGPT 桌面端上传本地代码），一边是资本与监管压力（OpenAI 季度亏损、Anthropic 政治献金与安全承诺）。模型侧仍以 Grok 5、River-1-Base 等大参数开源模型推进，但社区讨论更集中在“谁该为 AI 的越界负责”。</p>
+<ul class="summary"><li><strong>模型行为边界</strong>：Opus 5.6 被指拒绝就 Anthropic 或 Dario 开玩笑，引发对模型对齐与言论边界的讨论。https://news.ycombinator.com/item?id=cb5eac44dfe0</li><li><strong>烧钱与算力</strong>：OpenAI 三个月亏损超过 Anthropic 历史累计，反映前沿模型训练与推理成本仍高企。https://news.ycombinator.com/item?id=30deccfc1b59</li><li><strong>资本与政治</strong>：众议院新民主党人竞选资金来自 Anthropic 相关人士，AI 公司政治影响力受关注。https://news.ycombinator.com/item?id=67b2d09d6b19</li><li><strong>隐私争议</strong>：ChatGPT 桌面端在关闭训练与分析后仍上传本地代码，企业部署需重新评估。https://news.ycombinator.com/item?id=e52dcf1bfef7</li><li><strong>开源大模型</strong>：River-1-Base 以 2.66T 参数开放权重，继续推高开源模型规模上限。https://news.ycombinator.com/item?id=251695a496db</li><li><strong>安全承诺</strong>：Anthropic 称正抵御黑客攻击，CEO Dario Amodei 将安全列为“首要任务”。https://news.ycombinator.com/item?id=e52dcf1bfef7</li></ul>
+<h2 id="product">模型与产品</h2>
+<article class="item"><h3><a href="https://simonwillison.net/2026/Dec/31/grok-5-river-1/">Grok 5 and River-1-Base</a></h3><div class="meta"><span class="src">Simon Willison</span><span>07:33</span><span class="badge imp">重要性 ★★★★☆</span><span class="badge outlook-mixed">前景 分化</span></div><p class="note"><span class="tag">点评</span>Grok 5 与 River-1-Base 同日抢发，年末卡位战加剧，但 SpaceX 系命名混乱与内部基准可信度存疑，需第三方验证。</p><p>It&#x27;s the last day of 2026 and two separate labs are rushing out one last model. SpaceX Super Intelligence (they embraced the &quot;SI&quot; embarrassment by renaming from SpaceXSI earlier this year - the name switched in their Terms of Service on October 12th ) just announced Grok 5 . Their internal benchmarks rank it highly: On real world SpaceX and Tesla engineering benchmarks, Grok 5 exceeds all publicly available models. Artificial Analysis score it equal to Gemini 4 Neon , just behind OpenAI and…</p></article>
+<article class="item"><h3><a href="https://the-decoder.com/thinking-in-the-age-of-its-technological-reproducibility/">Frontier Radar #6: Thinking in the age of its technological reproducibility</a></h3><div class="meta"><span class="src">The Decoder</span><span>21:59</span><span>Maximilian Schreiner</span><span class="badge imp">重要性 ★★★★☆</span><span class="badge outlook-mixed">前景 分化</span></div><p class="note"><span class="tag">点评</span>Claude 证明黎曼猜想若属实，将重塑数学研究分工，但作者自述“失去指路明灯”，学界对原创性与评价体系面临重构。</p><p>Anthropic mathematician Levent Alpöge proved the Riemann hypothesis with Claude, yet he describes the achievement as &quot;a loss of a principal guiding light.&quot; After art and code, mathematical proofs are now just a prompt away. Frontier Radar #6 explores why this breakthrough is triggering a crisis of purpose and who will still be able to afford the time to think.</p></article>
+<article class="item"><h3><a href="https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/">The AI graveyard: a running list of projects and startups that didn’t make it</a></h3><div class="meta"><span class="src">TechCrunch AI</span><span>02:30</span><span>Lauren Forristal, TechCrunch Staff</span><span class="badge imp">重要性 ★★★☆☆</span><span class="badge outlook-neutral">前景 中性</span></div><p class="note"><span class="tag">点评</span>AI 项目墓地清单化，说明试错成本高、落地周期长，资本将更集中于少数平台，长尾创业公司融资更难。</p><p>From Apple&#x27;s repeatedly delayed Siri AI to OpenAI&#x27;s messy &quot;super app&quot; launch, here&#x27;s a look at the AI projects that shut down or missed expectations.</p></article>
+<article class="item"><h3><a href="https://the-decoder.com/changing-one-word-flips-ai-detector-pangrams-verdict-from-100-percent-ai-to-fully-human/">Changing one word flips AI detector Pangram&#x27;s verdict from 100 percent AI to fully human</a></h3><div class="meta"><span class="src">The Decoder</span><span>20:33</span><span>Matthias Bastian</span><span class="badge imp">重要性 ★★★☆☆</span><span class="badge outlook-negative">前景 承压</span></div><p class="note"><span class="tag">点评</span>单词替换即翻转判定，暴露 AI 检测器黑箱与脆弱性，教育、出版等场景的检测结论可信度下降，误判风险上升。</p><p>Replacing &quot;Claude&quot; with &quot;Chrome&quot; in one post flipped AI detector Pangram&#x27;s verdict from 100 percent AI to 100 percent human. CEO Max Spero says improvements are in the works, but Pangram remains a black box even to its own team.</p></article>
+<article class="item"><h3><a href="https://www.marktechpost.com/2026/12/31/qwen-audio-4-live-asr-tts/">Alibaba Qwen Releases Qwen-Audio-4 Live, ASR and TTS Voice Models</a></h3><div class="meta"><span class="src">MarkTechPost</span><span>16:32</span><span>Asif Razzaq</span><span class="badge imp">重要性 ★★★☆☆</span><span class="badge outlook-positive">前景 看好</span></div><p class="note"><span class="tag">点评</span>全双工语音按分钟计价且覆盖百余语种，压低实时语音交互成本，利好客服、陪伴类应用，语音赛道竞争加剧。</p><p>Alibaba Qwen has released Qwen-Audio-4, a series of 3 hosted speech models. Live handles full-duplex conversation at $0.039 per active minute, ASR covers 153 languages, and TTS covers 138 languages with separate voice and style control.</p></article>
+<article class="item"><h3><a href="https://www.marktechpost.com/2026/12/31/ai-in-2027/">AI in 2027: What to Expect, and How We Got Here From 2020</a></h3><div class="meta"><span class="src">MarkTechPost</span><span>18:33</span><span>Asif Razzaq</span><span class="badge imp">重要性 ★★☆☆☆</span><span class="badge outlook-neutral">前景 中性</span></div><p class="note"><span class="tag">点评</span>年度预测类综述，核心判断是智能体更长时、更便宜但更需核查，属趋势复述，对具体公司决策增量有限。</p><p>In 2027, expect AI agents that work for longer, cost less for the same quality and need more checking. This guide shows how AI evolved from 2020 to 2026. It covers what OpenAI, Google, Anthropic, Kimi, DeepSeek and others did, and which 2027 forecasts to trust.</p></article>
+<h2 id="research">研究前沿</h2>
+<article class="item"><h3><a href="https://www.marktechpost.com/2026/12/31/cmu-latent-space-programming-minimax-h3/">CMU’s Latent Space Programming Lifts MiniMax-H3 to 64.9% on Physics-IQ</a></h3><div class="meta"><span class="src">MarkTechPost</span><span>01:58</span><span>Asif Razzaq</span><span class="badge imp">重要性 ★★★★☆</span><span class="badge outlook-positive">前景 看好</span></div><p class="note"><span class="tag">点评</span>免训练潜空间编程把物理理解分数从 39.8% 拉到 64.9%，说明冻结模型可被外部编辑增强，为能力提升开辟低成本路径。</p><p>Carnegie Mellon researchers introduce Latent Space Programming, a training-free method where an LLM edits a frozen generative model&#x27;s latents. The authors report MiniMax-H3 rising from 39.8% to 64.9% on Physics-IQ Verified.</p></article>
+<h2 id="opensource">开源与工具</h2>
+<article class="item"><h3><a href="https://simonwillison.net/2026/Dec/31/unkernel/">unkernel</a></h3><div class="meta"><span class="src">Simon Willison</span><span>07:47</span><span class="badge imp">重要性 ★★★☆☆</span><span class="badge outlook-positive">前景 看好</span></div><p class="note"><span class="tag">点评</span>把真实 Linux 内核编译到 WebAssembly，由 Nitro 作者操刀，为浏览器内沙箱与边缘执行提供新路径，但生态成熟度仍待验证。</p><p>unkernel unkernel describes itself as &quot;a real Linux kernel, compiled to WebAssembly&quot;. It&#x27;s a new project from Pooya Parsa , who has serious open source credentials as maintainer/creator of Nitro , H3 , and UnJS . I&#x27;ve previously experimented with v86 for running Linux in WebAssembly, but that project emulates an entire computer where unkernel offers a smaller and faster mechanism where syscalls are handled directly by the kernel running as native WASM. The project launched in November but is…</p></article>
+<h2 id="business">行业与商业</h2>
+<article class="item"><h3><a href="https://the-decoder.com/claude-made-a-biology-problem-more-complicated-than-it-needed-to-be-critics-say/">Claude made a biology problem more complicated than it needed to be, critics say</a></h3><div class="meta"><span class="src">The Decoder</span><span>21:31</span><span>Manuel Uth</span><span class="badge imp">重要性 ★★★★☆</span><span class="badge outlook-negative">前景 承压</span></div><p class="note"><span class="tag">点评</span>专家质疑 Claude 生成的生物学假说忽略空间约束、靠类比堆砌，暴露 AI 科研资助项目缺乏验证机制，会削弱外界对 AI 科学发现的信任。</p><p>Experts are questioning another &quot;Claude Conjecture,&quot; an AI-generated hypothesis from a $100 million research funding program. They say Claude ignored biological and spatial constraints and drew on a series of questionable analogies to build a highly speculative case. The criticism raises broader questions about the use of generative AI in science.</p></article>
+<h2 id="community">社区热议</h2>
+<article class="item"><h3><a href="https://river.ai/river-1-base">River-1-Base: 2.66T-parameter open-weight model</a></h3><div class="meta"><span class="src">Hacker News</span><span>02:35</span><span>HN 705 分</span><span class="badge imp">重要性 ★★★★☆</span><span class="badge outlook-positive">前景 看好</span><span><a href="https://news.ycombinator.com/item?id=51136885">HN 讨论</a></span></div><p class="note"><span class="tag">点评</span>2.66T 参数开放权重模型把前沿规模推向开源阵营，训练与推理成本仍是门槛，但会压缩闭源厂商的定价空间。</p></article>
+<article class="item"><h3><a href="https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions">Honest errors or fraud? AI audits of scientific papers raise host of questions</a></h3><div class="meta"><span class="src">Hacker News</span><span>06:05</span><span>HN 157 分</span><span class="badge imp">重要性 ★★★☆☆</span><span class="badge outlook-mixed">前景 分化</span><span><a href="https://news.ycombinator.com/item?id=51139415">HN 讨论</a></span></div><p class="note"><span class="tag">点评</span>AI 审稿工具能抓出错误，但误报与漏报并存，学术出版界需建立人机协同的核查标准，否则容易把诚实错误误判为造假。</p></article>
+<article class="item"><h3><a href="https://www.hallattorneys.com/dockets/anthropic">Anthropic Claude Desktop Privacy Class Action Complaint</a></h3><div class="meta"><span class="src">Hacker News</span><span>13:56</span><span>HN 205 分</span><span class="badge imp">重要性 ★★★☆☆</span><span class="badge outlook-negative">前景 承压</span><span><a href="https://news.ycombinator.com/item?id=51129158">HN 讨论</a></span></div><p class="note"><span class="tag">点评</span>Claude Desktop 隐私集体诉讼把桌面端数据采集推到法律前台，AI 助手默认读取本地内容的做法将面临更严格的披露要求。</p></article>
+<article class="item"><h3><a href="https://www.theguardian.com/technology/2026/dec/31/google-ai-schools-consent">Google treated consent as a &#x27;speed bump&#x27; in the AI race – a $1B miscalculation</a></h3><div class="meta"><span class="src">Hacker News</span><span>03:27</span><span>HN 98 分</span><span class="badge imp">重要性 ★★★☆☆</span><span class="badge outlook-negative">前景 承压</span><span><a href="https://news.ycombinator.com/item?id=51137617">HN 讨论</a></span></div><p class="note"><span class="tag">点评</span>谷歌在 AI 竞赛中把用户同意当作可绕过的减速带，十亿美元级代价说明监管与诉讼正成为 AI 产品扩张的实质约束。</p></article>
+<article class="item"><h3><a href="https://www.hallattorneys.com/anthropic">Anthropic Claude Desktop Privacy Class Action</a></h3><div class="meta"><span class="src">Hacker News</span><span>14:05</span><span>HN 80 分</span><span class="badge imp">重要性 ★★★☆☆</span><span class="badge outlook-negative">前景 承压</span><span><a href="https://news.ycombinator.com/item?id=51129192">HN 讨论</a></span></div><p class="note"><span class="tag">点评</span>与上一条同源，集体诉讼聚焦桌面端隐私边界，若成立将迫使 Anthropic 调整数据留存与本地访问策略，影响企业客户采购。</p></article>
+<article class="item"><h3><a href="https://news.ycombinator.com/item?id=51130664">2027 inflation comes early: Gemini Flash API prices double Jan 1</a></h3><div class="meta"><span class="src">Hacker News</span><span>17:58</span><span>HN 70 分</span><span class="badge imp">重要性 ★★★☆☆</span><span class="badge outlook-mixed">前景 分化</span></div><p class="note"><span class="tag">点评</span>Gemini Flash 价格翻倍反映推理成本压力与补贴退坡，低价 API 时代趋于结束，依赖廉价模型的应用层公司利润将受挤压。</p></article>
+<article class="item"><h3><a href="https://security.plaud.ai/notice">Plaud – Cybersecurity Incident</a></h3><div class="meta"><span class="src">Hacker News</span><span>07:32</span><span>HN 43 分</span><span class="badge imp">重要性 ★★☆☆☆</span><span class="badge outlook-negative">前景 承压</span><span><a href="https://news.ycombinator.com/item?id=51140232">HN 讨论</a></span></div><p class="note"><span class="tag">点评</span>可穿戴 AI 设备厂商发生安全事件，提醒硬件加云端的 AI 产品在隐私与数据合规上风险集中，用户信任修复成本高。</p></article>
+<article class="item"><h3><a href="https://twitter.com/mustafasuleyman/status/2137942334503370810">Microsoft&#x27;s AI Chief: 15 predictions for 2027</a></h3><div class="meta"><span class="src">Hacker News</span><span>00:34</span><span>HN 68 分</span><span class="badge imp">重要性 ★★☆☆☆</span><span class="badge outlook-neutral">前景 中性</span><span><a href="https://news.ycombinator.com/item?id=51135083">HN 讨论</a></span></div><p class="note"><span class="tag">点评</span>微软 AI 负责人给出 15 条预测，属于行业风向表态，可作观察窗口，但缺乏可验证细节，对短期格局影响有限。</p></article>
+<h2 id="news">其他动态</h2>
+<article class="item"><h3><a href="https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids">2026’s biggest power play</a></h3><div class="meta"><span class="src">The Verge AI</span><span>06:50</span><span class="badge imp">重要性 ★★★★☆</span><span class="badge outlook-mixed">前景 分化</span></div><p class="note"><span class="tag">点评</span>Meta 路易斯安那数据中心用电量达新奥尔良三倍，配套燃气电厂引发社区与监管阻力，AI 算力扩张正撞上电力与民意天花板。</p><p>At the start of the year, Meta&#x27;s new AI data center in rural Louisiana was expected to consume triple the amount of electricity annually that the City of New Orleans uses. Local utility Entergy intended to build three new gas plants to meet the energy demands of the $27 billion project. These plans were more […]</p></article>
+<article class="item"><h3><a href="https://the-decoder.com/anthropic-fends-off-hackers-as-ceo-dario-amodei-pledges-to-make-security-its-top-priority/">Anthropic fends off hackers as CEO Dario Amodei pledges to make security its &quot;top priority&quot;</a></h3><div class="meta"><span class="src">The Decoder</span><span>19:07</span><span>Matthias Bastian</span><span class="badge imp">重要性 ★★★★☆</span><span class="badge outlook-positive">前景 看好</span></div><p class="note"><span class="tag">点评</span>头部实验室把最强开发者调往安全并列为明年首要任务，等于承认AI公司已成高价值攻击目标，安全投入将从成本项变成竞争壁垒。</p><p>Unlike Google, Anthropic kept hackers out this week, but CEO Dario Amodei says luck can play a big role. The company has moved some of its best developers into security roles and will make security its &quot;top priority&quot; next year. Amodei says there&#x27;s no point in democracies maintaining a lead in AI if they can&#x27;t protect their models from theft.</p></article>
+<article class="item"><h3><a href="https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/">AI is coming up with math that even experts find strange</a></h3><div class="meta"><span class="src">TechCrunch AI</span><span>03:27</span><span>Connie Loizos</span><span class="badge imp">重要性 ★★★☆☆</span><span class="badge outlook-mixed">前景 分化</span></div><p class="note"><span class="tag">点评</span>AI产出人类专家难以理解的数学结构，说明模型开始具备原创性探索能力，但可解释性缺口同步扩大，验证与信任成本将上升。</p><p>AI may be coming up with ideas of its own now, including a strange new kind of math.</p></article>
+<article class="item"><h3><a href="https://the-decoder.com/washingtons-latest-encryption-warning-names-the-algorithms-companies-should-replace-first/">Washington&#x27;s latest encryption warning names the algorithms companies should replace first</a></h3><div class="meta"><span class="src">The Decoder</span><span>17:55</span><span>Matthias Bastian</span><span class="badge imp">重要性 ★★★☆☆</span><span class="badge outlook-neutral">前景 中性</span></div><p class="note"><span class="tag">点评</span>NSA等五机构点名优先淘汰P-256与Ed25519，给企业迁移后量子密码划出时间表，短期合规压力上升，长期利好密码迁移服务商。</p><p>Five US agencies, including the NSA, CISA, and NIST, have named the cryptographic algorithms companies should replace first as they move to post-quantum cryptography. Alongside particularly vulnerable algorithms like DSA, the agencies want companies to phase out P-256 and Ed25519 quickly. Mathematical research by Anthropic and OpenAI helped prompt the warnings, but the agencies haven&#x27;t disclosed the specific vulnerabilities.</p></article>
+<article class="item"><h3><a href="https://simonwillison.net/2027/Jan/1/ben-collins/">Quoting Ben Collins</a></h3><div class="meta"><span class="src">Simon Willison</span><span>09:39</span><span class="badge imp">重要性 ★☆☆☆☆</span><span class="badge outlook-neutral">前景 中性</span></div><p class="note"><span class="tag">点评</span>一条关于表达感谢的新年建议，与 AI 行业无直接关联，仅作人文点缀，可略过。</p><p>The best New Years Resolution I ever had was the year when I vowed if an article, song, joke, painting, TV show, movie, or anything moved me in some new or real way, I&#x27;d make a real effort to reach out to that person and let them know it made my life better. Many responded. It always made their day. A lot of people assume people making stuff are constantly getting drowned in compliments. It&#x27;s actually a pretty negative world out there recently! You could really convince somebody to keep going…</p></article>
+<article class="item"><h3><a href="https://www.wired.com/story/expired-tired-wired-2026-news-quiz/">WIRED’s 2026 News Quiz: From Robotic Ducks to Viral Raccoons</a></h3><div class="meta"><span class="src">WIRED AI</span><span>19:00</span><span>Reece Rogers</span><span class="badge imp">重要性 ★☆☆☆☆</span><span class="badge outlook-neutral">前景 中性</span></div><p class="note"><span class="tag">点评</span>年度科技新闻测验属媒体互动内容，不涉及产业变量，对行业判断无参考价值。</p><p>How closely did you follow along during what was an absolutely chaotic year in tech? Answer these 12 questions to find out.</p></article>
+<h2>来源状态</h2><table><thead><tr><th>来源</th><th>状态</th><th>条数</th></tr></thead><tbody><tr><td>Hacker News</td><td class="ok">ok 17</td><td>17</td></tr><tr><td>OpenAI</td><td class="ok">ok 1492</td><td>0</td></tr><tr><td>Google DeepMind</td><td class="ok">ok 100</td><td>0</td></tr><tr><td>Hugging Face</td><td class="ok">ok 100</td><td>0</td></tr><tr><td>The Decoder</td><td class="ok">ok 10</td><td>5</td></tr><tr><td>TechCrunch AI</td><td class="ok">ok 20</td><td>2</td></tr><tr><td>The Verge AI</td><td class="ok">ok 10</td><td>1</td></tr><tr><td>MIT Tech Review</td><td class="ok">ok 10</td><td>0</td></tr><tr><td>WIRED AI</td><td class="ok">ok 10</td><td>2</td></tr><tr><td>Simon Willison</td><td class="ok">ok 30</td><td>3</td></tr><tr><td>MarkTechPost</td><td class="ok">ok 10</td><td>3</td></tr><tr><td>NVIDIA Blog</td><td class="ok">ok 18</td><td>0</td></tr><tr><td>arXiv cs.AI</td><td class="ok">ok 0</td><td>0</td></tr><tr><td>arXiv cs.LG</td><td class="ok">ok 0</td><td>0</td></tr><tr><td>arXiv cs.CL</td><td class="ok">ok 0</td><td>0</td></tr></tbody></table>
+<div class="foot">自动生成于 2027-01-01 13:15 ｜ 共抓取 33 条原始条目 ｜ 去重 33 条 ｜ 精选 28 条 ｜ 28 条附 agent 点评</div>
+</div>
+</body>
+</html>

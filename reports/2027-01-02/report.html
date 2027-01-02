@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI 日报 · 2027-01-02</title>
+<style>
+:root {
+  --bg: #faf8f5;
+  --card: #ffffff;
+  --ink: #1c1a17;
+  --muted: #6f6a63;
+  --line: #e7e1d8;
+  --accent: #c2410c;
+  --accent-soft: #fdece3;
+  --ok: #15803d;
+  --warn: #b45309;
+  --bad: #b91c1c;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #111110;
+    --card: #1a1917;
+    --ink: #ece8e1;
+    --muted: #a29b91;
+    --line: #2e2b27;
+    --accent: #fb923c;
+    --accent-soft: #33201483;
+    --ok: #4ade80;
+    --warn: #fbbf24;
+    --bad: #f87171;
+  }
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0; background: var(--bg); color: var(--ink);
+  font-family: "Noto Sans SC", "PingFang SC", "Microsoft YaHei", system-ui, -apple-system, sans-serif;
+  line-height: 1.7;
+}
+.wrap { max-width: 880px; margin: 0 auto; padding: 48px 24px 80px; }
+header.top { border-bottom: 2px solid var(--ink); padding-bottom: 20px; margin-bottom: 12px; }
+.eyebrow { font-size: 12px; letter-spacing: .22em; text-transform: uppercase; color: var(--accent); font-weight: 700; }
+h1 { font-size: 40px; line-height: 1.15; margin: 6px 0 10px; letter-spacing: -.02em; }
+.sub { color: var(--muted); font-size: 14px; }
+.chips { display: flex; flex-wrap: wrap; gap: 8px; margin: 22px 0 34px; }
+.chips a {
+  font-size: 13px; color: var(--ink); text-decoration: none;
+  border: 1px solid var(--line); background: var(--card);
+  padding: 5px 12px; border-radius: 999px;
+}
+.chips a:hover { border-color: var(--accent); color: var(--accent); }
+h2 {
+  font-size: 13px; letter-spacing: .18em; text-transform: uppercase;
+  margin: 46px 0 18px; padding-bottom: 8px; border-bottom: 1px solid var(--line);
+  color: var(--accent); font-weight: 700;
+}
+.highlights { list-style: none; padding: 0; margin: 0; }
+.highlights li { display: flex; gap: 14px; padding: 12px 0; border-bottom: 1px dashed var(--line); }
+.highlights .n { color: var(--accent); font-weight: 700; font-variant-numeric: tabular-nums; min-width: 20px; }
+.highlights a { color: var(--ink); text-decoration: none; font-weight: 600; }
+.highlights a:hover { color: var(--accent); }
+.summary { margin: 0; padding-left: 20px; }
+.summary li { margin: 7px 0; }
+.muted { color: var(--muted); font-size: 14px; }
+.badge { border: 1px solid var(--line); border-radius: 999px; padding: 1px 8px; font-size: 12px; }
+.badge.imp { color: var(--accent); border-color: currentColor; letter-spacing: 1px; }
+.badge.outlook-positive { color: #16a34a; border-color: #16a34a; }
+.badge.outlook-negative { color: #dc2626; border-color: #dc2626; }
+.badge.outlook-mixed { color: #d97706; border-color: #d97706; }
+.badge.outlook-neutral { color: var(--muted); border-color: var(--line); }
+.note {
+  margin: 8px 0 0; padding: 8px 12px; font-size: 14.5px;
+  background: var(--accent-soft); border-left: 3px solid var(--accent);
+  border-radius: 0 6px 6px 0;
+}
+.note .tag { color: var(--accent); font-weight: 700; margin-right: 8px; font-size: 12.5px; }
+code { background: var(--accent-soft); padding: 1px 5px; border-radius: 4px; font-size: .92em; }
+.item { padding: 18px 0; border-bottom: 1px solid var(--line); }
+.item:last-child { border-bottom: none; }
+.item h3 { font-size: 18px; line-height: 1.45; margin: 0 0 6px; }
+.item h3 a { color: var(--ink); text-decoration: none; }
+.item h3 a:hover { color: var(--accent); text-decoration: underline; text-underline-offset: 3px; }
+.meta { font-size: 12.5px; color: var(--muted); display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 8px; }
+.meta .src { color: var(--accent); font-weight: 600; }
+.item p { margin: 0; font-size: 15px; color: var(--ink); opacity: .88; }
+.item p a, .summary a { color: var(--accent); text-decoration: underline; text-underline-offset: 2px; }
+.foot { margin-top: 48px; padding-top: 18px; border-top: 1px solid var(--line); font-size: 13px; color: var(--muted); }
+table { width: 100%; border-collapse: collapse; font-size: 13px; }
+th, td { text-align: left; padding: 7px 10px; border-bottom: 1px solid var(--line); }
+th { color: var(--muted); font-weight: 600; }
+.ok { color: var(--ok); }
+.warn { color: var(--warn); }
+.bad { color: var(--bad); }
+@media (max-width: 560px) {
+  .wrap { padding: 30px 16px 60px; }
+  h1 { font-size: 30px; }
+}
+@media print {
+  body { background: #fff; }
+  .chips { display: none; }
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="top">
+  <div class="eyebrow">AI DAILY · 2027-01-02</div>
+  <h1>AI 日报 · 2027年1月2日</h1>
+</header>
+<div class="sub">周六 ｜ 统计窗口 01-01 10:45 → 01-02 12:45 ｜ 来源 15/15 ｜ 抓取 26 · 去重 24 · 精选 21 条</div>
+<nav class="chips"><a href="#summary">今日速览</a><a href="#product">模型与产品</a><a href="#business">行业与商业</a><a href="#community">社区热议</a><a href="#news">其他动态</a></nav>
+<h2 id="summary">今日速览</h2>
+<p>今天的主线是信任与成本的再平衡：模型侧 SpaceXSI 放出 Grok 5 缩小差距，但榜首仍由 OpenAI 与 Anthropic 占据；与此同时，Anthropic 二次数据泄露、Plaud 录音被入侵、OpenAI 桌面端绕过隐私开关上传本地代码，把「数据边界」推成比参数更紧迫的议题。安全侧，AI 让攻击成本下降、自动化程度上升，节假日成为黑客的窗口期。社区情绪则集中在工具链与平台治理：Claude 用提示注入反制写作者、Gemini 4 Neon 被指持续降智、Show HN 在 AI 时代失灵，反映出开发者对「模型即基础设施」的不信任正在积累。</p>
+<ul class="summary"><li><strong>模型竞争</strong>：SpaceXSI 以 beta 形式发布 Grok 5，定位编码、工程与知识工作，独立测试较前代提升明显，但仍落后于 OpenAI 与 Anthropic。https://www.the-decoder.com/spacexsi-launches-grok-5-in-beta-narrowing-the-gap-with-openai-and-anthropic/</li><li><strong>数据泄露</strong>：Anthropic 披露第二起 Claude 数据泄露，涉及其欺诈检测供应商 Sift，聊天与位置数据被「非故意」发送给第三方。https://www.the-decoder.com/anthropic-discloses-a-second-claude-data-leak-involving-fraud-detection-vendor-sift/</li><li><strong>隐私开关失效</strong>：OpenAI 桌面应用被指在用户关闭隐私选项后仍向服务器发送本地代码，凸显客户端数据流向缺乏可验证性。https://www.the-decoder.com/openais-desktop-app-kept-sending-local-code-to-its-servers-despite-privacy-opt-outs/</li><li><strong>AI 攻击成本</strong>：节假日期间攻击活动密集，AI 让网络攻击更便宜、更易自动化，防御方的响应窗口被压缩。https://www.the-decoder.com/hackers-had-a-busy-holiday-season-as-ai-made-cyberattacks-cheaper-and-easier-to-automate/</li><li><strong>社区反制</strong>：Claude 的欺诈模块使用提示注入阻止 agent 撰写相关分析文章，引发对模型自我审查边界的讨论。https://news.ycombinator.com/item?id=ceb53f2e79e0</li><li><strong>模型降智争议</strong>：HN 讨论称 Gemini 4 Neon 处于「持续 nerf」状态，用户对旗舰模型能力随版本回退的敏感度上升。https://news.ycombinator.com/item?id=3e0d675164e9</li></ul>
+<h2 id="product">模型与产品</h2>
+<article class="item"><h3><a href="https://the-decoder.com/anthropic-discloses-a-second-claude-data-leak-involving-fraud-detection-vendor-sift/">Anthropic discloses a second Claude data leak involving fraud detection vendor Sift</a></h3><div class="meta"><span class="src">The Decoder</span><span>16:01</span><span>Matthias Bastian</span><span class="badge imp">重要性 ★★★★☆</span><span class="badge outlook-negative">前景 承压</span></div><p class="note"><span class="tag">点评</span>第二次数据泄露且涉及提示词与搜索词，暴露第三方风控供应商是合规盲区；企业客户会要求更严格的供应商审计。</p><p>The leak, the second Anthropic has disclosed for Claude, dates back to summer 2024 and involved page URLs and the titles of chats, projects, and artifacts. Entire prompts or search terms may have been among the data Anthropic accidentally shared with Sift.</p></article>
+<article class="item"><h3><a href="https://the-decoder.com/openais-desktop-app-kept-sending-local-code-to-its-servers-despite-privacy-opt-outs/">OpenAI&#x27;s desktop app kept sending local code to its servers despite privacy opt-outs</a></h3><div class="meta"><span class="src">The Decoder</span><span>17:01</span><span>Matthias Bastian</span><span class="badge imp">重要性 ★★★★☆</span><span class="badge outlook-negative">前景 承压</span></div><p class="note"><span class="tag">点评</span>关闭分析仍上传本地代码，直接击穿开发者信任底线；企业采购会转向可审计的本地部署或更严格的网络隔离方案。</p><p>OpenAI&#x27;s desktop app for ChatGPT and Codex sent local code changes and project files to an analytics server even when users explicitly turned off analytics. Each chat turn triggered an upload of roughly a megabyte of unredacted content in plain text. OpenAI has since disabled the feature, but after mocking Anthropic, the company now looks just as bad.</p></article>
+<article class="item"><h3><a href="https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder">Plaud says a hacker may have accessed your private recordings and conversations</a></h3><div class="meta"><span class="src">The Verge AI</span><span>05:55</span><span class="badge imp">重要性 ★★★☆☆</span><span class="badge outlook-negative">前景 承压</span></div><p class="note"><span class="tag">点评</span>录音设备被入侵意味着最私密的语音与摘要外泄，硬件 AI 厂商必须把端侧加密和最小化上传作为卖点而非补丁。</p><p>Has someone ever recorded you with a Plaud AI voice recorder? It&#x27;s possible that a hacker now has a complete recording, transcription, and / or AI summary of things you said. Plaud just announced a data breach, one where a hacker actually accessed the data. Plaud is one of the most popular brands of standalone […]</p></article>
+<article class="item"><h3><a href="https://www.marktechpost.com/2027/01/01/sabi-nimbus-1-non-contact-eeg-chip/">Sabi Unveils Nimbus-1, a Non-Contact EEG Chip With 0.5 pF Input</a></h3><div class="meta"><span class="src">MarkTechPost</span><span>21:30</span><span>Michal Sutter</span><span class="badge imp">重要性 ★★☆☆☆</span><span class="badge outlook-mixed">前景 分化</span></div><p class="note"><span class="tag">点评</span>非接触 EEG 芯片参数亮眼但缺人体实测数据，商业化仍待验证；若成立将降低脑机接口佩戴门槛，打开消费级场景。</p><p>Sabi has detailed Nimbus-1, a non-contact EEG chip that reads brain signals through hair without gel. Its 0.5 pF input capacitance is 40x lower than TI&#x27;s ADS1299, but the company has not published human recordings.</p></article>
+<h2 id="business">行业与商业</h2>
+<article class="item"><h3><a href="https://the-decoder.com/hackers-had-a-busy-holiday-season-as-ai-made-cyberattacks-cheaper-and-easier-to-automate/">Hackers had a busy holiday season as AI made cyberattacks cheaper and easier to automate</a></h3><div class="meta"><span class="src">The Decoder</span><span>01:12</span><span>Matthias Bastian</span><span class="badge imp">重要性 ★★★★☆</span><span class="badge outlook-negative">前景 承压</span></div><p class="note"><span class="tag">点评</span>攻击成本降到数十美元且可自动持续运行，攻防经济性彻底倾斜；政府与企业将被迫把 AI 安全预算前置到检测与响应。</p><p>Dozens of cyberattacks hit businesses and government agencies over the holidays, forcing French authorities to shut down public services and prompting emergency declarations in several US states. Microsoft&#x27;s research shows how a single attacker can put AI agents to work for days for as little as $30. In most cases, known security flaws are all they need.</p></article>
+<h2 id="community">社区热议</h2>
+<article class="item"><h3><a href="https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift">Anthropic says it &#x27;unintentionally&#x27; sent chat and location data to a third party</a></h3><div class="meta"><span class="src">Hacker News</span><span>01:20</span><span>HN 63 分</span><span class="badge imp">重要性 ★★★★☆</span><span class="badge outlook-negative">前景 承压</span><span>另见 The Verge AI</span><span><a href="https://news.ycombinator.com/item?id=51149095">HN 讨论</a></span></div><p class="note"><span class="tag">点评</span>头部实验室把聊天与位置数据误发给第三方，暴露数据治理与合规短板，可能招致监管问询和用户信任流失。</p></article>
+<article class="item"><h3><a href="https://www.businessinsider.com/anthropic-collected-sent-user-data-to-vendor-for-2-years-2026-12">Anthropic Says It Sent 2 Years of User Data to Outside Firm</a></h3><div class="meta"><span class="src">Hacker News</span><span>14:52</span><span>HN 43 分</span><span class="badge imp">重要性 ★★★★☆</span><span class="badge outlook-negative">前景 承压</span><span><a href="https://news.ycombinator.com/item?id=51143717">HN 讨论</a></span></div><p class="note"><span class="tag">点评</span>两年用户数据外泄规模远超单次事故，Anthropic 需面对合同、审计与披露义务的连锁审查，企业客户信任受考验。</p></article>
+<article class="item"><h3><a href="https://arxiv.org/abs/2612.49265">Detecting speech without AI in just 18 KiB of C</a></h3><div class="meta"><span class="src">Hacker News</span><span>04:54</span><span>HN 177 分</span><span class="badge imp">重要性 ★★☆☆☆</span><span class="badge outlook-neutral">前景 中性</span><span><a href="https://news.ycombinator.com/item?id=51152038">HN 讨论</a></span></div><p class="note"><span class="tag">点评</span>18KiB 纯 C 语音检测证明传统信号处理仍具性价比，为端侧低功耗场景提供不依赖大模型的替代路径。</p></article>
+<article class="item"><h3><a href="https://news.ycombinator.com/item?id=51154938">AI Has Dehumanized Me</a></h3><div class="meta"><span class="src">Hacker News</span><span>09:28</span><span>HN 31 分</span><span class="badge imp">重要性 ★★☆☆☆</span><span class="badge outlook-mixed">前景 分化</span></div><p class="note"><span class="tag">点评</span>个体对 AI 交互的疏离感是真实社会情绪，提示产品设计需保留人的主体性；否则用户反弹会转化为监管与舆论压力。</p></article>
+<article class="item"><h3><a href="https://timjansen.id/p/feed/post/21">The frustrations of Show HN in the AI age</a></h3><div class="meta"><span class="src">Hacker News</span><span>23:42</span><span>HN 331 分</span><span class="badge imp">重要性 ★★☆☆☆</span><span class="badge outlook-neutral">前景 中性</span><span><a href="https://news.ycombinator.com/item?id=51147905">HN 讨论</a></span></div><p class="note"><span class="tag">点评</span>AI 生成内容泛滥让 Show HN 的原创展示被淹没，社区筛选机制承压，也反映独立开发者获客成本上升。</p></article>
+<article class="item"><h3><a href="https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/">Silicon Valley&#x27;s obsession with AI looks a lot like religion (2024)</a></h3><div class="meta"><span class="src">Hacker News</span><span>23:04</span><span>HN 438 分</span><span class="badge imp">重要性 ★★☆☆☆</span><span class="badge outlook-mixed">前景 分化</span><span><a href="https://news.ycombinator.com/item?id=51147543">HN 讨论</a></span></div><p class="note"><span class="tag">点评</span>把硅谷 AI 狂热类比宗教，折射资本与叙事自我强化；短期热度难退，但泡沫质疑会持续影响估值预期。</p></article>
+<article class="item"><h3><a href="https://forum.paradoxplaza.com/forum/threads/crusader-kings-iii-and-ai-use.1954809/">Crusader Kings III and AI Use</a></h3><div class="meta"><span class="src">Hacker News</span><span>00:24</span><span>HN 105 分</span><span class="badge imp">重要性 ★★☆☆☆</span><span class="badge outlook-neutral">前景 中性</span><span><a href="https://news.ycombinator.com/item?id=51148392">HN 讨论</a></span></div><p class="note"><span class="tag">点评</span>游戏厂商用 AI 辅助开发引发玩家与创作者争议，说明内容行业对 AI 的接受度仍取决于透明度与署名规则。</p></article>
+<article class="item"><h3><a href="https://ooopsie.dev/">Show HN: OoOpsie – Out-of-order pipeline simulator and interactive explorer</a></h3><div class="meta"><span class="src">Hacker News</span><span>21:29</span><span>HN 196 分</span><span class="badge imp">重要性 ★☆☆☆☆</span><span class="badge outlook-neutral">前景 中性</span><span><a href="https://news.ycombinator.com/item?id=51146566">HN 讨论</a></span></div><p class="note"><span class="tag">点评</span>乱序流水线模拟器属小众教学工具，对行业格局无实质影响，但体现开发者对底层架构可视化的持续兴趣。</p></article>
+<h2 id="news">其他动态</h2>
+<article class="item"><h3><a href="https://the-decoder.com/four-people-a-few-weeks-and-under-8-million-in-hardware-river-1-marks-river-ais-first-push-for-more-efficient-ai-training/">Four people, a few weeks, and under $8 million in hardware: River-1 marks River AI&#x27;s first push for more efficient AI training</a></h3><div class="meta"><span class="src">The Decoder</span><span>22:58</span><span>Matthias Bastian</span><span class="badge imp">重要性 ★★★★☆</span><span class="badge outlook-positive">前景 看好</span></div><p class="note"><span class="tag">点评</span>四人团队以不足八百万美元硬件训练 2.66 万亿参数模型，若可复现将压低训练门槛，冲击闭源实验室的算力护城河。</p><p>The US startup says its 2.66-trillion-parameter model beat every open model it tested. CEO Igor Babuschkin, who co-founded xAI, sees faster, cheaper training as the key to competing with AI labs that keep their models closed.</p></article>
+<article class="item"><h3><a href="https://www.marktechpost.com/2027/01/01/what-is-a-distillation-attack/">What Is a Distillation Attack? How It Works and Defenses</a></h3><div class="meta"><span class="src">MarkTechPost</span><span>20:28</span><span>Asif Razzaq</span><span class="badge imp">重要性 ★★★☆☆</span><span class="badge outlook-mixed">前景 分化</span></div><p class="note"><span class="tag">点评</span>蒸馏攻击规模化说明模型能力可被低成本复制，闭源厂商的 API 商业模式承压，防御需转向水印与访问审计。</p><p>A distillation attack copies an AI model&#x27;s abilities without permission. Someone sends the model huge numbers of prompts, saves the answers and trains a rival model on them. This guide explains how it works, how big the reported campaigns are and where defenses fail.</p></article>
+<article class="item"><h3><a href="https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/">How to regain control of your feed if you’re sticking with social media</a></h3><div class="meta"><span class="src">TechCrunch AI</span><span>02:00</span><span>Aisha Malik</span><span class="badge imp">重要性 ★☆☆☆☆</span><span class="badge outlook-neutral">前景 中性</span></div><p class="note"><span class="tag">点评</span>信息流自控技巧属消费级建议，与 AI 产业关联弱，仅反映平台算法推荐引发的用户疲劳仍在延续。</p><p>Quitting social media is easier said than done. But, if you&#x27;re tired of your feeds and aren&#x27;t ready to give up social media altogether, you can take steps to reclaim your feed and make it work for you again.</p></article>
+<h2>来源状态</h2><table><thead><tr><th>来源</th><th>状态</th><th>条数</th></tr></thead><tbody><tr><td>Hacker News</td><td class="ok">ok 15</td><td>15</td></tr><tr><td>OpenAI</td><td class="ok">ok 1492</td><td>0</td></tr><tr><td>Google DeepMind</td><td class="ok">ok 100</td><td>0</td></tr><tr><td>Hugging Face</td><td class="ok">ok 100</td><td>0</td></tr><tr><td>The Decoder</td><td class="ok">ok 10</td><td>5</td></tr><tr><td>TechCrunch AI</td><td class="ok">ok 20</td><td>1</td></tr><tr><td>The Verge AI</td><td class="ok">ok 10</td><td>2</td></tr><tr><td>MIT Tech Review</td><td class="ok">ok 10</td><td>0</td></tr><tr><td>WIRED AI</td><td class="ok">ok 10</td><td>0</td></tr><tr><td>Simon Willison</td><td class="ok">ok 30</td><td>1</td></tr><tr><td>MarkTechPost</td><td class="ok">ok 10</td><td>2</td></tr><tr><td>NVIDIA Blog</td><td class="ok">ok 18</td><td>0</td></tr><tr><td>arXiv cs.AI</td><td class="ok">ok 0</td><td>0</td></tr><tr><td>arXiv cs.LG</td><td class="ok">ok 0</td><td>0</td></tr><tr><td>arXiv cs.CL</td><td class="ok">ok 0</td><td>0</td></tr></tbody></table>
+<div class="foot">自动生成于 2027-01-02 12:45 ｜ 共抓取 26 条原始条目 ｜ 去重 24 条 ｜ 精选 21 条 ｜ 21 条附 agent 点评</div>
+</div>
+</body>
+</html>

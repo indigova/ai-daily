@@ -1,0 +1,718 @@
+{
+ "date": "2027-01-02",
+ "generated_at": "2027-01-02T12:45:08.967973+08:00",
+ "window_start": "2027-01-01T10:45:08.967973+08:00",
+ "window_end": "2027-01-02T12:45:08.967973+08:00",
+ "total_fetched": 26,
+ "total_deduped": 24,
+ "total_kept": 21,
+ "sources": [
+  {
+   "id": "hn",
+   "name": "Hacker News",
+   "status": "ok 15",
+   "count": 15
+  },
+  {
+   "id": "openai",
+   "name": "OpenAI",
+   "status": "ok 1492",
+   "count": 0
+  },
+  {
+   "id": "deepmind",
+   "name": "Google DeepMind",
+   "status": "ok 100",
+   "count": 0
+  },
+  {
+   "id": "hf-blog",
+   "name": "Hugging Face",
+   "status": "ok 100",
+   "count": 0
+  },
+  {
+   "id": "the-decoder",
+   "name": "The Decoder",
+   "status": "ok 10",
+   "count": 5
+  },
+  {
+   "id": "techcrunch-ai",
+   "name": "TechCrunch AI",
+   "status": "ok 20",
+   "count": 1
+  },
+  {
+   "id": "verge-ai",
+   "name": "The Verge AI",
+   "status": "ok 10",
+   "count": 2
+  },
+  {
+   "id": "mittr-ai",
+   "name": "MIT Tech Review",
+   "status": "ok 10",
+   "count": 0
+  },
+  {
+   "id": "wired-ai",
+   "name": "WIRED AI",
+   "status": "ok 10",
+   "count": 0
+  },
+  {
+   "id": "simonw",
+   "name": "Simon Willison",
+   "status": "ok 30",
+   "count": 1
+  },
+  {
+   "id": "marktechpost",
+   "name": "MarkTechPost",
+   "status": "ok 10",
+   "count": 2
+  },
+  {
+   "id": "nvidia",
+   "name": "NVIDIA Blog",
+   "status": "ok 18",
+   "count": 0
+  },
+  {
+   "id": "arxiv-ai",
+   "name": "arXiv cs.AI",
+   "status": "ok 0",
+   "count": 0
+  },
+  {
+   "id": "arxiv-lg",
+   "name": "arXiv cs.LG",
+   "status": "ok 0",
+   "count": 0
+  },
+  {
+   "id": "arxiv-cl",
+   "name": "arXiv cs.CL",
+   "status": "ok 0",
+   "count": 0
+  }
+ ],
+ "highlights": [
+  {
+   "title": "Claude fraud modules use prompt injection to deter agents from doing writeups",
+   "url": "https://news.ycombinator.com/item?id=51153304",
+   "source_id": "hn",
+   "source_name": "Hacker News",
+   "published": "2027-01-01T22:47:43+00:00",
+   "summary": "",
+   "category": "community",
+   "weight": 1.1,
+   "points": 32,
+   "comments": 5,
+   "authors": "",
+   "extra": {
+    "hn_id": "51153304",
+    "hn_url": "https://news.ycombinator.com/item?id=51153304"
+   },
+   "score": 32.07,
+   "id": "ceb53f2e79e0",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "Gemini 4 Neon is in a sustained nerf",
+   "url": "https://www.nerfcheck.com",
+   "source_id": "hn",
+   "source_name": "Hacker News",
+   "published": "2027-01-02T01:39:18+00:00",
+   "summary": "",
+   "category": "community",
+   "weight": 1.1,
+   "points": 31,
+   "comments": 14,
+   "authors": "",
+   "extra": {
+    "hn_id": "51155017",
+    "hn_url": "https://news.ycombinator.com/item?id=51155017"
+   },
+   "score": 29.45,
+   "id": "3e0d675164e9",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "2026 in LLMs: The year of tools in a loop",
+   "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+   "source_id": "hn",
+   "source_name": "Hacker News",
+   "published": "2027-01-02T01:14:47+00:00",
+   "summary": "",
+   "category": "community",
+   "weight": 1.1,
+   "points": 107,
+   "comments": 44,
+   "authors": "",
+   "extra": {
+    "hn_id": "51154827",
+    "hn_url": "https://news.ycombinator.com/item?id=51154827",
+    "also_on": [
+     "Simon Willison"
+    ]
+   },
+   "score": 28.0,
+   "id": "3c601c668966",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "SpaceXSI launches Grok 5 in beta narrowing the gap with OpenAI and Anthropic",
+   "url": "https://the-decoder.com/spacexsi-launches-grok-5-in-beta-narrowing-the-gap-with-openai-and-anthropic/",
+   "source_id": "the-decoder",
+   "source_name": "The Decoder",
+   "published": "2027-01-01T16:01:51+00:00",
+   "summary": "Grok 5 is launching as the new flagship AI model for coding, engineering, and knowledge work on SpaceX's platform. Independent tests show big gains over its predecessor, but OpenAI and Anthropic are still ahead.",
+   "category": "product",
+   "weight": 1.3,
+   "points": 0,
+   "comments": 0,
+   "authors": "Matthias Bastian",
+   "extra": {
+    "arxiv_id": ""
+   },
+   "score": 27.64,
+   "id": "3d68d488cccd",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "OpenAudible has been discontinued",
+   "url": "https://openaudible.org/",
+   "source_id": "hn",
+   "source_name": "Hacker News",
+   "published": "2027-01-02T00:52:42+00:00",
+   "summary": "",
+   "category": "community",
+   "weight": 1.1,
+   "points": 57,
+   "comments": 28,
+   "authors": "",
+   "extra": {
+    "hn_id": "51154626",
+    "hn_url": "https://news.ycombinator.com/item?id=51154626"
+   },
+   "score": 26.92,
+   "id": "86198d01e7ea",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  }
+ ],
+ "sections": [
+  {
+   "key": "product",
+   "total": 4,
+   "ids": [
+    "b499c1cf358c",
+    "b4d7fcf5b524",
+    "b90efe6c57ad",
+    "a6bafa9a90f1"
+   ]
+  },
+  {
+   "key": "business",
+   "total": 1,
+   "ids": [
+    "d4d01503443c"
+   ]
+  },
+  {
+   "key": "community",
+   "total": 11,
+   "ids": [
+    "c8538bea79d9",
+    "312bdcf3336c",
+    "07295ae6c616",
+    "27e83ff6c110",
+    "7f4105d3a9d6",
+    "c45d06ec7d46",
+    "d726a5657536",
+    "1178d36bfe9d"
+   ]
+  },
+  {
+   "key": "news",
+   "total": 3,
+   "ids": [
+    "78eb7096e491",
+    "36e59c0120a6",
+    "ccd245e478cb"
+   ]
+  }
+ ],
+ "items": [
+  {
+   "title": "Claude fraud modules use prompt injection to deter agents from doing writeups",
+   "url": "https://news.ycombinator.com/item?id=51153304",
+   "source_id": "hn",
+   "source_name": "Hacker News",
+   "published": "2027-01-01T22:47:43+00:00",
+   "summary": "",
+   "category": "community",
+   "weight": 1.1,
+   "points": 32,
+   "comments": 5,
+   "authors": "",
+   "extra": {
+    "hn_id": "51153304",
+    "hn_url": "https://news.ycombinator.com/item?id=51153304"
+   },
+   "score": 32.07,
+   "id": "ceb53f2e79e0",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "Gemini 4 Neon is in a sustained nerf",
+   "url": "https://www.nerfcheck.com",
+   "source_id": "hn",
+   "source_name": "Hacker News",
+   "published": "2027-01-02T01:39:18+00:00",
+   "summary": "",
+   "category": "community",
+   "weight": 1.1,
+   "points": 31,
+   "comments": 14,
+   "authors": "",
+   "extra": {
+    "hn_id": "51155017",
+    "hn_url": "https://news.ycombinator.com/item?id=51155017"
+   },
+   "score": 29.45,
+   "id": "3e0d675164e9",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "2026 in LLMs: The year of tools in a loop",
+   "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+   "source_id": "hn",
+   "source_name": "Hacker News",
+   "published": "2027-01-02T01:14:47+00:00",
+   "summary": "",
+   "category": "community",
+   "weight": 1.1,
+   "points": 107,
+   "comments": 44,
+   "authors": "",
+   "extra": {
+    "hn_id": "51154827",
+    "hn_url": "https://news.ycombinator.com/item?id=51154827",
+    "also_on": [
+     "Simon Willison"
+    ]
+   },
+   "score": 28.0,
+   "id": "3c601c668966",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "SpaceXSI launches Grok 5 in beta narrowing the gap with OpenAI and Anthropic",
+   "url": "https://the-decoder.com/spacexsi-launches-grok-5-in-beta-narrowing-the-gap-with-openai-and-anthropic/",
+   "source_id": "the-decoder",
+   "source_name": "The Decoder",
+   "published": "2027-01-01T16:01:51+00:00",
+   "summary": "Grok 5 is launching as the new flagship AI model for coding, engineering, and knowledge work on SpaceX's platform. Independent tests show big gains over its predecessor, but OpenAI and Anthropic are still ahead.",
+   "category": "product",
+   "weight": 1.3,
+   "points": 0,
+   "comments": 0,
+   "authors": "Matthias Bastian",
+   "extra": {
+    "arxiv_id": ""
+   },
+   "score": 27.64,
+   "id": "3d68d488cccd",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "OpenAudible has been discontinued",
+   "url": "https://openaudible.org/",
+   "source_id": "hn",
+   "source_name": "Hacker News",
+   "published": "2027-01-02T00:52:42+00:00",
+   "summary": "",
+   "category": "community",
+   "weight": 1.1,
+   "points": 57,
+   "comments": 28,
+   "authors": "",
+   "extra": {
+    "hn_id": "51154626",
+    "hn_url": "https://news.ycombinator.com/item?id=51154626"
+   },
+   "score": 26.92,
+   "id": "86198d01e7ea",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "Anthropic discloses a second Claude data leak involving fraud detection vendor Sift",
+   "url": "https://the-decoder.com/anthropic-discloses-a-second-claude-data-leak-involving-fraud-detection-vendor-sift/",
+   "source_id": "the-decoder",
+   "source_name": "The Decoder",
+   "published": "2027-01-01T08:01:11+00:00",
+   "summary": "The leak, the second Anthropic has disclosed for Claude, dates back to summer 2024 and involved page URLs and the titles of chats, projects, and artifacts. Entire prompts or search terms may have been among the data Anthropic accidentally shared with Sift.",
+   "category": "product",
+   "weight": 1.3,
+   "points": 0,
+   "comments": 0,
+   "authors": "Matthias Bastian",
+   "extra": {
+    "arxiv_id": ""
+   },
+   "score": 20.63,
+   "id": "b499c1cf358c",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "Plaud says a hacker may have accessed your private recordings and conversations",
+   "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+   "source_id": "verge-ai",
+   "source_name": "The Verge AI",
+   "published": "2027-01-01T16:55:18-05:00",
+   "summary": "Has someone ever recorded you with a Plaud AI voice recorder? It's possible that a hacker now has a complete recording, transcription, and / or AI summary of things you said. Plaud just announced a data breach, one where a hacker actually accessed the data. Plaud is one of the most popular brands of standalone […]",
+   "category": "product",
+   "weight": 1.15,
+   "points": 0,
+   "comments": 0,
+   "authors": "",
+   "extra": {
+    "arxiv_id": ""
+   },
+   "score": 20.08,
+   "id": "b4d7fcf5b524",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "OpenAI's desktop app kept sending local code to its servers despite privacy opt-outs",
+   "url": "https://the-decoder.com/openais-desktop-app-kept-sending-local-code-to-its-servers-despite-privacy-opt-outs/",
+   "source_id": "the-decoder",
+   "source_name": "The Decoder",
+   "published": "2027-01-01T09:01:47+00:00",
+   "summary": "OpenAI's desktop app for ChatGPT and Codex sent local code changes and project files to an analytics server even when users explicitly turned off analytics. Each chat turn triggered an upload of roughly a megabyte of unredacted content in plain text. OpenAI has since disabled the feature, but after mocking Anthropic, the company now looks just as bad.",
+   "category": "product",
+   "weight": 1.3,
+   "points": 0,
+   "comments": 0,
+   "authors": "Matthias Bastian",
+   "extra": {
+    "arxiv_id": ""
+   },
+   "score": 18.14,
+   "id": "b90efe6c57ad",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "Sabi Unveils Nimbus-1, a Non-Contact EEG Chip With 0.5 pF Input",
+   "url": "https://www.marktechpost.com/2027/01/01/sabi-nimbus-1-non-contact-eeg-chip/",
+   "source_id": "marktechpost",
+   "source_name": "MarkTechPost",
+   "published": "2027-01-01T13:30:39+00:00",
+   "summary": "Sabi has detailed Nimbus-1, a non-contact EEG chip that reads brain signals through hair without gel. Its 0.5 pF input capacitance is 40x lower than TI's ADS1299, but the company has not published human recordings.",
+   "category": "product",
+   "weight": 0.9,
+   "points": 0,
+   "comments": 0,
+   "authors": "Michal Sutter",
+   "extra": {
+    "arxiv_id": ""
+   },
+   "score": 13.38,
+   "id": "a6bafa9a90f1",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "Hackers had a busy holiday season as AI made cyberattacks cheaper and easier to automate",
+   "url": "https://the-decoder.com/hackers-had-a-busy-holiday-season-as-ai-made-cyberattacks-cheaper-and-easier-to-automate/",
+   "source_id": "the-decoder",
+   "source_name": "The Decoder",
+   "published": "2027-01-01T17:12:50+00:00",
+   "summary": "Dozens of cyberattacks hit businesses and government agencies over the holidays, forcing French authorities to shut down public services and prompting emergency declarations in several US states. Microsoft's research shows how a single attacker can put AI agents to work for days for as little as $30. In most cases, known security flaws are all they need.",
+   "category": "business",
+   "weight": 1.3,
+   "points": 0,
+   "comments": 0,
+   "authors": "Matthias Bastian",
+   "extra": {
+    "arxiv_id": ""
+   },
+   "score": 19.23,
+   "id": "d4d01503443c",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "Detecting speech without AI in just 18 KiB of C",
+   "url": "https://arxiv.org/abs/2612.49265",
+   "source_id": "hn",
+   "source_name": "Hacker News",
+   "published": "2027-01-01T20:54:03+00:00",
+   "summary": "",
+   "category": "community",
+   "weight": 1.1,
+   "points": 177,
+   "comments": 31,
+   "authors": "",
+   "extra": {
+    "hn_id": "51152038",
+    "hn_url": "https://news.ycombinator.com/item?id=51152038"
+   },
+   "score": 26.55,
+   "id": "c8538bea79d9",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "AI Has Dehumanized Me",
+   "url": "https://news.ycombinator.com/item?id=51154938",
+   "source_id": "hn",
+   "source_name": "Hacker News",
+   "published": "2027-01-02T01:28:29+00:00",
+   "summary": "",
+   "category": "community",
+   "weight": 1.1,
+   "points": 31,
+   "comments": 38,
+   "authors": "",
+   "extra": {
+    "hn_id": "51154938",
+    "hn_url": "https://news.ycombinator.com/item?id=51154938"
+   },
+   "score": 26.36,
+   "id": "312bdcf3336c",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "Anthropic says it 'unintentionally' sent chat and location data to a third party",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+   "source_id": "hn",
+   "source_name": "Hacker News",
+   "published": "2027-01-01T17:20:37+00:00",
+   "summary": "",
+   "category": "community",
+   "weight": 1.1,
+   "points": 63,
+   "comments": 13,
+   "authors": "",
+   "extra": {
+    "hn_id": "51149095",
+    "hn_url": "https://news.ycombinator.com/item?id=51149095",
+    "also_on": [
+     "The Verge AI"
+    ]
+   },
+   "score": 26.3,
+   "id": "07295ae6c616",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "The frustrations of Show HN in the AI age",
+   "url": "https://timjansen.id/p/feed/post/21",
+   "source_id": "hn",
+   "source_name": "Hacker News",
+   "published": "2027-01-01T15:42:20+00:00",
+   "summary": "",
+   "category": "community",
+   "weight": 1.1,
+   "points": 331,
+   "comments": 198,
+   "authors": "",
+   "extra": {
+    "hn_id": "51147905",
+    "hn_url": "https://news.ycombinator.com/item?id=51147905"
+   },
+   "score": 24.48,
+   "id": "27e83ff6c110",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "Silicon Valley's obsession with AI looks a lot like religion (2024)",
+   "url": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/",
+   "source_id": "hn",
+   "source_name": "Hacker News",
+   "published": "2027-01-01T15:04:49+00:00",
+   "summary": "",
+   "category": "community",
+   "weight": 1.1,
+   "points": 438,
+   "comments": 389,
+   "authors": "",
+   "extra": {
+    "hn_id": "51147543",
+    "hn_url": "https://news.ycombinator.com/item?id=51147543"
+   },
+   "score": 24.16,
+   "id": "7f4105d3a9d6",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "Crusader Kings III and AI Use",
+   "url": "https://forum.paradoxplaza.com/forum/threads/crusader-kings-iii-and-ai-use.1954809/",
+   "source_id": "hn",
+   "source_name": "Hacker News",
+   "published": "2027-01-01T16:24:32+00:00",
+   "summary": "",
+   "category": "community",
+   "weight": 1.1,
+   "points": 105,
+   "comments": 145,
+   "authors": "",
+   "extra": {
+    "hn_id": "51148392",
+    "hn_url": "https://news.ycombinator.com/item?id=51148392"
+   },
+   "score": 23.56,
+   "id": "c45d06ec7d46",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "Show HN: OoOpsie – Out-of-order pipeline simulator and interactive explorer",
+   "url": "https://ooopsie.dev/",
+   "source_id": "hn",
+   "source_name": "Hacker News",
+   "published": "2027-01-01T13:29:19+00:00",
+   "summary": "",
+   "category": "community",
+   "weight": 1.1,
+   "points": 196,
+   "comments": 99,
+   "authors": "",
+   "extra": {
+    "hn_id": "51146566",
+    "hn_url": "https://news.ycombinator.com/item?id=51146566"
+   },
+   "score": 22.99,
+   "id": "d726a5657536",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "Anthropic Says It Sent 2 Years of User Data to Outside Firm",
+   "url": "https://www.businessinsider.com/anthropic-collected-sent-user-data-to-vendor-for-2-years-2026-12",
+   "source_id": "hn",
+   "source_name": "Hacker News",
+   "published": "2027-01-01T06:52:09+00:00",
+   "summary": "",
+   "category": "community",
+   "weight": 1.1,
+   "points": 43,
+   "comments": 7,
+   "authors": "",
+   "extra": {
+    "hn_id": "51143717",
+    "hn_url": "https://news.ycombinator.com/item?id=51143717"
+   },
+   "score": 20.52,
+   "id": "1178d36bfe9d",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "How to regain control of your feed if you’re sticking with social media",
+   "url": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
+   "source_id": "techcrunch-ai",
+   "source_name": "TechCrunch AI",
+   "published": "2027-01-01T18:00:00+00:00",
+   "summary": "Quitting social media is easier said than done. But, if you're tired of your feeds and aren't ready to give up social media altogether, you can take steps to reclaim your feed and make it work for you again.",
+   "category": "news",
+   "weight": 1.2,
+   "points": 0,
+   "comments": 0,
+   "authors": "Aisha Malik",
+   "extra": {
+    "arxiv_id": ""
+   },
+   "score": 18.62,
+   "id": "78eb7096e491",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "Four people, a few weeks, and under $8 million in hardware: River-1 marks River AI's first push for more efficient AI training",
+   "url": "https://the-decoder.com/four-people-a-few-weeks-and-under-8-million-in-hardware-river-1-marks-river-ais-first-push-for-more-efficient-ai-training/",
+   "source_id": "the-decoder",
+   "source_name": "The Decoder",
+   "published": "2027-01-01T14:58:32+00:00",
+   "summary": "The US startup says its 2.66-trillion-parameter model beat every open model it tested. CEO Igor Babuschkin, who co-founded xAI, sees faster, cheaper training as the key to competing with AI labs that keep their models closed.",
+   "category": "news",
+   "weight": 1.3,
+   "points": 0,
+   "comments": 0,
+   "authors": "Matthias Bastian",
+   "extra": {
+    "arxiv_id": ""
+   },
+   "score": 18.11,
+   "id": "36e59c0120a6",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  },
+  {
+   "title": "What Is a Distillation Attack? How It Works and Defenses",
+   "url": "https://www.marktechpost.com/2027/01/01/what-is-a-distillation-attack/",
+   "source_id": "marktechpost",
+   "source_name": "MarkTechPost",
+   "published": "2027-01-01T12:28:34+00:00",
+   "summary": "A distillation attack copies an AI model's abilities without permission. Someone sends the model huge numbers of prompts, saves the answers and trains a rival model on them. This guide explains how it works, how big the reported campaigns are and where defenses fail.",
+   "category": "news",
+   "weight": 0.9,
+   "points": 0,
+   "comments": 0,
+   "authors": "Asif Razzaq",
+   "extra": {
+    "arxiv_id": ""
+   },
+   "score": 12.86,
+   "id": "ccd245e478cb",
+   "importance": 0,
+   "outlook": "",
+   "note": ""
+  }
+ ]
+}
